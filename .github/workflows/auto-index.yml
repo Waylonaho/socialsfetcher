@@ -11,23 +11,24 @@ on:
 jobs:
   index-urls:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
 
-      - name: Install Google APIs
+      - name: Install Dependencies
         run: npm install googleapis
 
-      - name: Run Google Indexing Script
+      - name: Submit New Pages to Google Indexing API
         env:
           GCP_INDEXING_KEY: ${{ secrets.GCP_INDEXING_KEY }}
         run: node scripts/index-urls.js
 
-      - name: Run IndexNow Script (Bing & Multi-Engine)
+      - name: Submit New Pages to IndexNow (Bing/Multi-Engine)
         run: node scripts/indexnow.js
