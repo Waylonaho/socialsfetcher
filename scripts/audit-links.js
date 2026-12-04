@@ -6,7 +6,9 @@ const EXPECTED_EPIDEMIC_URL = 'https://share.epidemicsound.com/mvog5c';
 let errorsFound = 0;
 
 function scanDirectory(dir) {
+  if (!fs.existsSync(dir)) return;
   const entries = fs.readdirSync(dir, { withFileTypes: true });
+
   for (const entry of entries) {
     const fullPath = path.join(dir, entry.name);
     if (entry.isDirectory()) {
@@ -31,19 +33,24 @@ function scanDirectory(dir) {
           errorsFound++;
         }
       }
+
+      // 3. Catch non-canonical http:// or non-www internal links that trigger GSC redirect flags
+      const badInternalMatches = content.match(/https?:\/\/socialsfetcher\.com[^\s"'`)]*/g) || [];
+      for (const link of badInternalMatches) {
+        console.error(`❌ Non-canonical internal link (missing www or https) in ${fullPath}: ${link}`);
+        errorsFound++;
+      }
     }
   }
 }
 
-console.log('🔍 Auditing all pages for Amazon & Epidemic Sound affiliate compliance...');
+console.log('🔍 Auditing all pages for affiliate compliance and canonical www URLs...');
 scanDirectory(path.join(process.cwd(), 'app'));
-if (fs.existsSync(path.join(process.cwd(), 'components'))) {
-  scanDirectory(path.join(process.cwd(), 'components'));
-}
+scanDirectory(path.join(process.cwd(), 'components'));
 
 if (errorsFound > 0) {
-  console.error(`⚠️ Audit failed with ${errorsFound} untracked link(s).`);
+  console.error(`⚠️ Audit failed with ${errorsFound} issue(s).`);
   process.exit(1);
 } else {
-  console.log('✅ All Amazon & Epidemic Sound affiliate links verified!');
+  console.log('✅ All affiliate tags and canonical https://www.socialsfetcher.com URLs verified!');
 }
