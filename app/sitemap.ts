@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import fs from 'fs';
 import path from 'path';
+import { generateStaticParams } from './[platform]/[action]/[modifier]/page';
 
 function getValidSlugsWithDates(srcPath: string): { slug: string; lastModified: Date }[] {
   if (!fs.existsSync(srcPath)) return [];
@@ -20,9 +21,9 @@ function getValidSlugsWithDates(srcPath: string): { slug: string; lastModified: 
     .filter((item): item is { slug: string; lastModified: Date } => item !== null);
 }
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://www.socialsfetcher.com';
-  const defaultDate = new Date('2026-11-15');
+  const defaultDate = new Date('2026-12-04');
   const entries: MetadataRoute.Sitemap = [];
   const seen = new Set<string>();
 
@@ -39,31 +40,34 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   };
 
-  // 1. Core & Programmatic Platform Routes
-  const staticRoutes = [
-    '',
-    '/blog',
-    '/privacy',
-    '/download/hd-4k',
-    '/tiktok/download/no-watermark',
-    '/instagram/reels/downloader',
-    '/youtube/shorts/saver',
-    '/twitter/video/mp4',
-  ];
-  staticRoutes.forEach((route) =>
-    addEntry(route, route === '' ? 1.0 : 0.9, 'daily', new Date())
-  );
+  // 1. Core Top-Level & Flagship Platform Routes (Highest Crawl Priority)
+  addEntry('', 1.0, 'daily', new Date());
+  addEntry('/specs', 0.95, 'weekly', new Date());
+  addEntry('/blog', 0.9, 'daily', new Date());
+  addEntry('/tiktok/download/no-watermark', 0.95, 'weekly', defaultDate);
+  addEntry('/instagram/reels/downloader', 0.95, 'weekly', defaultDate);
+  addEntry('/youtube/shorts/saver', 0.95, 'weekly', defaultDate);
+  addEntry('/twitter/video/mp4', 0.95, 'weekly', defaultDate);
+  addEntry('/download/hd-4k', 0.85, 'weekly', defaultDate);
+  addEntry('/about', 0.7, 'monthly', defaultDate);
+  addEntry('/privacy', 0.3, 'monthly', defaultDate);
 
-  // 2. Auto-discover all Tool folders inside app/tools/*
+  // 2. Auto-discover ALL Tools in app/tools/* (High Priority: 0.95)
   const toolsDir = path.join(process.cwd(), 'app', 'tools');
   getValidSlugsWithDates(toolsDir).forEach(({ slug, lastModified }) => {
-    addEntry(`/tools/${slug}`, 0.9, 'weekly', lastModified);
+    addEntry(`/tools/${slug}`, 0.95, 'weekly', lastModified);
   });
 
-  // 3. Auto-discover all Blog folders inside app/blog/*
+  // 3. Auto-discover ALL Blog Posts in app/blog/* (Priority: 0.85)
   const blogDir = path.join(process.cwd(), 'app', 'blog');
   getValidSlugsWithDates(blogDir).forEach(({ slug, lastModified }) => {
-    addEntry(`/blog/${slug}`, 0.8, 'weekly', lastModified);
+    addEntry(`/blog/${slug}`, 0.85, 'weekly', lastModified);
+  });
+
+  // 4. Programmatic Platform Permutations (Lower Priority: 0.6 so tools & guides get crawled first)
+  const dynamicRoutes = await generateStaticParams();
+  dynamicRoutes.forEach(({ platform, action, modifier }) => {
+    addEntry(`/${platform}/${action}/${modifier}`, 0.6, 'monthly', defaultDate);
   });
 
   return entries;
