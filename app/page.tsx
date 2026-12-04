@@ -2,9 +2,11 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import SiteHeader from '@/components/SiteHeader';
 
 export default function HomePage() {
   const OPUSCLIP_LINK = "https://opus.pro/?via=waylon";
+  const EPIDEMIC_LINK = "https://share.epidemicsound.com/mvog5c";
 
   const [url, setUrl] = useState('');
   const [downloadUrl, setDownloadUrl] = useState('');
@@ -44,21 +46,9 @@ export default function HomePage() {
         <span>Disclosure: As an Amazon Associate I earn from qualifying purchases. We may earn commissions on software partner links on this page.</span>
       </div>
 
-      <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-40">
-        <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
-            Socials<span className="text-white">Fetcher</span>
-          </Link>
-          <nav className="flex items-center space-x-5 text-xs sm:text-sm text-slate-400 font-medium">
-            <Link href="/tools/safe-zone-canvas" className="hover:text-indigo-400 transition">Safe-Zone</Link>
-            <Link href="/tools/bitrate-calculator" className="hover:text-indigo-400 transition">Bitrate</Link>
-            <Link href="/tools/studio-gear-configurator" className="hover:text-indigo-400 transition">Gear Picker</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">Guides</Link>
-          </nav>
-        </div>
-      </header>
+      <SiteHeader />
 
-      <main className="flex-grow max-w-4xl mx-auto px-4 py-12 text-center">
+      <main className="flex-grow max-w-5xl mx-auto px-4 py-12 text-center w-full">
         <div className="inline-block px-3 py-1 rounded-full bg-indigo-950 border border-indigo-700/60 text-indigo-400 text-xs font-semibold uppercase tracking-wider mb-4">
           Creator Command Center • 2026 Engine
         </div>
@@ -73,7 +63,7 @@ export default function HomePage() {
         </p>
 
         {/* Downloader Form Box */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-slate-800 shadow-2xl mb-10 max-w-2xl mx-auto">
+        <div className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-slate-800 shadow-2xl mb-12 max-w-2xl mx-auto">
           <form onSubmit={handleFetch} className="space-y-4">
             <div className="flex flex-col sm:flex-row gap-3">
               <input
@@ -151,10 +141,31 @@ export default function HomePage() {
           )}
         </div>
 
-        {/* Creator Pre-Flight & Post-Production Suite */}
+        {/* Full Creator Pre-Flight & Post-Production Suite (All 7 Tools + 2026 Specs) */}
         <section className="mt-12 text-left space-y-4">
-          <h2 className="text-lg font-bold text-white text-center sm:text-left">Daily Creator Production Suite</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+          <div className="flex items-center justify-between">
+            <h2 className="text-lg sm:text-xl font-bold text-white">Daily Creator Production Suite</h2>
+            <Link href="/specs" className="text-xs font-bold text-indigo-400 hover:text-indigo-300">
+              2026 Video Specs Cheat Sheet →
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs">
+            <Link href="/tools/rpm-calculator" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-emerald-500/50 transition">
+              <h3 className="font-bold text-white mb-1">2026 RPM &amp; Payout Calc</h3>
+              <p className="text-slate-400">Estimate TikTok Rewards &amp; Shorts earnings per 1K views.</p>
+            </Link>
+            <Link href="/tools/copyright-checklist" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+              <h3 className="font-bold text-white mb-1">Copyright Risk Checker</h3>
+              <p className="text-slate-400">Audit music licensing &amp; originality before publishing.</p>
+            </Link>
+            <Link href="/tools/creator-teleprompter" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+              <h3 className="font-bold text-white mb-1">Creator Teleprompter</h3>
+              <p className="text-slate-400">Auto-scrolling WPM script timer with mirror mode.</p>
+            </Link>
+            <Link href="/tools/hook-scorer" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+              <h3 className="font-bold text-white mb-1">Viral Hook Scorer</h3>
+              <p className="text-slate-400">Analyze your opening 3-second hook for scroll-stop power.</p>
+            </Link>
             <Link href="/tools/safe-zone-canvas" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
               <h3 className="font-bold text-white mb-1">9:16 Safe-Zone Overlay</h3>
               <p className="text-slate-400">Preview TikTok, Reels &amp; Shorts UI overlays before exporting.</p>
@@ -167,12 +178,21 @@ export default function HomePage() {
               <h3 className="font-bold text-white mb-1">Studio Gear Configurator</h3>
               <p className="text-slate-400">Build an itemized lighting, mic, and camera rig for your budget.</p>
             </Link>
+            <a
+              href={EPIDEMIC_LINK}
+              target="_blank"
+              rel="noopener noreferrer sponsored"
+              className="p-4 rounded-xl bg-indigo-950/40 border border-indigo-500/40 hover:border-indigo-400 transition"
+            >
+              <h3 className="font-bold text-indigo-300 mb-1">Royalty-Free Music Library ↗</h3>
+              <p className="text-slate-400">55,000+ cleared tracks &amp; SFX (Free 30-day creator trial).</p>
+            </a>
           </div>
         </section>
 
         {/* Platform Extractors */}
         <section className="mt-8 text-left space-y-4">
-          <h2 className="text-lg font-bold text-white text-center sm:text-left">Platform Video Extractors</h2>
+          <h2 className="text-lg font-bold text-white">Platform Video Extractors</h2>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
             <Link href="/tiktok/download/no-watermark" className="p-3.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition font-bold text-white">
               TikTok Saver →
@@ -185,6 +205,42 @@ export default function HomePage() {
             </Link>
             <Link href="/twitter/video/mp4" className="p-3.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition font-bold text-white">
               X / Twitter MP4 →
+            </Link>
+          </div>
+        </section>
+
+        {/* Featured Creator Growth & Troubleshooting Playbooks (Direct Root Links for Fast Indexing) */}
+        <section className="mt-10 text-left space-y-4">
+          <div className="flex items-center justify-between">
+            <h2 className="text-lg font-bold text-white">Featured Creator Playbooks &amp; Troubleshooting</h2>
+            <Link href="/blog" className="text-xs font-bold text-indigo-400 hover:text-indigo-300">
+              Browse All Guides →
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 text-xs">
+            <Link href="/blog/tiktok-shadowban-survival-guide" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+              <strong className="text-white block mb-1">TikTok Shadowban &amp; 200-View Jail Fix</strong>
+              <span className="text-slate-400">Diagnose algorithmic reach drops and reset account trust.</span>
+            </Link>
+            <Link href="/blog/build-passive-digital-income-stream-for-beginners" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+              <strong className="text-white block mb-1">Build a Passive Digital Income Stream</strong>
+              <span className="text-slate-400">Turn short-form organic views into automated digital sales.</span>
+            </Link>
+            <Link href="/blog/get-paid-managing-social-media-accounts-from-home" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+              <strong className="text-white block mb-1">Get Paid Managing Social Accounts</strong>
+              <span className="text-slate-400">Land monthly retainer clients using short-form editing workflows.</span>
+            </Link>
+            <Link href="/blog/how-to-save-an-x-video-with-permission" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+              <strong className="text-white block mb-1">How to Save an X / Twitter Video Safely</strong>
+              <span className="text-slate-400">Extract clean 1080p MP4 clips with creator attribution.</span>
+            </Link>
+            <Link href="/blog/cheapest-way-to-get-kalodata" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+              <strong className="text-white block mb-1">Cheapest Way to Access Kalodata Analytics</strong>
+              <span className="text-slate-400">Research viral TikTok Shop products without paying full enterprise rates.</span>
+            </Link>
+            <Link href="/blog/how-to-get-chatgpt-plus-cheaper" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+              <strong className="text-white block mb-1">How to Get ChatGPT Plus &amp; AI Tools Cheaper</strong>
+              <span className="text-slate-400">Bundle 50+ creator AI apps under a single monthly pass.</span>
             </Link>
           </div>
         </section>
