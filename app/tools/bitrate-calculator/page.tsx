@@ -68,7 +68,7 @@ export default function BitrateCalculatorPage() {
 
         <div className="flex flex-wrap items-center gap-2 mb-3 text-xs font-semibold">
           <span className="bg-indigo-950 border border-indigo-700/60 text-indigo-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
-            Step 4 • Sharp Export Settings
+            Sharp Export Settings
           </span>
           <span className="text-slate-400">• Stop blurry uploads on TikTok, Reels &amp; Shorts</span>
         </div>
@@ -280,7 +280,7 @@ export default function BitrateCalculatorPage() {
           </div>
         </section>
 
-        <WorkflowBar activeStep={4} />
+        <WorkflowBar />
       </main>
     </div>
   );
