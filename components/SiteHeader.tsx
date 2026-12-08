@@ -6,11 +6,12 @@ import Link from 'next/link';
 const QUICK_ITEMS = [
   { title: 'Save Clean MP4 Video (No Watermark)', href: '/', tag: 'Tool' },
   { title: '2026 Video Export Specs & Safe-Zone Cheat Sheet', href: '/specs', tag: 'Cheat Sheet' },
+  { title: 'Creator Rate Card & Media Kit Builder', href: '/tools/media-kit-builder', tag: 'New Tool' },
   { title: 'Download Safe-Zone PNG Overlay Pack (.ZIP)', href: '/downloads/socialsfetcher-safe-zones-2026.zip', tag: 'Free ZIP', download: true },
   { title: 'Download 50-Hook Retention Playbook (PDF)', href: '/downloads/socialsfetcher-viral-hook-playbook-2026.pdf', tag: 'Free PDF', download: true },
   { title: 'Download Creator Media Kit & Rate Card (PDF)', href: '/downloads/socialsfetcher-creator-media-kit-2026.pdf', tag: 'Free PDF', download: true },
   { title: '2026 Short-Form RPM & Payout Calculator (15 Niches)', href: '/tools/rpm-calculator', tag: 'Tool' },
-  { title: 'Copyright & Demonetization Risk Checker', href: '/tools/copyright-checklist', tag: 'Tool' },
+  { title: 'Copyright & Mute Risk Checker', href: '/tools/copyright-checklist', tag: 'Tool' },
   { title: 'Creator Teleprompter & Script Timer', href: '/tools/creator-teleprompter', tag: 'Tool' },
   { title: 'Video Hook Scorer & Opener Tester', href: '/tools/hook-scorer', tag: 'Tool' },
   { title: '9:16 Safe-Zone Preview Tool', href: '/tools/safe-zone-canvas', tag: 'Tool' },
@@ -101,8 +102,8 @@ export default function SiteHeader() {
         <nav className="hidden lg:flex items-center space-x-4 text-xs font-medium text-slate-400 shrink-0">
           <Link href="/specs" className="hover:text-indigo-400 transition">2026 Specs</Link>
           <Link href="/tools/rpm-calculator" className="hover:text-indigo-400 transition">RPM Calc</Link>
+          <Link href="/tools/media-kit-builder" className="hover:text-emerald-400 transition text-emerald-300">Rate Card</Link>
           <Link href="/tools/hook-scorer" className="hover:text-indigo-400 transition">Hook Scorer</Link>
-          <Link href="/tools/creator-teleprompter" className="hover:text-indigo-400 transition">Teleprompter</Link>
           <Link href="/tools/safe-zone-canvas" className="hover:text-indigo-400 transition">Safe-Zone</Link>
           <Link href="/blog" className="hover:text-indigo-400 transition">Guides</Link>
         </nav>
@@ -128,6 +129,13 @@ export default function SiteHeader() {
               className="p-2.5 rounded-lg bg-slate-950 border border-slate-800 text-white font-semibold"
             >
               2026 Specs &amp; PNGs
+            </Link>
+            <Link
+              href="/tools/media-kit-builder"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-2.5 rounded-lg bg-slate-950 border border-emerald-700/60 text-emerald-300 font-semibold"
+            >
+              Rate Card &amp; Pitch
             </Link>
             <Link
               href="/tools/rpm-calculator"
@@ -163,13 +171,6 @@ export default function SiteHeader() {
               className="p-2.5 rounded-lg bg-slate-950 border border-slate-800 text-white font-semibold"
             >
               Bitrate Calculator
-            </Link>
-            <Link
-              href="/tools/copyright-checklist"
-              onClick={() => setMobileMenuOpen(false)}
-              className="p-2.5 rounded-lg bg-slate-950 border border-slate-800 text-white font-semibold"
-            >
-              Copyright Checker
             </Link>
             <Link
               href="/blog"
