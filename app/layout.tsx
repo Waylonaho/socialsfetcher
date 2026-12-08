@@ -12,11 +12,25 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.socialsfetcher.com'),
   title: {
-    default: 'SocialsFetcher — Free Creator Video Tools, Safe-Zone & Bitrate Utilities',
+    default: 'SocialsFetcher — Free Creator Video Tools, Safe-Zone Overlays & Bitrate Calculators',
     template: '%s | SocialsFetcher',
   },
   description:
-    'Extract clean 1080p video streams, check 9:16 safe-zone overlays, calculate export bitrates, and streamline short-form video production.',
+    'Free browser tools for short-form creators: check 9:16 safe zones, test video hooks, calculate sharp export bitrates, time teleprompter scripts, and save clean MP4s.',
+  openGraph: {
+    type: 'website',
+    siteName: 'SocialsFetcher',
+    title: 'SocialsFetcher — Free Short-Form Video Tools & 2026 Safe-Zone Guides',
+    description:
+      'Test 9:16 safe-zone overlays, score your 3-second hook, calculate sharp export bitrates, and download free CapCut/Premiere templates.',
+    url: 'https://www.socialsfetcher.com',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'SocialsFetcher — Free Short-Form Video Tools & 2026 Safe-Zone Guides',
+    description:
+      'Test 9:16 safe-zone overlays, score your 3-second hook, calculate sharp export bitrates, and download free CapCut/Premiere templates.',
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: 'black-translucent',
@@ -35,7 +49,7 @@ export default function RootLayout({
     name: 'SocialsFetcher',
     url: 'https://www.socialsfetcher.com',
     description:
-      'Creator production utilities, 1080p stream extractors, 9:16 safe-zone overlays, and monetization calculators.',
+      'Free browser tools for short-form video creators: 9:16 safe-zone overlays, bitrate calculators, teleprompter timer, and 2026 RPM benchmarks.',
   };
 
   return (
