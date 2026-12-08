@@ -2,6 +2,8 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import SiteHeader from '@/components/SiteHeader';
+import WorkflowBar from '@/components/WorkflowBar';
 
 interface GearItem {
   category: string;
@@ -11,7 +13,7 @@ interface GearItem {
 }
 
 export default function StudioGearConfiguratorPage() {
-  const AMAZON_TAG = "socialsfetcher-20";
+  const AMAZON_TAG = 'socialsfetcher-20';
 
   const [format, setFormat] = useState<'tiktok' | 'youtube' | 'faceless'>('tiktok');
   const [environment, setEnvironment] = useState<'bedroom' | 'office' | 'mobile'>('bedroom');
@@ -25,81 +27,88 @@ export default function StudioGearConfiguratorPage() {
       if (budget === 'budget') {
         items.push({
           category: 'Lighting',
-          name: 'Clip-On Bi-Color LED Ring / Panel Light',
-          why: 'Eliminates digital noise on phone sensors without taking up floor space.',
+          name: 'Clip-On Bi-Color LED Panel Light',
+          why: 'Cleans up grainy low-light phone footage without taking up floor space in a small room.',
           amazonQuery: 'clip+on+led+video+light+for+phone',
         });
       } else {
         items.push({
           category: 'Lighting',
-          name: 'Softbox Key Light & Desktop Arm Stand',
-          why: 'Provides diffuse, professional facial lighting to stop platform ingest compression penalties.',
+          name: 'Softbox Key Light & Desk Arm Stand',
+          why: 'Gives you soft, even studio lighting so your video stays crisp after social app compression.',
           amazonQuery: 'softbox+key+light+kit+desktop',
         });
       }
     } else {
       items.push({
         category: 'Lighting',
-        name: 'MagSafe Mountable On-Camera Fill Light',
-        why: 'Compact handheld fill light for outdoor walking A-Roll and vlog clips.',
+        name: 'MagSafe Pocket LED Fill Light',
+        why: 'Snaps right onto your phone for clean fill light while walking or filming on location.',
         amazonQuery: 'magsafe+portable+led+video+light',
       });
     }
 
     // 2. Audio Selection
-    if (budget === 'budget') {
+    if (format === 'faceless') {
       items.push({
         category: 'Audio',
-        name: 'Dual Plug-and-Play Wireless Lavalier Mics (USB-C / iOS)',
-        why: 'Delivers isolated 320kbps dialogue without wires or setup delays.',
+        name: 'USB Cardioid Voiceover Mic & Boom Arm',
+        why: 'Clean, close-up voice clarity is everything when your voice carries the entire video.',
+        amazonQuery: 'usb+podcast+microphone+boom+arm+kit',
+      });
+    } else if (budget === 'budget') {
+      items.push({
+        category: 'Audio',
+        name: 'Plug-and-Play Wireless Clip-On Mics (USB-C / iOS)',
+        why: 'Gives you crisp voice audio across the room with zero cables or receiver setup.',
         amazonQuery: 'wireless+lavalier+microphone+for+phone+usb+c',
       });
     } else if (budget === 'mid') {
       items.push({
         category: 'Audio',
-        name: 'Compact Dual Wireless Mic System (DJI Mic 2 / Hollyland)',
-        why: 'Includes internal 32-bit float backup recording to prevent clipped audio.',
+        name: 'Dual Wireless Mic System (DJI Mic 2 / Hollyland)',
+        why: 'Includes onboard backup recording so a sudden loud laugh or wind gust never ruins a take.',
         amazonQuery: 'dji+mic+2+wireless+lavalier+microphone',
       });
     } else {
       items.push({
         category: 'Audio',
-        name: 'XLR Dynamic Podcast Mic & USB Interface Kit',
-        why: 'Broadcast-quality voice clarity with background noise rejection.',
+        name: 'XLR Dynamic Broadcast Mic & Audio Interface',
+        why: 'Rich, broadcast-grade vocal tone that rejects background fan and room noise.',
         amazonQuery: 'xlr+dynamic+microphone+audio+interface+bundle',
       });
     }
 
-    // 3. Stabilization / Rig Selection
+    // 3. Tripod / Stabilization
     if (environment === 'mobile') {
       items.push({
-        category: 'Stabilization',
-        name: '3-Axis Smartphone Tracking Gimbal (DJI / Insta360)',
-        why: 'Keeps face framing locked in 9:16 vertical safe zones while walking.',
+        category: 'Camera Mount',
+        name: '3-Axis Phone Tracking Gimbal (DJI / Insta360)',
+        why: 'Smooths out footsteps and keeps your face centered inside the 9:16 safe box while moving.',
         amazonQuery: 'smartphone+gimbal+stabilizer+tracking',
       });
     } else {
       items.push({
-        category: 'Stabilization',
-        name: '360-Degree Rotating 60-Inch Phone Tripod Stand',
-        why: 'Allows instant switching between 9:16 vertical and 16:9 horizontal framing.',
+        category: 'Camera Mount',
+        name: '360° Rotating Vertical & Horizontal Phone Tripod',
+        why: 'Flip between vertical 9:16 and widescreen 16:9 in one second without unscrewing your phone.',
         amazonQuery: 'rotating+vertical+phone+tripod+stand',
       });
     }
 
-    // 4. Storage Selection
+    // 4. Storage
     if (budget === 'budget') {
       items.push({
         category: 'Storage',
-        name: '1TB USB-C NVMe Portable SSD (SanDisk / Samsung)',
-        why: 'Edit 4K footage directly off external storage without clogging internal phone RAM.',
+        name: '1TB USB-C Portable SSD (SanDisk / Samsung)',
+        why: 'Offload heavy 60fps clips fast so your phone never runs out of storage mid-shoot.',
         amazonQuery: 'sandisk+extreme+1tb+portable+ssd',
       });
     } else {
       items.push({
         category: 'Storage',
-        name: '2TB Rugged Portable SSD + 8TB Desktop Cold Archive Drive',
-        why: 'Complete 3-2-1 backup strategy for long-term master footage preservation.',
+        name: '2TB Rugged Portable SSD + 8TB Desktop Backup Drive',
+        why: 'Edit off the fast SSD today and archive your finished master videos safely at home.',
         amazonQuery: 'external+desktop+hard+drive+8tb',
       });
     }
@@ -115,65 +124,67 @@ export default function StudioGearConfiguratorPage() {
         <span>Disclosure: As an Amazon Associate I earn from qualifying purchases.</span>
       </div>
 
-      <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
-        <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
-            Socials<span className="text-white">Fetcher</span>
-          </Link>
-          <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/" className="hover:text-indigo-400 transition">All Tools</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">Guides</Link>
-          </nav>
-        </div>
-      </header>
+      <SiteHeader />
 
-      <main className="flex-grow max-w-4xl mx-auto px-4 py-12 text-left">
+      <main className="flex-grow max-w-4xl mx-auto px-4 py-10 text-left w-full">
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex items-center gap-2">
           <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
           <span>/</span>
-          <span className="text-slate-200">Interactive Studio Gear Configurator</span>
+          <span className="text-slate-200">Studio Gear Configurator</span>
         </nav>
 
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
           <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
-            Interactive Hardware Picker
+            Practical Creator Gear Picker
           </span>
-          <span className="text-slate-500">• Amazon Associates Integrated</span>
+          <span className="text-slate-400">• No bloated shopping lists</span>
         </div>
 
         <h1 className="text-3xl sm:text-5xl font-extrabold mb-4 leading-tight text-white tracking-tight">
-          Interactive Creator Studio Gear Configurator
+          Creator Studio Gear Configurator
         </h1>
 
         <p className="text-slate-400 text-base sm:text-lg mb-8 leading-relaxed">
-          Configure your filming format, environment, and budget below to build an itemized camera, lighting, audio, and storage rig tailored to your exact workflow.
+          You don&apos;t need a $3,000 camera to make great videos—good audio and one clean light matter way more. Pick your video style, room setup, and budget below for a simple 4-piece gear checklist.
         </p>
 
         {/* Configurator Controls */}
         <div className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-slate-800 mb-10 shadow-xl space-y-6">
           <div>
             <label className="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
-              1. Primary Content Format
+              1. What Are You Filming Most?
             </label>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               <button
                 type="button"
                 onClick={() => setFormat('tiktok')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${format === 'tiktok' ? 'bg-indigo-600 border-indigo-400 text-white' : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'}`}
+                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                  format === 'tiktok'
+                    ? 'bg-indigo-600 border-indigo-400 text-white'
+                    : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
+                }`}
               >
                 TikTok / Reels / Shorts (9:16)
               </button>
               <button
                 type="button"
                 onClick={() => setFormat('youtube')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${format === 'youtube' ? 'bg-indigo-600 border-indigo-400 text-white' : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'}`}
+                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                  format === 'youtube'
+                    ? 'bg-indigo-600 border-indigo-400 text-white'
+                    : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
+                }`}
               >
-                YouTube Long-Form / Podcast
+                YouTube Talking Head / Podcast
               </button>
               <button
                 type="button"
                 onClick={() => setFormat('faceless')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${format === 'faceless' ? 'bg-indigo-600 border-indigo-400 text-white' : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'}`}
+                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                  format === 'faceless'
+                    ? 'bg-indigo-600 border-indigo-400 text-white'
+                    : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
+                }`}
               >
                 Faceless / Voiceover Channel
               </button>
@@ -182,67 +193,91 @@ export default function StudioGearConfiguratorPage() {
 
           <div>
             <label className="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
-              2. Filming Environment
+              2. Where Do You Film?
             </label>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               <button
                 type="button"
                 onClick={() => setEnvironment('bedroom')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${environment === 'bedroom' ? 'bg-emerald-600 border-emerald-400 text-white' : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'}`}
+                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                  environment === 'bedroom'
+                    ? 'bg-emerald-600 border-emerald-400 text-white'
+                    : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
+                }`}
               >
-                Small Bedroom Setup
+                Small Bedroom / Desk Corner
               </button>
               <button
                 type="button"
                 onClick={() => setEnvironment('office')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${environment === 'office' ? 'bg-emerald-600 border-emerald-400 text-white' : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'}`}
+                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                  environment === 'office'
+                    ? 'bg-emerald-600 border-emerald-400 text-white'
+                    : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
+                }`}
               >
-                Dedicated Studio / Office
+                Dedicated Office / Studio Room
               </button>
               <button
                 type="button"
                 onClick={() => setEnvironment('mobile')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${environment === 'mobile' ? 'bg-emerald-600 border-emerald-400 text-white' : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'}`}
+                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                  environment === 'mobile'
+                    ? 'bg-emerald-600 border-emerald-400 text-white'
+                    : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
+                }`}
               >
-                On-the-Go / Outdoor Mobile
+                On-the-Go / Outdoor Walking
               </button>
             </div>
           </div>
 
           <div>
             <label className="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
-              3. Budget Tier
+              3. Your Budget Range
             </label>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               <button
                 type="button"
                 onClick={() => setBudget('budget')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${budget === 'budget' ? 'bg-amber-600 border-amber-400 text-white' : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'}`}
+                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                  budget === 'budget'
+                    ? 'bg-amber-600 border-amber-400 text-white'
+                    : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
+                }`}
               >
-                Starter Kit (~$50 - $150)
+                Starter Kit (~$50 – $150)
               </button>
               <button
                 type="button"
                 onClick={() => setBudget('mid')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${budget === 'mid' ? 'bg-amber-600 border-amber-400 text-white' : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'}`}
+                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                  budget === 'mid'
+                    ? 'bg-amber-600 border-amber-400 text-white'
+                    : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
+                }`}
               >
-                Creator Pro (~$150 - $400)
+                Creator Upgrade (~$150 – $400)
               </button>
               <button
                 type="button"
                 onClick={() => setBudget('pro')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${budget === 'pro' ? 'bg-amber-600 border-amber-400 text-white' : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'}`}
+                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                  budget === 'pro'
+                    ? 'bg-amber-600 border-amber-400 text-white'
+                    : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
+                }`}
               >
-                Studio Master ($500+)
+                Full Studio Setup ($500+)
               </button>
             </div>
           </div>
         </div>
 
         {/* Dynamic Itemized Recommendations */}
-        <section className="space-y-4">
+        <section className="space-y-4 mb-10">
           <h2 className="text-xl sm:text-2xl font-bold text-white">
-            Your Custom Itemized Creator Rig:
+            Your Recommended 4-Piece Setup
           </h2>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -253,7 +288,7 @@ export default function StudioGearConfiguratorPage() {
                     {item.category}
                   </span>
                   <h3 className="text-base font-bold text-white mb-1">{item.name}</h3>
-                  <p className="text-xs text-slate-400 mb-4">{item.why}</p>
+                  <p className="text-xs text-slate-400 mb-4 leading-relaxed">{item.why}</p>
                 </div>
 
                 <a
@@ -269,24 +304,7 @@ export default function StudioGearConfiguratorPage() {
           </div>
         </section>
 
-        {/* Cross-Link Hub */}
-        <section className="mt-12 pt-8 border-t border-slate-800">
-          <h2 className="text-base font-bold text-slate-200 mb-3">Related Guides &amp; Tools</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
-            <Link href="/blog/why-cross-posted-video-looks-blurry-fix" className="p-3.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
-              <strong className="text-white block mb-0.5">Blurry Upload Fix</strong>
-              <span className="text-slate-400">Bitrates, color spaces, and camera settings.</span>
-            </Link>
-            <Link href="/blog/format-vertical-video-tiktok-reels-shorts-no-black-bars" className="p-3.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
-              <strong className="text-white block mb-0.5">Vertical Safe Zones</strong>
-              <span className="text-slate-400">Interactive caption readability checker.</span>
-            </Link>
-            <Link href="/blog/how-to-organize-backup-social-videos-creator-vault" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
-              <strong className="text-white block mb-0.5">Creator Vault</strong>
-              <span className="text-slate-400">3-2-1 backup storage workflows.</span>
-            </Link>
-          </div>
-        </section>
+        <WorkflowBar />
       </main>
     </div>
   );
