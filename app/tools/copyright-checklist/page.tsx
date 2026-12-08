@@ -10,9 +10,9 @@ type VisualSource = 'original_camera' | 'reposted_clip' | 'transformative_commen
 type AccountType = 'personal_organic' | 'monetized_creator' | 'brand_sponsored';
 
 export default function CopyrightChecklistPage() {
-  const AMAZON_TAG = "socialsfetcher-20";
-  const EPIDEMIC_LINK = "https://share.epidemicsound.com/mvog5c";
-  const OPUSCLIP_LINK = "https://opus.pro/?via=waylon";
+  const AMAZON_TAG = 'socialsfetcher-20';
+  const EPIDEMIC_LINK = 'https://share.epidemicsound.com/mvog5c';
+  const OPUSCLIP_LINK = 'https://opus.pro/?via=waylon';
 
   const [audioSource, setAudioSource] = useState<AudioSource>('tiktok_library');
   const [visualSource, setVisualSource] = useState<VisualSource>('original_camera');
@@ -27,44 +27,50 @@ export default function CopyrightChecklistPage() {
       riskScore += 55;
       flags.push({
         level: 'high',
-        title: 'Commercial / Unlicensed Music Detected',
-        detail: 'Uploading mainstream songs directly inside your video file triggers automated Content ID muting, blocked monetization, and potential copyright strikes across YouTube Shorts, Reels, and TikTok.',
+        title: 'Commercial Song / Unlicensed Audio File',
+        detail:
+          'Baking a mainstream song directly into your video file usually triggers automated Content ID muting, blocked monetization, or copyright claims on YouTube Shorts, Reels, and TikTok.',
       });
     } else if (audioSource === 'tiktok_library') {
       if (crossPosting) {
         riskScore += 45;
         flags.push({
           level: 'high',
-          title: 'Cross-Platform Audio License Violation',
-          detail: 'TikTok in-app sounds are only cleared inside TikTok. Downloading and reposting that video to YouTube Shorts or Instagram Reels frequently causes muted audio or demonetization.',
+          title: 'Cross-Posting In-App Audio Risk',
+          detail:
+            'TikTok in-app sounds are only licensed inside TikTok. Saving that video and uploading it to Reels or YouTube Shorts frequently leads to muted audio or demonetization.',
         });
       }
       if (accountType === 'brand_sponsored' || accountType === 'monetized_creator') {
         riskScore += 30;
         flags.push({
           level: 'warn',
-          title: 'Commercial / Monetization Library Restriction',
-          detail: 'Standard in-app trending tracks cannot be used in sponsored brand deals, boosted posts, or business accounts without a direct commercial license.',
+          title: 'Sponsored & Monetized Audio Restriction',
+          detail:
+            'Standard trending sounds are generally restricted for paid brand deals, Spark Ads, or business profiles without a commercial license.',
         });
       }
       if (!crossPosting && accountType === 'personal_organic') {
         flags.push({
           level: 'safe',
-          title: 'Cleared for Single-Platform Organic Post',
-          detail: 'Safe for organic personal posts on that single platform, provided you do not export and cross-post the audio elsewhere.',
+          title: 'Typically Safe for Single-App Organic Posts',
+          detail:
+            'Generally fine for non-sponsored organic posts inside that one app, as long as you do not export and repost the audio elsewhere.',
         });
       }
     } else if (audioSource === 'epidemic_licensed') {
       flags.push({
         level: 'safe',
-        title: 'Direct Cross-Platform Commercial Clearance',
-        detail: 'Tracks licensed through Epidemic Sound (with safelisted channels) are cleared forever across YouTube, TikTok, Instagram, podcasts, and sponsored brand content.',
+        title: 'Cleared for Cross-Platform & Sponsored Use',
+        detail:
+          'Tracks licensed through Epidemic Sound (with your channels linked) are cleared for YouTube, TikTok, Instagram, and sponsored brand content.',
       });
     } else {
       flags.push({
         level: 'safe',
-        title: '100% Original Audio / Voiceover',
-        detail: 'Original voiceovers and self-produced audio carry zero third-party music claim risk and qualify for full creator fund monetization.',
+        title: 'Original Voiceover / Self-Produced Audio',
+        detail:
+          'Recording your own voiceover or original audio avoids third-party music claims and keeps your video eligible for creator payouts.',
       });
     }
 
@@ -72,27 +78,29 @@ export default function CopyrightChecklistPage() {
       riskScore += 45;
       flags.push({
         level: 'high',
-        title: 'Unoriginal / Re-Uploaded Visual Content Flag',
-        detail: 'TikTok Creator Rewards and YouTube Shorts Partner Program disqualify unedited re-uploads. Add spoken commentary, face-cam reaction, or dynamic captions to make it transformative.',
+        title: 'Unedited Repost / Compilation Flag',
+        detail:
+          'TikTok Creator Rewards and YouTube Shorts typically disqualify unedited re-uploads. Add spoken commentary, face-cam reactions, or meaningful edits so the clip is clearly yours.',
       });
     } else if (visualSource === 'transformative_commentary') {
       riskScore += 10;
       flags.push({
         level: 'warn',
-        title: 'Transformative Fair-Use Editing Required',
-        detail: 'Ensure your voiceover, on-screen analysis, and visual cuts add clear educational or commentary value beyond the source clip.',
+        title: 'Make Sure Your Commentary Leads the Clip',
+        detail:
+          'Keep your voiceover, on-screen breakdown, and pacing front-and-center so viewers clearly get original commentary rather than a raw mirror of someone else’s video.',
       });
     } else {
       flags.push({
         level: 'safe',
-        title: 'Original Camera / Screen-Recorded Footage',
-        detail: 'Original visuals pass platform originality checks cleanly.',
+        title: 'Original Camera / Screen Recording',
+        detail: 'Filming your own footage or screen walkthrough passes platform originality checks cleanly.',
       });
     }
 
-    const finalRisk = Math.min(100, riskScore);
+    const finalRisk = Math.min(95, riskScore);
     const status =
-      finalRisk >= 45 ? 'HIGH RISK' : finalRisk >= 20 ? 'MODERATE CAUTION' : 'CLEARED TO PUBLISH';
+      finalRisk >= 45 ? 'HIGH MUTE / CLAIM RISK' : finalRisk >= 20 ? 'DOUBLE-CHECK BEFORE POSTING' : 'LOOKS GOOD TO POST';
 
     return { finalRisk, status, flags };
   };
@@ -102,7 +110,9 @@ export default function CopyrightChecklistPage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-slate-950 text-slate-100 font-sans">
       <div className="bg-slate-900 border-b border-slate-800 py-1.5 px-4 text-center text-[11px] text-slate-400">
-        <span>Disclosure: As an Amazon Associate I earn from qualifying purchases. We may earn commissions on software &amp; music licensing partner links.</span>
+        <span>
+          Disclosure: As an Amazon Associate I earn from qualifying purchases. We may earn commissions on software &amp; music licensing partner links.
+        </span>
       </div>
 
       <SiteHeader />
@@ -111,21 +121,21 @@ export default function CopyrightChecklistPage() {
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex items-center gap-2">
           <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
           <span>/</span>
-          <span className="text-slate-200">Copyright &amp; Demonetization Risk Checker</span>
+          <span className="text-slate-200">Copyright &amp; Mute Risk Checker</span>
         </nav>
 
         <div className="flex items-center gap-2 mb-3 text-xs font-semibold">
           <span className="bg-indigo-950 border border-indigo-700/60 text-indigo-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
-            Pre-Upload Compliance Audit
+            Pre-Upload Audio &amp; Originality Check
           </span>
-          <span className="text-slate-500">• TikTok Creator Rewards, Shorts &amp; Reels</span>
+          <span className="text-slate-400">• TikTok Creator Rewards, Shorts &amp; Reels</span>
         </div>
 
         <h1 className="text-3xl sm:text-5xl font-extrabold mb-4 leading-tight text-white tracking-tight">
-          Short-Form Copyright &amp; Demonetization Risk Checker
+          Short-Form Copyright &amp; Mute Risk Checker
         </h1>
         <p className="text-slate-400 text-base sm:text-lg mb-8 max-w-3xl leading-relaxed">
-          Verify whether your background music, extracted audio, and video clips are safe from muting, Content ID claims, and originality strikes before you hit publish.
+          Nothing kills momentum faster than spending hours editing a video only to have the audio muted or disqualified from payouts. Answer four quick questions below to spot common music and repost pitfalls before you publish.
         </p>
 
         {/* Interactive Audit Grid */}
@@ -133,7 +143,7 @@ export default function CopyrightChecklistPage() {
           <div className="lg:col-span-7 bg-slate-900 p-6 rounded-2xl border border-slate-800 shadow-xl space-y-6">
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
-                1. Where did your background music / audio come from?
+                1. Where did your background music or audio come from?
               </label>
               <select
                 value={audioSource}
@@ -141,15 +151,15 @@ export default function CopyrightChecklistPage() {
                 className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500"
               >
                 <option value="tiktok_library">In-App TikTok / Reels Trending Sound</option>
-                <option value="commercial_song">Commercial Song / Extracted MP3 from Another Video</option>
+                <option value="commercial_song">Commercial Song / MP3 Saved from Another Video</option>
                 <option value="epidemic_licensed">Epidemic Sound / Direct Royalty-Free License</option>
-                <option value="original_voice">100% Original Voiceover / No Music</option>
+                <option value="original_voice">Original Voiceover / No Background Music</option>
               </select>
             </div>
 
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
-                2. What type of video footage are you publishing?
+                2. What kind of video footage are you posting?
               </label>
               <select
                 value={visualSource}
@@ -157,23 +167,23 @@ export default function CopyrightChecklistPage() {
                 className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500"
               >
                 <option value="original_camera">Original Camera / Phone Recording</option>
-                <option value="transformative_commentary">Transformative Reaction / Commentary / Podcast Clip</option>
+                <option value="transformative_commentary">Reaction / Commentary / Podcast Clip with Voiceover</option>
                 <option value="reposted_clip">Unedited Repost / Compilation Clip</option>
               </select>
             </div>
 
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
-                3. Account &amp; Monetization Goal
+                3. How are you monetizing this post?
               </label>
               <select
                 value={accountType}
                 onChange={(e) => setAccountType(e.target.value as AccountType)}
                 className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500"
               >
-                <option value="monetized_creator">Monetized Creator (YouTube Shorts / TikTok Rewards)</option>
-                <option value="brand_sponsored">Brand Deal / Sponsored Post / Business Account</option>
-                <option value="personal_organic">Personal Account (Non-Monetized Organic)</option>
+                <option value="monetized_creator">Creator Payouts (YouTube Shorts / TikTok Rewards)</option>
+                <option value="brand_sponsored">Sponsored Brand Deal / Business Account</option>
+                <option value="personal_organic">Personal Account (Just Growing / Not Monetized)</option>
               </select>
             </div>
 
@@ -185,7 +195,7 @@ export default function CopyrightChecklistPage() {
                 className="w-4 h-4 accent-indigo-500"
               />
               <span className="text-xs text-slate-200 font-medium">
-                I plan to cross-post this exact video file to multiple platforms (TikTok + Reels + Shorts)
+                I plan to post this same video file across multiple apps (TikTok + Reels + Shorts)
               </span>
             </label>
           </div>
@@ -193,10 +203,10 @@ export default function CopyrightChecklistPage() {
           <div className="lg:col-span-5 bg-slate-900 p-6 rounded-2xl border border-indigo-500/40 shadow-xl space-y-5">
             <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 text-center">
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">
-                Pre-Upload Clearance Status
+                Pre-Upload Check Result
               </span>
               <div
-                className={`text-2xl font-extrabold tracking-tight ${
+                className={`text-xl sm:text-2xl font-extrabold tracking-tight ${
                   audit.finalRisk >= 45
                     ? 'text-red-400'
                     : audit.finalRisk >= 20
@@ -207,7 +217,7 @@ export default function CopyrightChecklistPage() {
                 {audit.status}
               </div>
               <span className="text-xs text-slate-400 mt-1 block">
-                Estimated Claim / Mute Risk: <strong className="text-white">{audit.finalRisk}%</strong>
+                Estimated Mute / Flag Risk: <strong className="text-white">{audit.finalRisk}%</strong> (general guidance, not legal advice)
               </span>
             </div>
 
@@ -234,13 +244,13 @@ export default function CopyrightChecklistPage() {
 
             <div className="p-4 rounded-xl bg-indigo-950/50 border border-indigo-500/40 space-y-2">
               <span className="text-[10px] font-bold text-indigo-400 uppercase tracking-wider block">
-                100% Copyright-Safe Audio Solution
+                Worry-Free Music &amp; Sound Effects
               </span>
               <h3 className="text-xs font-bold text-white">
-                Eliminate Muted Reels &amp; Demonetization Forever
+                Keep Your Audio Safe Across Every App &amp; Brand Deal
               </h3>
               <p className="text-[11px] text-slate-300 leading-relaxed">
-                Get unlimited access to 55,000+ studio tracks and 250,000+ sound effects cleared forever across YouTube, TikTok, Reels, and brand deals.
+                Get unlimited access to 55,000+ studio tracks and 250,000+ sound effects cleared for YouTube, TikTok, Reels, and sponsored posts.
               </p>
               <a
                 href={EPIDEMIC_LINK}
@@ -258,13 +268,13 @@ export default function CopyrightChecklistPage() {
         <section className="p-6 rounded-2xl bg-slate-900 border border-purple-500/40 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-8">
           <div className="space-y-1 max-w-2xl">
             <span className="text-[10px] font-bold uppercase tracking-wider text-purple-400">
-              Originality &amp; Repurposing AI
+              Originality &amp; Clip Editing
             </span>
             <h2 className="text-base font-bold text-white">
-              Make Repurposed Clips Transformative with Dynamic Captions &amp; AI B-Roll
+              Turn Long Podcasts into Dynamic Vertical Clips with OpusClip
             </h2>
             <p className="text-xs text-slate-300 leading-relaxed">
-              Automatically reframe horizontal podcasts, highlight active speakers, and layer animated captions so your clips pass platform originality checks.
+              Automatically reframe horizontal speakers, add animated captions, and tighten cuts so your podcast or commentary clips feel native to vertical feeds.
             </p>
           </div>
           <a
@@ -273,7 +283,7 @@ export default function CopyrightChecklistPage() {
             rel="noopener noreferrer sponsored"
             className="px-5 py-3 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs transition shrink-0 shadow-md"
           >
-            Repurpose Safely in OpusClip →
+            Repurpose Clips in OpusClip →
           </a>
         </section>
 
@@ -281,22 +291,22 @@ export default function CopyrightChecklistPage() {
         <section className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-xl space-y-4">
           <div className="flex items-center justify-between">
             <span className="text-[10px] font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
-              100% Original Audio Gear
+              Crisp Voiceover Gear
             </span>
-            <span className="text-xs text-slate-400">Amazon Studio Gear</span>
+            <span className="text-xs text-slate-400">Amazon Studio Picks</span>
           </div>
           <h2 className="text-xl font-bold text-white">
-            Record Transformative Voiceovers That Pass Originality Checks
+            Record Clean Voiceovers That Stand Out in Busy Feeds
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            Adding your own studio-quality voiceover commentary is the single most reliable way to transform reaction or news clips into original, monetizable content:
+            Adding your own clear voiceover commentary is one of the easiest ways to turn reaction or news clips into original, monetizable videos:
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-xs">
             <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col justify-between">
               <div>
-                <span className="text-indigo-400 font-bold block mb-1">1. USB Podcast &amp; Voiceover Microphone Bundles</span>
-                <p className="text-slate-400 mb-3">Plug-and-play cardioid mics with boom arms for broadcast-grade commentary tracks without background hiss.</p>
+                <span className="text-indigo-400 font-bold block mb-1">1. USB Podcast &amp; Voiceover Mic Kits</span>
+                <p className="text-slate-400 mb-3">Plug-and-play mics with boom arms for warm, clear commentary tracks without room echo.</p>
               </div>
               <a
                 href={`https://www.amazon.com/s?k=usb+podcast+microphone+boom+arm+kit&tag=${AMAZON_TAG}`}
@@ -310,8 +320,8 @@ export default function CopyrightChecklistPage() {
 
             <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col justify-between">
               <div>
-                <span className="text-indigo-400 font-bold block mb-1">2. Closed-Back Studio Monitoring Headphones</span>
-                <p className="text-slate-400 mb-3">Verify voice-to-music balance and catch background audio bleed before publishing to Shorts or Reels.</p>
+                <span className="text-indigo-400 font-bold block mb-1">2. Closed-Back Studio Headphones</span>
+                <p className="text-slate-400 mb-3">Hear your exact voice-to-music levels so background music never drowns out what you&apos;re saying.</p>
               </div>
               <a
                 href={`https://www.amazon.com/s?k=closed+back+studio+monitoring+headphones&tag=${AMAZON_TAG}`}
