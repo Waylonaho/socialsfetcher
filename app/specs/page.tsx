@@ -62,7 +62,7 @@ export default function VideoSpecsReferencePage() {
           2026 Video Export Specs &amp; Safe-Zone Cheat Sheet
         </h1>
         <p className="text-slate-400 text-base sm:text-lg mb-8 max-w-3xl leading-relaxed">
-          Ever export a crystal-clear video only to watch it turn blurry or get covered up by buttons after you post? Use these exact export numbers and screen margins for <strong>TikTok, Instagram Reels, YouTube Shorts, and X</strong> so your videos stay crisp and easy to read.
+          Ever export a crystal-clear video only to watch it turn blurry or get covered up by buttons after you post? Use these export numbers and screen margins for <strong>TikTok, Instagram Reels, YouTube Shorts, and X</strong> so your videos stay crisp and easy to read.
         </p>
 
         {/* Free Downloadable Creator Pack */}
@@ -77,7 +77,7 @@ export default function VideoSpecsReferencePage() {
             Download Our 2026 Safe-Zone PNG Overlays, Viral Hook Playbook &amp; Media Kit
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            Drop the transparent 1080 × 1920 PNG guides directly onto a track above your edit so you never place captions behind the like buttons or caption bar again.
+            Drop the transparent 1080 × 1920 PNG guides directly onto a track above your edit so you don&apos;t place captions behind the like buttons or caption bar.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-bold">
             <a
@@ -104,13 +104,73 @@ export default function VideoSpecsReferencePage() {
           </div>
         </section>
 
+        {/* Visual 4-Card Safe-Zone PNG Preview Gallery */}
+        <section className="mb-10 space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-xl sm:text-2xl font-bold text-white">
+              Visual 1080 × 1920 Safe-Zone Guide Previews
+            </h2>
+            <a
+              href="/downloads/socialsfetcher-safe-zones-2026.zip"
+              download
+              className="text-xs font-bold text-indigo-400 hover:text-indigo-300 underline"
+            >
+              Download All 4 Transparent PNGs (.ZIP) →
+            </a>
+          </div>
+          <p className="text-xs sm:text-sm text-slate-400">
+            Here is what each transparent overlay inside the free zip pack looks like when placed above your 9:16 timeline:
+          </p>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+            {[
+              {
+                title: 'TikTok Safe Zone',
+                sub: 'Safe: 880 × 1350 px',
+                img: '/images/safe-zones/tiktok-safe-zone-1080x1920.png',
+              },
+              {
+                title: 'Instagram Reels',
+                sub: 'Safe: 885 × 1320 px',
+                img: '/images/safe-zones/instagram-reels-safe-zone-1080x1920.png',
+              },
+              {
+                title: 'YouTube Shorts',
+                sub: 'Safe: 870 × 1420 px',
+                img: '/images/safe-zones/youtube-shorts-safe-zone-1080x1920.png',
+              },
+              {
+                title: 'Universal Master',
+                sub: 'Safe: 870 × 1290 px',
+                img: '/images/safe-zones/universal-master-safe-zone-1080x1920.png',
+              },
+            ].map((card) => (
+              <div
+                key={card.title}
+                className="p-3 rounded-2xl bg-slate-900 border border-slate-800 flex flex-col items-center text-center space-y-2"
+              >
+                <div className="w-full aspect-[9/16] rounded-xl bg-slate-950 border border-slate-800 overflow-hidden flex items-center justify-center">
+                  <img
+                    src={card.img}
+                    alt={`${card.title} 1080x1920 overlay guide`}
+                    className="w-full h-full object-contain"
+                  />
+                </div>
+                <div>
+                  <strong className="text-xs text-white block">{card.title}</strong>
+                  <span className="text-[11px] font-mono text-emerald-400">{card.sub}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
         {/* Master Spec Comparison Table */}
         <section className="mb-10 space-y-4">
           <h2 className="text-xl sm:text-2xl font-bold text-white">
             1. Best Export Settings by Platform (2026)
           </h2>
           <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-            If you export at a massive 50 Mbps bitrate, social apps aggressively compress your file on upload and smear the details. Stick inside these sweet spots so the platform leaves your video quality alone:
+            If you export at a massive 50 Mbps bitrate, social apps aggressively compress your file on upload and smear fine details. Stick inside these typical sweet spots so the platform preserves your sharpness:
           </p>
           <div className="overflow-x-auto rounded-2xl border border-slate-800 shadow-xl">
             <table className="w-full text-left text-xs">
@@ -171,7 +231,7 @@ export default function VideoSpecsReferencePage() {
             </Link>
           </div>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            If you post the same clip to all three apps, keep your text and faces inside the <strong>Universal Center Safe Box (870 × 1290 px)</strong>—leaving 210 px at the top, 420 px at the bottom, 60 px on the left, and 150 px on the right[span_2](start_span)[span_2](end_span):
+            If you post the same clip to all three apps, keep your text and faces inside the <strong>Universal Center Safe Box (870 × 1290 px)</strong>—leaving 210 px at the top, 420 px at the bottom, 60 px on the left, and 150 px on the right:
           </p>
 
           <div className="overflow-x-auto rounded-2xl border border-slate-800">
