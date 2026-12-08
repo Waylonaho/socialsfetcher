@@ -5,9 +5,9 @@ import QuickCopyBar from '@/components/QuickCopyBar';
 import WorkflowBar from '@/components/WorkflowBar';
 
 export const metadata: Metadata = {
-  title: '2026 Social Media Video Specs, Bitrates & Safe-Zone Dimensions (Cheat Sheet)',
+  title: '2026 Video Upload Specs & Safe-Zone Cheat Sheet (TikTok, Reels, Shorts & X)',
   description:
-    'Complete 2026 technical reference for TikTok, Instagram Reels, YouTube Shorts, and X video uploads: exact pixel resolutions, safe-zone margins, max file sizes, and target bitrates.',
+    'The exact export settings, bitrates, file size limits, and screen safe-zone margins so your vertical videos stay sharp and readable on TikTok, Reels, YouTube Shorts, and X.',
   alternates: {
     canonical: 'https://www.socialsfetcher.com/specs',
   },
@@ -22,10 +22,10 @@ export default function VideoSpecsReferencePage() {
     '@type': 'TechArticle',
     headline: '2026 Social Media Video Specs, Bitrates & Safe-Zone Dimensions',
     description:
-      'Verified 2026 upload specifications, pixel safe zones, audio sample rates, and bitrate caps for TikTok, Instagram Reels, YouTube Shorts, and X.',
+      'Updated 2026 upload specs, screen safe zones, audio settings, and bitrate targets for TikTok, Instagram Reels, YouTube Shorts, and X.',
     author: {
       '@type': 'Organization',
-      name: 'SocialsFetcher Studio Team',
+      name: 'SocialsFetcher',
     },
   };
 
@@ -53,32 +53,74 @@ export default function VideoSpecsReferencePage() {
 
         <div className="flex flex-wrap items-center gap-2 mb-3 text-xs font-semibold">
           <span className="bg-indigo-950 border border-indigo-700/60 text-indigo-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
-            Verified 2026 Technical Reference
+            2026 Creator Cheat Sheet
           </span>
-          <span className="text-slate-400">• Tested by SocialsFetcher Studio Team</span>
+          <span className="text-slate-400">• Tested across iOS, Android &amp; Desktop uploads</span>
         </div>
 
         <h1 className="text-3xl sm:text-5xl font-extrabold mb-4 leading-tight text-white tracking-tight">
-          2026 Social Media Video Specs, Bitrates &amp; Safe-Zone Cheat Sheet
+          2026 Video Export Specs &amp; Safe-Zone Cheat Sheet
         </h1>
         <p className="text-slate-400 text-base sm:text-lg mb-8 max-w-3xl leading-relaxed">
-          Bookmarkable engineering specifications for vertical and horizontal video exports across <strong>TikTok, Instagram Reels, YouTube Shorts, and X (Twitter)</strong>. Match these export settings to prevent aggressive server-side re-compression.
+          Ever export a crystal-clear video only to watch it turn blurry or get covered up by buttons after you post? Use these exact export numbers and screen margins for <strong>TikTok, Instagram Reels, YouTube Shorts, and X</strong> so your videos stay crisp and easy to read.
         </p>
+
+        {/* Free Downloadable Creator Pack */}
+        <section className="mb-10 p-6 rounded-2xl bg-gradient-to-br from-indigo-950/80 via-slate-900 to-slate-900 border border-indigo-500/40 shadow-xl space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-300 bg-indigo-950 border border-indigo-700/60 px-2.5 py-0.5 rounded-full">
+              Free Editing &amp; Growth Pack (No Email Required)
+            </span>
+            <span className="text-xs text-slate-400">Works in CapCut, Premiere &amp; DaVinci Resolve</span>
+          </div>
+          <h2 className="text-xl font-bold text-white">
+            Download Our 2026 Safe-Zone PNG Overlays, Viral Hook Playbook &amp; Media Kit
+          </h2>
+          <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Drop the transparent 1080 × 1920 PNG guides directly onto a track above your edit so you never place captions behind the like buttons or caption bar again.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-bold">
+            <a
+              href="/downloads/socialsfetcher-safe-zones-2026.zip"
+              download
+              className="py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-center transition shadow-md"
+            >
+              ⬇️ Safe-Zone PNG Pack (.ZIP)
+            </a>
+            <a
+              href="/downloads/socialsfetcher-viral-hook-playbook-2026.pdf"
+              download
+              className="py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 text-center transition"
+            >
+              ⬇️ 50-Hook Retention Playbook (PDF)
+            </a>
+            <a
+              href="/downloads/socialsfetcher-creator-media-kit-2026.pdf"
+              download
+              className="py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 text-center transition"
+            >
+              ⬇️ Sponsorship Media Kit (PDF)
+            </a>
+          </div>
+        </section>
 
         {/* Master Spec Comparison Table */}
         <section className="mb-10 space-y-4">
           <h2 className="text-xl sm:text-2xl font-bold text-white">
-            1. Master Resolution, Frame Rate &amp; Bitrate Matrix (2026)
+            1. Best Export Settings by Platform (2026)
           </h2>
+          <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+            If you export at a massive 50 Mbps bitrate, social apps aggressively compress your file on upload and smear the details. Stick inside these sweet spots so the platform leaves your video quality alone:
+          </p>
           <div className="overflow-x-auto rounded-2xl border border-slate-800 shadow-xl">
             <table className="w-full text-left text-xs">
               <thead className="bg-slate-900 text-slate-300 uppercase">
                 <tr>
                   <th className="p-4">Platform</th>
-                  <th className="p-4">Ideal Dimensions</th>
-                  <th className="p-4">Target Bitrate</th>
+                  <th className="p-4">Resolution</th>
+                  <th className="p-4">Sweet-Spot Bitrate</th>
                   <th className="p-4">Max File Size</th>
-                  <th className="p-4">Audio Codec</th>
+                  <th className="p-4">Audio Settings</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-800 bg-slate-950 text-slate-300">
@@ -87,7 +129,7 @@ export default function VideoSpecsReferencePage() {
                   <td className="p-4 font-mono">1080 × 1920 (9:16)</td>
                   <td className="p-4 text-emerald-400 font-mono">10–14 Mbps (60fps)</td>
                   <td className="p-4">287 MB (iOS) / 500 MB (Web)</td>
-                  <td className="p-4">AAC-LC, 44.1/48 kHz, 192+ kbps</td>
+                  <td className="p-4">AAC, 44.1/48 kHz, 192+ kbps</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-bold text-white">Instagram Reels</td>
@@ -98,17 +140,17 @@ export default function VideoSpecsReferencePage() {
                 </tr>
                 <tr>
                   <td className="p-4 font-bold text-white">YouTube Shorts</td>
-                  <td className="p-4 font-mono">1080 × 1920 / 2160 × 3840</td>
+                  <td className="p-4 font-mono">1080 × 1920 / 4K</td>
                   <td className="p-4 text-emerald-400 font-mono">12–15 Mbps (1080p) / 45 Mbps (4K)</td>
                   <td className="p-4">Up to 256 GB (3 mins max)</td>
-                  <td className="p-4">AAC-LC, 48 kHz, 320 kbps</td>
+                  <td className="p-4">AAC, 48 kHz, 320 kbps</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-bold text-white">X (Twitter)</td>
                   <td className="p-4 font-mono">1080 × 1920 or 1920 × 1080</td>
                   <td className="p-4 text-emerald-400 font-mono">8–12 Mbps (60fps)</td>
                   <td className="p-4">512 MB (Free) / 8 GB (Premium)</td>
-                  <td className="p-4">AAC-LC, 44.1 kHz, 128+ kbps</td>
+                  <td className="p-4">AAC, 44.1 kHz, 128+ kbps</td>
                 </tr>
               </tbody>
             </table>
@@ -119,17 +161,17 @@ export default function VideoSpecsReferencePage() {
         <section className="mb-10 space-y-4">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <h2 className="text-xl sm:text-2xl font-bold text-white">
-              2. UI Overlay &amp; Caption Safe-Zone Pixel Margins (1080 × 1920 Canvas)
+              2. Where Buttons Cover Your Video (1080 × 1920 Margins)
             </h2>
             <Link
               href="/tools/safe-zone-canvas"
               className="text-xs font-bold text-indigo-400 hover:text-indigo-300"
             >
-              Test Your Frame Live in Safe-Zone Canvas →
+              Preview Your Screenshot Live →
             </Link>
           </div>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            Keep burned-in captions, hooks, and CTAs inside the <strong>Universal Center Safe Box (840 × 1250 px)</strong> so native buttons never block your text:
+            If you post the same clip to all three apps, keep your text and faces inside the <strong>Universal Center Safe Box (870 × 1290 px)</strong>—leaving 210 px at the top, 420 px at the bottom, 60 px on the left, and 150 px on the right[span_2](start_span)[span_2](end_span):
           </p>
 
           <div className="overflow-x-auto rounded-2xl border border-slate-800">
@@ -137,9 +179,10 @@ export default function VideoSpecsReferencePage() {
               <thead className="bg-slate-900 text-slate-300 uppercase">
                 <tr>
                   <th className="p-4">Platform</th>
-                  <th className="p-4">Top Margin (Search / Tabs)</th>
-                  <th className="p-4">Bottom Margin (Captions / Audio)</th>
-                  <th className="p-4">Right Margin (Like / Share Stack)</th>
+                  <th className="p-4">Top (Search / Tabs)</th>
+                  <th className="p-4">Bottom (Captions / Audio)</th>
+                  <th className="p-4">Right (Like / Share Icons)</th>
+                  <th className="p-4">Safe Box Size</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-800 bg-slate-950 text-slate-300">
@@ -148,18 +191,28 @@ export default function VideoSpecsReferencePage() {
                   <td className="p-4 font-mono text-amber-400">150 px</td>
                   <td className="p-4 font-mono text-red-400">420 px</td>
                   <td className="p-4 font-mono text-amber-400">140 px</td>
+                  <td className="p-4 font-mono text-emerald-400">880 × 1350 px</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-bold text-white">Instagram Reels</td>
                   <td className="p-4 font-mono text-amber-400">210 px</td>
                   <td className="p-4 font-mono text-red-400">390 px</td>
                   <td className="p-4 font-mono text-amber-400">135 px</td>
+                  <td className="p-4 font-mono text-emerald-400">885 × 1320 px</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-bold text-white">YouTube Shorts</td>
                   <td className="p-4 font-mono text-amber-400">140 px</td>
                   <td className="p-4 font-mono text-red-400">360 px</td>
                   <td className="p-4 font-mono text-amber-400">150 px</td>
+                  <td className="p-4 font-mono text-emerald-400">870 × 1420 px</td>
+                </tr>
+                <tr className="bg-slate-900/50">
+                  <td className="p-4 font-bold text-indigo-300">Universal Master (All 3)</td>
+                  <td className="p-4 font-mono text-amber-400">210 px</td>
+                  <td className="p-4 font-mono text-red-400">420 px</td>
+                  <td className="p-4 font-mono text-amber-400">150 px</td>
+                  <td className="p-4 font-mono text-emerald-400">870 × 1290 px</td>
                 </tr>
               </tbody>
             </table>
@@ -171,8 +224,8 @@ export default function VideoSpecsReferencePage() {
           title="1-Click Export & Naming Presets"
           items={[
             { label: 'Universal 1080p Vertical Export', value: '1080x1920 | H.264 High | 60fps | 12 Mbps CBR | AAC 48kHz' },
-            { label: 'Master Archive File Naming Template', value: '2026-11_Platform_HookTopic_1080p60_MASTER.mp4' },
-            { label: 'Safe-Zone Center Margin Rule', value: 'Top: 210px | Bottom: 420px | Left: 60px | Right: 150px' },
+            { label: 'Clean Project File Name', value: '2026-12_Platform_HookTopic_1080p60_MASTER.mp4' },
+            { label: 'Universal Safe-Zone Margins', value: 'Top: 210px | Bottom: 420px | Left: 60px | Right: 150px' },
             { label: 'FTC Affiliate Disclosure Line', value: 'Disclosure: As an Amazon Associate I earn from qualifying purchases.' },
           ]}
         />
@@ -182,13 +235,13 @@ export default function VideoSpecsReferencePage() {
           <div className="p-6 rounded-2xl bg-slate-900 border border-purple-500/40 flex flex-col justify-between space-y-4">
             <div>
               <span className="text-[10px] font-bold text-purple-400 uppercase tracking-wider">
-                Automated Spec Formatting
+                Skip Manual Cropping
               </span>
               <h3 className="text-base font-bold text-white mt-1 mb-1">
-                Auto-Crop &amp; Export to Exact 9:16 Specs with OpusClip
+                Let OpusClip Frame Your Speakers &amp; Captions Automatically
               </h3>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Skip manual sequence setup—OpusClip automatically tracks active speakers, places captions inside safe margins, and renders 1080p MP4 masters.
+                Paste a long YouTube or podcast link and OpusClip automatically tracks faces, keeps captions out of the bottom danger zone, and exports ready-to-post 1080p clips.
               </p>
             </div>
             <a
@@ -197,20 +250,20 @@ export default function VideoSpecsReferencePage() {
               rel="noopener noreferrer sponsored"
               className="block text-center py-3 px-4 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs transition"
             >
-              Auto-Format Clips in OpusClip →
+              Try OpusClip Auto-Framing Free →
             </a>
           </div>
 
           <div className="p-6 rounded-2xl bg-slate-900 border border-indigo-500/40 flex flex-col justify-between space-y-4">
             <div>
               <span className="text-[10px] font-bold text-indigo-400 uppercase tracking-wider">
-                48kHz Commercial Audio
+                Copyright-Safe Music &amp; SFX
               </span>
               <h3 className="text-base font-bold text-white mt-1 mb-1">
-                Download High-Bitrate Stems &amp; SFX on Epidemic Sound
+                Clean Audio Tracks That Won&apos;t Mute Your Videos
               </h3>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Export uncompressed WAV and 320kbps tracks cleared for monetization across YouTube Shorts, TikTok Creator Rewards, and brand deals.
+                Grab 48 kHz studio tracks and subtle transition sound effects cleared for YouTube Shorts, TikTok Creator Rewards, and sponsored brand deals.
               </p>
             </div>
             <a
