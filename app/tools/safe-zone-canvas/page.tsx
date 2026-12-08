@@ -102,7 +102,7 @@ export default function SafeZoneCanvasPage() {
         </h1>
 
         <p className="text-slate-400 text-base sm:text-lg mb-8 leading-relaxed max-w-3xl">
-          Drop a screenshot of your video below to see if your captions, hooks, or face will get covered up by the like buttons, caption box, or search bar before you post.
+          Drop a screenshot of your video below—or load our sample 1080 × 1920 guide—to see if your captions, hooks, or face will get covered up by the like buttons, caption box, or search bar before you post.
         </p>
 
         {/* Tool Workspace Grid */}
@@ -151,7 +151,7 @@ export default function SafeZoneCanvasPage() {
               </div>
             </div>
 
-            {/* Step 2: Upload Frame */}
+            {/* Step 2: Upload Frame + 1-Click Sample Frame Toggle */}
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-3">
                 2. Drop a Screenshot of Your Edit
@@ -161,7 +161,7 @@ export default function SafeZoneCanvasPage() {
                 onDragLeave={() => setDragOver(false)}
                 onDrop={handleDrop}
                 onClick={() => fileInputRef.current?.click()}
-                className={`p-6 border-2 border-dashed rounded-xl text-center cursor-pointer transition ${
+                className={`p-5 border-2 border-dashed rounded-xl text-center cursor-pointer transition ${
                   dragOver ? 'border-indigo-500 bg-indigo-950/40' : 'border-slate-700 bg-slate-950 hover:border-slate-600'
                 }`}
               >
@@ -177,6 +177,25 @@ export default function SafeZoneCanvasPage() {
                   Tap to choose or drag your 9:16 screenshot here
                 </span>
                 <span className="text-[10px] text-slate-500 block">PNG, JPG, or WEBP (1080 × 1920 works best)</span>
+              </div>
+
+              <div className="mt-2.5 flex gap-2">
+                <button
+                  type="button"
+                  onClick={() => setImageSrc('/images/safe-zones/universal-master-safe-zone-1080x1920.png')}
+                  className="flex-grow py-2 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 font-bold text-xs transition"
+                >
+                  ⚡ Load Sample 1080 × 1920 Guide
+                </button>
+                {imageSrc && (
+                  <button
+                    type="button"
+                    onClick={() => setImageSrc(null)}
+                    className="py-2 px-3 rounded-xl bg-slate-950 border border-slate-800 hover:border-slate-700 text-slate-400 text-xs transition"
+                  >
+                    Clear
+                  </button>
+                )}
               </div>
             </div>
 
@@ -254,7 +273,7 @@ export default function SafeZoneCanvasPage() {
                     Preview Your Video Frame Here
                   </span>
                   <span className="text-[11px] text-slate-500 max-w-[220px]">
-                    Upload a screenshot on the left to make sure your text stays inside the green safe box.
+                    Upload a screenshot or tap &ldquo;Load Sample 1080 × 1920 Guide&rdquo; on the left to test safe zones.
                   </span>
                 </div>
               )}
