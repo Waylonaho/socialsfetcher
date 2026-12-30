@@ -23,6 +23,14 @@ function readStoredNumber(key: string, fallback: number, min: number, max: numbe
   return Number.isFinite(value) && value >= min && value <= max ? value : fallback;
 }
 
+function writeStored(key: string, value: string) {
+  try {
+    window.localStorage.setItem(key, value);
+  } catch {
+    // The editor remains usable if storage is unavailable.
+  }
+}
+
 function subscribeNoop() {
   return () => {};
 }
@@ -44,14 +52,22 @@ const DEFAULT_STORED_STATE: StoredTeleprompterState = {
 let cachedStoredState: StoredTeleprompterState | null = null;
 
 function getStoredState(): StoredTeleprompterState {
-  if (cachedStoredState) return cachedStoredState;
   const storedScript = readStored('sf_teleprompter_script');
-  cachedStoredState = {
+  const nextState = {
     script: storedScript ?? DEFAULT_SCRIPT,
     wpm: readStoredNumber('sf_teleprompter_wpm', 145, 90, 220),
     fontSize: readStoredNumber('sf_teleprompter_size', 36, 22, 64),
     isMirrored: readStored('sf_teleprompter_mirror') === 'true',
   };
+  if (
+    !cachedStoredState ||
+    cachedStoredState.script !== nextState.script ||
+    cachedStoredState.wpm !== nextState.wpm ||
+    cachedStoredState.fontSize !== nextState.fontSize ||
+    cachedStoredState.isMirrored !== nextState.isMirrored
+  ) {
+    cachedStoredState = nextState;
+  }
   return cachedStoredState;
 }
 
@@ -63,37 +79,39 @@ export default function CreatorTeleprompterPage() {
   const AMAZON_TAG = 'socialsfetcher-20';
   const OPUSCLIP_LINK = 'https://opus.pro/?via=waylon';
 
-  // Server snapshot stays default; the client snapshot reads local storage
-  // after hydration, avoiding both mismatch and effect-driven state updates.
+  // Show the server defaults during hydration, then read the saved draft.
+  // Local overrides take precedence only after the user edits a field.
   const storedState = useSyncExternalStore(subscribeNoop, getStoredState, getServerStoredState);
-  const isHydrated = useSyncExternalStore(subscribeNoop, () => true, () => false);
-  const [script, setScript] = useState<string>(storedState.script);
-  const [wpm, setWpm] = useState<number>(storedState.wpm);
-  const [fontSize, setFontSize] = useState<number>(storedState.fontSize);
-  const [isMirrored, setIsMirrored] = useState<boolean>(storedState.isMirrored);
+  const [scriptOverride, setScriptOverride] = useState<string | null>(null);
+  const [wpmOverride, setWpmOverride] = useState<number | null>(null);
+  const [fontSizeOverride, setFontSizeOverride] = useState<number | null>(null);
+  const [isMirroredOverride, setIsMirroredOverride] = useState<boolean | null>(null);
+  const script = scriptOverride ?? storedState.script;
+  const wpm = wpmOverride ?? storedState.wpm;
+  const fontSize = fontSizeOverride ?? storedState.fontSize;
+  const isMirrored = isMirroredOverride ?? storedState.isMirrored;
   const [isScrolling, setIsScrolling] = useState<boolean>(false);
   const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
   const [savedNotice, setSavedNotice] = useState<boolean>(false);
-  const hasHydratedRef = useRef(false);
   const scrollerRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    hasHydratedRef.current = isHydrated;
-  }, [isHydrated]);
-
-  // Do not let initial defaults overwrite a saved draft before hydration finishes.
-  useEffect(() => {
-    if (!hasHydratedRef.current) return;
-
-    try {
-      window.localStorage.setItem('sf_teleprompter_script', script);
-      window.localStorage.setItem('sf_teleprompter_wpm', String(wpm));
-      window.localStorage.setItem('sf_teleprompter_size', String(fontSize));
-      window.localStorage.setItem('sf_teleprompter_mirror', String(isMirrored));
-    } catch {
-      // Ignore storage errors (for example, private browsing or a blocked storage policy).
-    }
-  }, [script, wpm, fontSize, isMirrored]);
+  // Save only the field the user changed; hydration never writes defaults.
+  const setScript = (value: string) => {
+    setScriptOverride(value);
+    writeStored('sf_teleprompter_script', value);
+  };
+  const setWpm = (value: number) => {
+    setWpmOverride(value);
+    writeStored('sf_teleprompter_wpm', String(value));
+  };
+  const setFontSize = (value: number) => {
+    setFontSizeOverride(value);
+    writeStored('sf_teleprompter_size', String(value));
+  };
+  const setIsMirrored = (value: boolean) => {
+    setIsMirroredOverride(value);
+    writeStored('sf_teleprompter_mirror', String(value));
+  };
 
   const wordCount = script.trim() ? script.trim().split(/\s+/).length : 0;
   const estimatedSeconds = Math.round((wordCount / wpm) * 60);
