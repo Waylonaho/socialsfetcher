@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import InstallPrompt from '@/components/InstallPrompt';
 import SiteFooter from '@/components/SiteFooter';
+import { SpeedInsights } from '@vercel/speed-insights/next';
+import { Analytics } from '@vercel/analytics/next';
 
 export const viewport: Viewport = {
   themeColor: '#4f46e5',
@@ -62,6 +64,8 @@ export default function RootLayout({
         <div className="flex-grow">{children}</div>
         <SiteFooter />
         <InstallPrompt />
+        <SpeedInsights />
+        <Analytics />
       </body>
     </html>
   );

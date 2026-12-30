@@ -8,36 +8,27 @@ import WorkflowBar from '@/components/WorkflowBar';
 const DEFAULT_SCRIPT =
   "Stop scrolling if your short-form videos keep stalling at 200 views.\n\nMost viewers decide whether to swipe away in the first two or three seconds—before you ever reach your main point.\n\nInstead of opening with 'Hey guys, welcome back,' start directly with the mistake they want to avoid or the result they want.\n\nSave this script timer and test a tighter opening on your next video.";
 
+function readStored(key: string): string | null {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
 export default function CreatorTeleprompterPage() {
   const AMAZON_TAG = 'socialsfetcher-20';
   const OPUSCLIP_LINK = 'https://opus.pro/?via=waylon';
 
-  const [script, setScript] = useState<string>(DEFAULT_SCRIPT);
-  const [wpm, setWpm] = useState<number>(145);
-  const [fontSize, setFontSize] = useState<number>(36);
-  const [isMirrored, setIsMirrored] = useState<boolean>(false);
+  const [script, setScript] = useState<string>(() => readStored('sf_teleprompter_script') ?? DEFAULT_SCRIPT);
+  const [wpm, setWpm] = useState<number>(() => Number(readStored('sf_teleprompter_wpm')) || 145);
+  const [fontSize, setFontSize] = useState<number>(() => Number(readStored('sf_teleprompter_size')) || 36);
+  const [isMirrored, setIsMirrored] = useState<boolean>(() => readStored('sf_teleprompter_mirror') === 'true');
   const [isScrolling, setIsScrolling] = useState<boolean>(false);
   const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
   const [savedNotice, setSavedNotice] = useState<boolean>(false);
 
   const scrollerRef = useRef<HTMLDivElement>(null);
-
-  // Load saved preferences & draft from localStorage
-  useEffect(() => {
-    try {
-      const savedScript = localStorage.getItem('sf_teleprompter_script');
-      const savedWpm = localStorage.getItem('sf_teleprompter_wpm');
-      const savedSize = localStorage.getItem('sf_teleprompter_size');
-      const savedMirror = localStorage.getItem('sf_teleprompter_mirror');
-
-      if (savedScript !== null) setScript(savedScript);
-      if (savedWpm) setWpm(Number(savedWpm));
-      if (savedSize) setFontSize(Number(savedSize));
-      if (savedMirror) setIsMirrored(savedMirror === 'true');
-    } catch {
-      // Ignore storage errors in private browsing
-    }
-  }, []);
 
   // Save changes automatically
   useEffect(() => {

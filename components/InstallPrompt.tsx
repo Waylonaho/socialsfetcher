@@ -1,60 +1,65 @@
 'use client';
+import { useState, useEffect, useSyncExternalStore } from 'react';
 
-import { useState, useEffect } from 'react';
+type BeforeInstallPromptEvent = Event & {
+  prompt: () => Promise<void>;
+  userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>;
+};
+type NavigatorWithStandalone = Navigator & { standalone?: boolean };
+
+function subscribeNoop() {
+  return () => {};
+}
 
 export default function InstallPrompt() {
-  const [platform, setPlatform] = useState<'ios' | 'android' | null>(null);
-  const [deferredPrompt, setDeferredPrompt] = useState<any>(null);
-  const [dismissed, setDismissed] = useState(true);
+  const [deferredPrompt, setDeferredPrompt] = useState<BeforeInstallPromptEvent | null>(null);
+  const [dismissedOverride, setDismissedOverride] = useState(false);
+
+  // Client-only detection read during render via an external store, so the
+  // server snapshot stays hidden and no setState runs inside the effect.
+  const detected = useSyncExternalStore(
+    subscribeNoop,
+    () => {
+      const isStandalone =
+        window.matchMedia('(display-mode: standalone)').matches ||
+        (window.navigator as NavigatorWithStandalone).standalone;
+      if (isStandalone || localStorage.getItem('sf_pwa_dismissed') === 'true') return null;
+      const ua = window.navigator.userAgent.toLowerCase();
+      if (/iphone|ipad|ipod/.test(ua)) return 'ios' as const;
+      if (/android/.test(ua)) return 'android' as const;
+      return null;
+    },
+    () => null
+  );
 
   useEffect(() => {
-    // Check if already installed or previously dismissed
-    const isStandalone = window.matchMedia('(display-mode: standalone)').matches || (window.navigator as any).standalone;
-    const wasDismissed = localStorage.getItem('sf_pwa_dismissed') === 'true';
-
-    if (isStandalone || wasDismissed) return;
-
-    const ua = window.navigator.userAgent.toLowerCase();
-    const isIOS = /iphone|ipad|ipod/.test(ua);
-    const isAndroid = /android/.test(ua);
-
-    if (isIOS) {
-      setPlatform('ios');
-      setDismissed(false);
-    } else if (isAndroid) {
-      setPlatform('android');
-      setDismissed(false);
-    }
-
     const handleBeforeInstallPrompt = (e: Event) => {
       e.preventDefault();
-      setDeferredPrompt(e);
-      setPlatform('android');
-      setDismissed(false);
+      setDeferredPrompt(e as BeforeInstallPromptEvent);
+      setDismissedOverride(false);
     };
-
     window.addEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
     return () => window.removeEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
   }, []);
 
+  const platform = deferredPrompt ? 'android' : detected;
+  const dismissed = dismissedOverride && !deferredPrompt;
+
   const handleDismiss = () => {
-    setDismissed(true);
+    setDismissedOverride(true);
     localStorage.setItem('sf_pwa_dismissed', 'true');
   };
-
   const handleAndroidInstall = async () => {
     if (deferredPrompt) {
       deferredPrompt.prompt();
       const { outcome } = await deferredPrompt.userChoice;
       if (outcome === 'accepted') {
-        setDismissed(true);
+        setDismissedOverride(true);
       }
       setDeferredPrompt(null);
     }
   };
-
   if (dismissed || !platform) return null;
-
   return (
     <div className="fixed bottom-4 left-4 right-4 z-50 max-w-md mx-auto p-4 rounded-2xl bg-slate-900/95 backdrop-blur border border-indigo-500/50 shadow-2xl text-left">
       <div className="flex items-start justify-between gap-3">
@@ -83,7 +88,6 @@ export default function InstallPrompt() {
           ✕
         </button>
       </div>
-
       {platform === 'android' && deferredPrompt && (
         <button
           onClick={handleAndroidInstall}
