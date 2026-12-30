@@ -28,7 +28,7 @@ export default function RelatedContentGrid({ currentSlug }: { currentSlug: strin
         <h2 className="text-base sm:text-lg font-bold text-white">
           Continue Optimizing Your Workflow
         </h2>
-        <Link href="/blog" className="text-xs text-indigo-400 hover:text-indigo-300 font-semibold">
+        <Link href="/blog" className="text-xs text-amber-400 hover:text-amber-300 font-semibold">
           View All Guides →
         </Link>
       </div>
@@ -38,12 +38,12 @@ export default function RelatedContentGrid({ currentSlug }: { currentSlug: strin
           <Link
             key={item.href}
             href={item.href}
-            className="p-4 rounded-2xl bg-slate-900 border border-slate-800 hover:border-indigo-500/60 transition flex flex-col justify-between group"
+            className="p-4 rounded-md bg-slate-900 border border-slate-800 hover:border-amber-500/60 transition flex flex-col justify-between group"
           >
-            <span className="text-xs font-bold text-slate-100 group-hover:text-indigo-300 transition leading-snug mb-3">
+            <span className="text-xs font-bold text-slate-100 group-hover:text-amber-300 transition leading-snug mb-3">
               {item.title}
             </span>
-            <span className="text-[11px] font-semibold text-indigo-400">
+            <span className="text-[11px] font-semibold text-amber-400">
               Read Walkthrough →
             </span>
           </Link>

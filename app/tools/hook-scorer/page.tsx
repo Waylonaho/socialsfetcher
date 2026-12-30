@@ -116,13 +116,13 @@ export default function HookScorerPage() {
 
       <main className="flex-grow max-w-4xl mx-auto px-4 py-10 text-left w-full">
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex items-center gap-2">
-          <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
+          <Link href="/" className="hover:text-amber-400 transition">Home</Link>
           <span>/</span>
           <span className="text-slate-200">Viral Hook Scorer</span>
         </nav>
 
         <div className="flex items-center gap-2 mb-3 text-xs font-semibold">
-          <span className="bg-indigo-950 border border-indigo-700/60 text-indigo-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Step 1 • First 3 Seconds Check
           </span>
           <span className="text-slate-400">• TikTok, Reels &amp; Shorts</span>
@@ -136,7 +136,7 @@ export default function HookScorerPage() {
         </p>
 
         {/* Input Card */}
-        <div className="bg-slate-900 p-6 rounded-2xl border border-slate-800 shadow-xl space-y-4 mb-8">
+        <div className="bg-slate-900 p-6 rounded-md border border-slate-800 shadow-sm space-y-4 mb-8">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div className="sm:col-span-2">
               <label className="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
@@ -147,7 +147,7 @@ export default function HookScorerPage() {
                 value={hookText}
                 onChange={(e) => setHookText(e.target.value)}
                 placeholder="Type what you plan to say or put on screen in the first 3 seconds..."
-                className="w-full p-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-indigo-500"
+                className="w-full p-3.5 rounded-md bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-amber-500"
               />
             </div>
 
@@ -160,11 +160,11 @@ export default function HookScorerPage() {
                 value={niche}
                 onChange={(e) => setNiche(e.target.value)}
                 placeholder="e.g., Fitness, AI Tools, Cooking"
-                className="w-full p-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-indigo-500"
+                className="w-full p-3.5 rounded-md bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-amber-500"
               />
               <Link
                 href="/tools/creator-teleprompter"
-                className="mt-3 block text-center py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 font-bold text-xs transition"
+                className="mt-3 block text-center py-2.5 px-3 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 font-bold text-xs transition"
               >
                 Film This in Teleprompter →
               </Link>
@@ -174,7 +174,7 @@ export default function HookScorerPage() {
 
         {/* Score & Feedback */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-10">
-          <div className="lg:col-span-4 bg-slate-900 p-6 rounded-2xl border border-indigo-500/40 flex flex-col items-center justify-center text-center">
+          <div className="lg:col-span-4 bg-slate-900 p-6 rounded-md border border-amber-500/40 flex flex-col items-center justify-center text-center">
             <span className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">
               Hook Strength Score
             </span>
@@ -194,7 +194,7 @@ export default function HookScorerPage() {
             </span>
           </div>
 
-          <div className="lg:col-span-8 bg-slate-900 p-6 rounded-2xl border border-slate-800 space-y-3">
+          <div className="lg:col-span-8 bg-slate-900 p-6 rounded-md border border-slate-800 space-y-3">
             <h2 className="text-xs font-bold uppercase tracking-wider text-slate-300">
               What Works &amp; What to Tighten Up
             </h2>
@@ -205,7 +205,7 @@ export default function HookScorerPage() {
                 {result.feedback.map((item, idx) => (
                   <li
                     key={idx}
-                    className={`p-3 rounded-xl border ${
+                    className={`p-3 rounded-md border ${
                       item.type === 'good'
                         ? 'bg-emerald-950/30 border-emerald-800/50 text-emerald-200'
                         : 'bg-amber-950/30 border-amber-800/50 text-amber-200'
@@ -222,19 +222,19 @@ export default function HookScorerPage() {
 
         {/* High-Retention Rewrites */}
         {result.rewrites.length > 0 && (
-          <section className="bg-slate-900 p-6 rounded-2xl border border-slate-800 mb-10 space-y-3">
+          <section className="bg-slate-900 p-6 rounded-md border border-slate-800 mb-10 space-y-3">
             <h2 className="text-sm font-bold text-white">3 Alternative Openers You Can A/B Test</h2>
             <div className="space-y-2.5">
               {result.rewrites.map((rw, idx) => (
                 <div
                   key={idx}
-                  className="p-3.5 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-between gap-3 text-xs text-slate-200"
+                  className="p-3.5 rounded-md bg-slate-950 border border-slate-800 flex items-center justify-between gap-3 text-xs text-slate-200"
                 >
                   <span>&ldquo;{rw}&rdquo;</span>
                   <button
                     type="button"
                     onClick={() => setHookText(rw)}
-                    className="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold shrink-0 transition"
+                    className="px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-bold shrink-0 transition"
                   >
                     Score This
                   </button>
@@ -245,9 +245,9 @@ export default function HookScorerPage() {
         )}
 
         {/* Free 5-Page Viral Hook Playbook PDF Download Card */}
-        <section className="mb-10 p-6 rounded-2xl bg-gradient-to-br from-indigo-950/80 via-slate-900 to-slate-900 border border-indigo-500/40 shadow-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <section className="mb-10 p-6 rounded-md bg-slate-900r from-amber-950/80   border border-amber-500/40 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="space-y-1.5 max-w-xl">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-300 bg-indigo-950 border border-indigo-700/60 px-2.5 py-0.5 rounded-full">
+            <span className="text-[10px] font-bold uppercase tracking-wider text-amber-300 bg-amber-950 border border-amber-700/60 px-2.5 py-0.5 rounded-sm">
               Free 5-Page PDF Field Guide
             </span>
             <h2 className="text-lg font-bold text-white">
@@ -260,7 +260,7 @@ export default function HookScorerPage() {
           <a
             href="/downloads/socialsfetcher-viral-hook-playbook-2026.pdf"
             download
-            className="py-3 px-5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs shrink-0 transition shadow-md"
+            className="py-3 px-5 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs shrink-0 transition shadow-sm"
           >
             ⬇️ Download Hook Playbook (PDF)
           </a>
@@ -268,9 +268,9 @@ export default function HookScorerPage() {
 
         {/* Dual SaaS Monetization Bridge */}
         <section className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-          <div className="p-6 rounded-2xl bg-slate-900 border border-purple-500/40 flex flex-col justify-between space-y-4">
+          <div className="p-6 rounded-md bg-slate-900 border border-amber-500/40 flex flex-col justify-between space-y-4">
             <div>
-              <span className="text-[10px] font-bold text-purple-400 uppercase tracking-wider">
+              <span className="text-[10px] font-bold text-amber-400 uppercase tracking-wider">
                 Automatic Clip Finder
               </span>
               <h3 className="text-base font-bold text-white mt-1 mb-1">
@@ -284,15 +284,15 @@ export default function HookScorerPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="block text-center py-3 px-4 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs transition"
+              className="block text-center py-3 px-4 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs transition"
             >
               Find Viral Hooks with OpusClip →
             </a>
           </div>
 
-          <div className="p-6 rounded-2xl bg-slate-900 border border-indigo-500/40 flex flex-col justify-between space-y-4">
+          <div className="p-6 rounded-md bg-slate-900 border border-amber-500/40 flex flex-col justify-between space-y-4">
             <div>
-              <span className="text-[10px] font-bold text-indigo-400 uppercase tracking-wider">
+              <span className="text-[10px] font-bold text-amber-400 uppercase tracking-wider">
                 All-In-One Creator Bundle
               </span>
               <h3 className="text-base font-bold text-white mt-1 mb-1">
@@ -306,7 +306,7 @@ export default function HookScorerPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="block text-center py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs transition"
+              className="block text-center py-3 px-4 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs transition"
             >
               Explore ToolSuite VIP Access →
             </a>

@@ -20,18 +20,18 @@ export default function TeleprompterAppsArticlePage() {
       {/* Header */}
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <a href="/" className="text-xl font-extrabold text-indigo-400">
+          <a href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </a>
           <nav className="hidden md:flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <a href="/" className="hover:text-indigo-400 transition">Video Downloader</a>
-            <a href="/tiktok/download/no-watermark" className="hover:text-indigo-400 transition">TikTok</a>
-            <a href="/instagram/reels/downloader" className="hover:text-indigo-400 transition">Instagram</a>
+            <a href="/" className="hover:text-amber-400 transition">Video Downloader</a>
+            <a href="/tiktok/download/no-watermark" className="hover:text-amber-400 transition">TikTok</a>
+            <a href="/instagram/reels/downloader" className="hover:text-amber-400 transition">Instagram</a>
             <a 
               href={OPUSCLIP_LINK} 
               target="_blank" 
               rel="noopener noreferrer sponsored" 
-              className="text-purple-400 font-bold hover:text-purple-300 transition flex items-center gap-1"
+              className="text-amber-400 font-bold hover:text-amber-300 transition flex items-center gap-1"
             >
               ✨ OpusClip AI
             </a>
@@ -44,7 +44,7 @@ export default function TeleprompterAppsArticlePage() {
         
         {/* Category Tag & Reading Time */}
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Mobile Production Gear & Apps
           </span>
           <span className="text-slate-500">• 5 min read • Hands-On Review</span>
@@ -59,9 +59,9 @@ export default function TeleprompterAppsArticlePage() {
         </p>
 
         {/* Quick Answer Summary */}
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            <strong className="text-emerald-400 font-semibold">The Top Pick:</strong> For cross-platform reliability on both iOS and Android, <a href={TELEPROMPTER_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-indigo-400 underline font-bold">Teleprompter.com</a> stands out because of its accurate voice-activated scrolling (it pauses when you pause and speeds up when you talk faster) and clean 4K portrait recording without baked-in watermarks.
+            <strong className="text-emerald-400 font-semibold">The Top Pick:</strong> For cross-platform reliability on both iOS and Android, <a href={TELEPROMPTER_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 underline font-bold">Teleprompter.com</a> stands out because of its accurate voice-activated scrolling (it pauses when you pause and speeds up when you talk faster) and clean 4K portrait recording without baked-in watermarks.
           </p>
         </div>
 
@@ -83,7 +83,7 @@ export default function TeleprompterAppsArticlePage() {
           <h2 className="text-xl sm:text-2xl font-bold text-white">
             App Feature Comparison for Vertical Creators
           </h2>
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -136,9 +136,9 @@ export default function TeleprompterAppsArticlePage() {
         </section>
 
         {/* CTA Box */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-emerald-950 via-slate-900 to-slate-900 border border-emerald-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r    border border-emerald-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-emerald-400 bg-emerald-950 border border-emerald-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-emerald-400 bg-emerald-950 border border-emerald-800 px-2.5 py-0.5 rounded-sm uppercase">
               Production Productivity
             </span>
             <span className="text-xs text-slate-400">Over 5M+ Creators</span>
@@ -153,7 +153,7 @@ export default function TeleprompterAppsArticlePage() {
             href={TELEPROMPTER_LINK}
             target="_blank"
             rel="noopener noreferrer sponsored"
-            className="inline-block w-full sm:w-auto text-center py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+            className="inline-block w-full sm:w-auto text-center py-3.5 px-6 rounded-md bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
           >
             Try Teleprompter.com for Free →
           </a>

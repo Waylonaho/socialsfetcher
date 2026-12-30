@@ -13,7 +13,7 @@ export default function FacelessToolsStackPage() {
     <div className="min-h-screen flex flex-col justify-between bg-slate-950 text-slate-100 font-sans">
       
       {/* 1. Sticky Top Announcement Bar */}
-      <div className="bg-gradient-to-r from-indigo-900 via-purple-900 to-slate-900 border-b border-indigo-500/30 py-2.5 px-4 text-center text-xs text-slate-200">
+      <div className="bg-slate-900 from-amber-900 via-amber-900  border-b border-amber-500/30 py-2.5 px-4 text-center text-xs text-slate-200">
         <div className="max-w-6xl mx-auto flex items-center justify-center gap-2 flex-wrap">
           <span className="bg-amber-500 text-slate-950 font-black px-2 py-0.5 rounded text-[10px] uppercase">Hiring</span>
           <span>Earn $25–$50/Hr reviewing social media apps & organizing video clips from home.</span>
@@ -31,21 +31,21 @@ export default function FacelessToolsStackPage() {
       {/* Navigation Header */}
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <a href="/" className="text-xl font-extrabold text-indigo-400">
+          <a href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </a>
           <nav className="hidden md:flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <a href="/" className="hover:text-indigo-400 transition">Video Downloader</a>
-            <a href="/tiktok/download/no-watermark" className="hover:text-indigo-400 transition">TikTok</a>
-            <a href="/instagram/reels/downloader" className="hover:text-indigo-400 transition">Instagram</a>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer" className="text-purple-400 font-bold hover:text-purple-300 transition flex items-center gap-1">
+            <a href="/" className="hover:text-amber-400 transition">Video Downloader</a>
+            <a href="/tiktok/download/no-watermark" className="hover:text-amber-400 transition">TikTok</a>
+            <a href="/instagram/reels/downloader" className="hover:text-amber-400 transition">Instagram</a>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer" className="text-amber-400 font-bold hover:text-amber-300 transition flex items-center gap-1">
               ✨ OpusClip AI
             </a>
             <a 
               href={TOOLSUITE_VIP_LINK} 
               target="_blank" 
               rel="noopener noreferrer" 
-              className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-3 py-1.5 rounded-lg text-xs transition"
+              className="bg-amber-600 hover:bg-amber-500 text-white font-bold px-3 py-1.5 rounded-lg text-xs transition"
             >
               Get ToolSuite ⚡
             </a>
@@ -58,7 +58,7 @@ export default function FacelessToolsStackPage() {
         
         {/* Breadcrumb / Tag */}
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-purple-950 border border-purple-700/60 text-purple-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Faceless Automation Stack
           </span>
           <span className="text-slate-500">• 6 min read</span>
@@ -74,9 +74,9 @@ export default function FacelessToolsStackPage() {
         </p>
 
         {/* Quick Answer Summary Box */}
-        <div className="p-5 rounded-xl bg-slate-900 border border-slate-800 mb-8">
+        <div className="p-5 rounded-md bg-slate-900 border border-slate-800 mb-8">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            <strong className="text-purple-400 font-semibold">The Core Problem:</strong> Subscribing separately to AI writers, Canva Pro, viral research tools like PiPiADS, and TikTok analytics costs $300–$500/mo. Through <a href={TOOLSUITE_VIP_LINK} target="_blank" rel="noopener noreferrer" className="text-indigo-400 underline font-bold">ToolSuite on Whop</a>, you get unified 1-click access to over 50+ premium AI, design, and market research tools for less than $30/month.
+            <strong className="text-amber-400 font-semibold">The Core Problem:</strong> Subscribing separately to AI writers, Canva Pro, viral research tools like PiPiADS, and TikTok analytics costs $300–$500/mo. Through <a href={TOOLSUITE_VIP_LINK} target="_blank" rel="noopener noreferrer" className="text-amber-400 underline font-bold">ToolSuite on Whop</a>, you get unified 1-click access to over 50+ premium AI, design, and market research tools for less than $30/month.
           </p>
         </div>
 
@@ -90,28 +90,28 @@ export default function FacelessToolsStackPage() {
           </p>
 
           <div className="space-y-4 my-4">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-base mb-1">1. Topic Research & Competitor Spying</h3>
               <p className="text-xs sm:text-sm text-slate-400">
                 Finding what is already converting before producing videos. Ad intelligence tools like PiPiADS uncover the high-performing hooks that advertisers spend thousands testing.
               </p>
             </div>
 
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-base mb-1">2. High-Retention Scriptwriting (GPT-4 / ChatGPT Plus)</h3>
               <p className="text-xs sm:text-sm text-slate-400">
                 AI reasoning models are crucial for structuring hooks, middle loops, and open questions that keep viewers watching beyond the first 5 seconds.
               </p>
             </div>
 
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-base mb-1">3. Thumbnail Creation & Asset Design (Canva Pro)</h3>
               <p className="text-xs sm:text-sm text-slate-400">
                 High-CTR thumbnails demand instant background cutouts, high-contrast typography, and unlimited access to premium stock graphics.
               </p>
             </div>
 
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-base mb-1">4. E-Commerce & Monetization Insights (Kalodata)</h3>
               <p className="text-xs sm:text-sm text-slate-400">
                 If monetizing via TikTok Shop or affiliate promotions, Kalodata reveals the trending products with the highest daily creator commissions.
@@ -125,7 +125,7 @@ export default function FacelessToolsStackPage() {
           <h2 className="text-xl sm:text-2xl font-bold text-white">
             Software Overhead: Individual Subscriptions vs. ToolSuite
           </h2>
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -155,8 +155,8 @@ export default function FacelessToolsStackPage() {
                   <td className="py-3 px-4 text-red-400 font-bold">$15/mo</td>
                   <td className="py-3 px-4 text-emerald-400 font-bold">Included</td>
                 </tr>
-                <tr className="bg-purple-950/40 font-bold border-t-2 border-purple-500/40">
-                  <td className="py-3 px-4 text-purple-400">Total Monthly Cost</td>
+                <tr className="bg-amber-950/40 font-bold border-t-2 border-amber-500/40">
+                  <td className="py-3 px-4 text-amber-400">Total Monthly Cost</td>
                   <td className="py-3 px-4 text-red-400 font-extrabold">$250 – $400+/mo</td>
                   <td className="py-3 px-4 text-emerald-400 font-extrabold">Under $30/mo</td>
                 </tr>
@@ -166,9 +166,9 @@ export default function FacelessToolsStackPage() {
         </section>
 
         {/* Section 3: High-Converting CTA Card */}
-        <div className="p-6 rounded-2xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 my-8 shadow-xl">
+        <div className="p-6 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-purple-400 bg-purple-950 border border-purple-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Automation Bundle
             </span>
             <span className="text-xs text-slate-400">50+ Premium Tools Included</span>
@@ -177,14 +177,14 @@ export default function FacelessToolsStackPage() {
             Build Your Faceless Channels with 50+ Premium Tools
           </h3>
           <p className="text-xs sm:text-sm text-slate-300 mb-5 leading-relaxed">
-            Eliminate software billing headaches. Unlock PiPiADS, Kalodata, ChatGPT Plus, and Canva Pro with 1-click access inside ToolSuite.
+            Eliminate software billing headaches. Get PiPiADS, Kalodata, ChatGPT Plus, and Canva Pro with 1-click access inside ToolSuite.
           </p>
           <div className="flex flex-col sm:flex-row gap-3">
             <a
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 text-center py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3 px-4 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition"
             >
               Get Monthly VIP Pass →
             </a>
@@ -192,7 +192,7 @@ export default function FacelessToolsStackPage() {
               href={TOOLSUITE_365_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 text-center py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3 px-4 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Get 365-Day Access (Best Value) ⚡
             </a>
@@ -221,7 +221,7 @@ export default function FacelessToolsStackPage() {
         </section>
 
         {/* Final CTA Box */}
-        <div className="p-6 rounded-2xl bg-slate-900 border border-slate-800 text-center">
+        <div className="p-6 rounded-md bg-slate-900 border border-slate-800 text-center">
           <h3 className="text-lg font-bold text-white mb-2">Scale Your Content Portfolio For Less</h3>
           <p className="text-xs text-slate-400 max-w-md mx-auto mb-4">
             Join the community of video creators, agency owners, and affiliate marketers using ToolSuite.
@@ -231,7 +231,7 @@ export default function FacelessToolsStackPage() {
               href={TOOLSUITE_VIP_LINK} 
               target="_blank" 
               rel="noopener noreferrer" 
-              className="px-6 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 font-bold text-xs sm:text-sm text-white transition"
+              className="px-6 py-2.5 rounded-md bg-amber-600 hover:bg-amber-500 font-bold text-xs sm:text-sm text-white transition"
             >
               Get Monthly VIP Access
             </a>
@@ -239,7 +239,7 @@ export default function FacelessToolsStackPage() {
               href={TOOLSUITE_365_LINK} 
               target="_blank" 
               rel="noopener noreferrer" 
-              className="px-6 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 font-bold text-xs sm:text-sm text-slate-950 transition"
+              className="px-6 py-2.5 rounded-md bg-amber-500 hover:bg-amber-400 font-bold text-xs sm:text-sm text-slate-950 transition"
             >
               Get 365-Day All-Access Pass
             </a>

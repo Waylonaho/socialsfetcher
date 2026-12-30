@@ -21,13 +21,13 @@ export default function AutoSaveInstagramStoriesPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/instagram/reels/downloader" className="hover:text-indigo-400 transition">Instagram Tools</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">All Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/instagram/reels/downloader" className="hover:text-amber-400 transition">Instagram Tools</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">All Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -36,7 +36,7 @@ export default function AutoSaveInstagramStoriesPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-pink-950 border border-pink-700/60 text-pink-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-pink-950 border border-pink-700/60 text-pink-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Instagram Workflow & Storage
           </span>
           <span className="text-slate-500">• 5 min read • Verified for 2026</span>
@@ -50,7 +50,7 @@ export default function AutoSaveInstagramStoriesPage() {
           Instagram Stories disappear from public view after 24 hours. Many creators assume Stories saved to the in-app Archive can be repurposed later, only to find audio tracks stripped or compression artifacts introduced. Here is how to configure both local phone backups and cloud archiving.
         </p>
 
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
             <strong className="text-pink-400 font-semibold">The Key Difference:</strong> The <strong className="text-white">Story Archive</strong> keeps an encrypted, cloud-hosted copy tied to your Meta account, but licensed stickers and music are often muted upon later download. Enabling <strong className="text-white">&quot;Save story to camera roll&quot;</strong> ensures an uncompressed 1080x1920 MP4 file writes directly to your iPhone or Android gallery the moment it publishes.
           </p>
@@ -80,13 +80,13 @@ export default function AutoSaveInstagramStoriesPage() {
             To prevent taking up phone storage while maintaining a searchable visual record:
           </p>
           <div className="space-y-3 my-4">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">Enable &quot;Save story to archive&quot;</h3>
               <p className="text-xs text-slate-400">
                 In the same Story Settings tab, ensure <strong>&quot;Save story to archive&quot;</strong> is switched on. This preserves your stories privately on Meta&apos;s servers past the 24-hour expiration window.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">Accessing Past Archived Stories</h3>
               <p className="text-xs text-slate-400">
                 Go to your Profile &gt; tap the hamburger menu (☰) &gt; select <strong>Archive</strong> &gt; toggle to <strong>Stories Archive</strong> to browse past posts by calendar date or map location.
@@ -99,7 +99,7 @@ export default function AutoSaveInstagramStoriesPage() {
           <h2 className="text-xl sm:text-2xl font-bold text-white">
             Local Gallery vs. In-App Archive Comparison
           </h2>
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -128,13 +128,13 @@ export default function AutoSaveInstagramStoriesPage() {
             </table>
           </div>
           <p className="text-xs text-slate-400 mt-2">
-            Need to extract a published Reel or public Story video for editing? You can also use our free <Link href="/instagram/reels/downloader" className="text-indigo-400 underline font-bold">Instagram Reels Downloader</Link> to pull the MP4 directly.
+            Need to extract a published Reel or public Story video for editing? You can also use our free <Link href="/instagram/reels/downloader" className="text-amber-400 underline font-bold">Instagram Reels Downloader</Link> to pull the MP4 directly.
           </p>
         </section>
 
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-purple-400 bg-purple-950 border border-purple-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Creator Pipeline
             </span>
             <span className="text-xs text-slate-400">Repurpose Verticals</span>
@@ -150,7 +150,7 @@ export default function AutoSaveInstagramStoriesPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Repurpose with OpusClip →
             </a>
@@ -158,7 +158,7 @@ export default function AutoSaveInstagramStoriesPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 border border-indigo-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Get ToolSuite Pro Pass ⚡
             </a>

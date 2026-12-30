@@ -1,10 +1,8 @@
 import type { Metadata } from 'next';
-
 export const metadata: Metadata = {
-  title: 'TikTok Shadowban & 200-View Jail: Reset Guide (2026)',
-  description: 'Stuck at 200 views? How to tell a real restriction from a weak video, what to fix first, and how to restart account momentum.',
+  title: 'TikTok Reach Troubleshooting Guide',
+  description: 'How to distinguish a possible account restriction from weak content, review posting signals, and improve videos before changing strategy.',
 };
-
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

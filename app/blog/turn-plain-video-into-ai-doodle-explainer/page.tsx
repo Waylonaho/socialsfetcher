@@ -8,10 +8,10 @@ export default function InstadoodleArticlePage() {
       {/* Header Navigation */}
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
-          <a href="/" className="text-xl font-extrabold text-indigo-400">
+          <a href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </a>
-          <a href="/" className="text-xs bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-3 py-1.5 rounded-lg transition">
+          <a href="/" className="text-xs bg-amber-600 hover:bg-amber-500 text-white font-bold px-3 py-1.5 rounded-lg transition">
             Main Downloader
           </a>
         </div>
@@ -19,7 +19,7 @@ export default function InstadoodleArticlePage() {
 
       {/* Main Article Body */}
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
-        <div className="inline-block bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 text-xs px-3 py-1 rounded-full font-bold mb-4">
+        <div className="inline-block bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs px-3 py-1 rounded-sm font-bold mb-4">
           📈 Growth & Retention Hack
         </div>
         <h1 className="text-3xl sm:text-5xl font-extrabold mb-4 leading-tight text-white">
@@ -28,8 +28,8 @@ export default function InstadoodleArticlePage() {
         <p className="text-slate-400 text-sm mb-8">Published in Video Marketing Strategies • 5 min read</p>
 
         {/* Top Callout Affiliate Banner */}
-        <div className="my-8 p-6 rounded-2xl bg-gradient-to-r from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 shadow-xl">
-          <span className="bg-indigo-600 text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">
+        <div className="my-8 p-6 rounded-md bg-slate-900 from-amber-950   border border-amber-500/40 shadow-sm">
+          <span className="bg-amber-600 text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">
             Featured AI Tool
           </span>
           <h3 className="text-lg font-bold text-white mt-2 mb-1">
@@ -42,7 +42,7 @@ export default function InstadoodleArticlePage() {
             href={INSTADOODLE_LINK}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold px-5 py-3 rounded-xl transition"
+            className="inline-block bg-amber-600 hover:bg-amber-500 text-white text-xs font-bold px-5 py-3 rounded-md transition"
           >
             Try InstaDoodle Now →
           </a>
@@ -79,17 +79,17 @@ export default function InstadoodleArticlePage() {
             With the release of AI engines like <strong>InstaDoodle</strong>, the entire workflow has been automated down to three simple steps:
           </p>
 
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 my-6 space-y-4">
+          <div className="bg-slate-900 border border-slate-800 rounded-md p-5 my-6 space-y-4">
             <div>
-              <h4 className="font-bold text-indigo-400 text-sm">Step 1: Input Your Script or Clip Link</h4>
+              <h4 className="font-bold text-amber-400 text-sm">Step 1: Input Your Script or Clip Link</h4>
               <p className="text-xs text-slate-400 mt-1">Paste your text script, audio voiceover, or a social video URL into the AI dashboard.</p>
             </div>
             <div>
-              <h4 className="font-bold text-indigo-400 text-sm">Step 2: AI Generates Visual Sketch Paths</h4>
+              <h4 className="font-bold text-amber-400 text-sm">Step 2: AI Generates Visual Sketch Paths</h4>
               <p className="text-xs text-slate-400 mt-1">InstaDoodle’s neural net extracts the core concepts and automatically maps corresponding hand-drawn animations to match the pacing.</p>
             </div>
             <div>
-              <h4 className="font-bold text-indigo-400 text-sm">Step 3: Export in 1080p HD</h4>
+              <h4 className="font-bold text-amber-400 text-sm">Step 3: Export in 1080p HD</h4>
               <p className="text-xs text-slate-400 mt-1">Render your finished MP4 video ready for upload to TikTok, YouTube Shorts, or Facebook VSLs.</p>
             </div>
           </div>
@@ -101,7 +101,7 @@ export default function InstadoodleArticlePage() {
         </article>
 
         {/* Bottom Affiliate CTA Box */}
-        <div className="mt-12 p-8 rounded-2xl bg-indigo-950/60 border border-indigo-500/50 text-center">
+        <div className="mt-12 p-8 rounded-md bg-amber-950/60 border border-amber-500/50 text-center">
           <h3 className="text-xl font-extrabold text-white mb-2">Ready to Boost Your Video Retention?</h3>
           <p className="text-xs sm:text-sm text-slate-300 max-w-md mx-auto mb-6">
             Transform plain video scripts and clips into engaging AI whiteboard animations today.
@@ -110,7 +110,7 @@ export default function InstadoodleArticlePage() {
             href={INSTADOODLE_LINK}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm px-6 py-3.5 rounded-xl transition shadow-lg"
+            className="inline-block bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm px-6 py-3.5 rounded-md transition shadow-sm"
           >
             Get Started with InstaDoodle →
           </a>

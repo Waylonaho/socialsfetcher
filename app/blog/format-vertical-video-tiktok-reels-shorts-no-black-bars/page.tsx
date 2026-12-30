@@ -114,13 +114,13 @@ export default function FormatVerticalVideoSafeZonesPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/" className="hover:text-indigo-400 transition">Video Downloader</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">All Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/" className="hover:text-amber-400 transition">Video Downloader</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">All Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -129,15 +129,15 @@ export default function FormatVerticalVideoSafeZonesPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex items-center gap-2 flex-wrap">
-          <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
+          <Link href="/" className="hover:text-amber-400 transition">Home</Link>
           <span>/</span>
-          <Link href="/blog" className="hover:text-indigo-400 transition">Blog &amp; Guides</Link>
+          <Link href="/blog" className="hover:text-amber-400 transition">Blog &amp; Guides</Link>
           <span>/</span>
           <span className="text-slate-200">Vertical Video Safe Zones &amp; Formatting</span>
         </nav>
 
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-indigo-950 border border-indigo-700/60 text-indigo-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             9:16 Production Standard • Updated Nov 2026
           </span>
           <span className="text-slate-500">• Includes Interactive Caption Checker &amp; Hardware Rigs</span>
@@ -151,14 +151,14 @@ export default function FormatVerticalVideoSafeZonesPage() {
           Nothing ruins a high-effort short video faster than letterboxed black bars or burned-in subtitles that get buried behind the TikTok username, Instagram audio ticker, or right-hand engagement buttons. Here are the exact 1080x1920 pixel coordinates, aspect ratio conversions, and an interactive readability checker to keep every frame clean across all three platforms.
         </p>
 
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            <strong className="text-indigo-400 font-semibold">The Universal 9:16 Safe Box:</strong> On a standard <strong>1080 × 1920 px</strong> vertical canvas, keep all burned-in subtitles, lower-thirds, and key visual graphics at least <strong>250 px below the top edge</strong>, <strong>360 px above the bottom edge</strong>, and <strong>140 px clear of the right-hand border</strong>. This central <code className="text-slate-200 bg-slate-800 px-1.5 py-0.5 rounded">820 × 1310 px</code> zone remains unobstructed across TikTok, Instagram Reels, and YouTube Shorts simultaneously.
+            <strong className="text-amber-400 font-semibold">The Universal 9:16 Safe Box:</strong> On a standard <strong>1080 × 1920 px</strong> vertical canvas, keep all burned-in subtitles, lower-thirds, and key visual graphics at least <strong>250 px below the top edge</strong>, <strong>360 px above the bottom edge</strong>, and <strong>140 px clear of the right-hand border</strong>. This central <code className="text-slate-200 bg-slate-800 px-1.5 py-0.5 rounded">820 × 1310 px</code> zone remains unobstructed across TikTok, Instagram Reels, and YouTube Shorts simultaneously.
           </p>
         </div>
 
         {/* Interactive Caption Layout & Readability Checker */}
-        <section className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-indigo-500/40 mb-10 shadow-2xl">
+        <section className="p-6 sm:p-8 rounded-md bg-slate-900 border border-amber-500/40 mb-10 shadow-sm">
           <h2 className="text-lg sm:text-xl font-bold text-white mb-2">
             Interactive Short-Video Caption Readability &amp; Safe-Zone Checker
           </h2>
@@ -175,7 +175,7 @@ export default function FormatVerticalVideoSafeZonesPage() {
                 id="cap-text"
                 type="text"
                 defaultValue="Stop making this editing mistake on vertical video"
-                className="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none"
               />
             </div>
 
@@ -187,7 +187,7 @@ export default function FormatVerticalVideoSafeZonesPage() {
                 <select
                   id="cap-pos"
                   defaultValue="380"
-                  className="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-indigo-500 focus:outline-none"
+                  className="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none"
                 >
                   <option value="180">180 px from bottom (Default Editor Bottom — DANGER)</option>
                   <option value="280">280 px from bottom (Low — Overlaps Long Descriptions)</option>
@@ -204,7 +204,7 @@ export default function FormatVerticalVideoSafeZonesPage() {
                 <select
                   id="cap-size"
                   defaultValue="56"
-                  className="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-indigo-500 focus:outline-none"
+                  className="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none"
                 >
                   <option value="34">34 px (Small — Hard to Read on Mobile Feed)</option>
                   <option value="48">48 px (Medium — Standard Clean Subtitle)</option>
@@ -215,7 +215,7 @@ export default function FormatVerticalVideoSafeZonesPage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 p-4 rounded-xl bg-slate-950 border border-slate-800">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 p-4 rounded-md bg-slate-950 border border-slate-800">
             <div>
               <span className="text-[10px] text-slate-400 uppercase font-semibold block mb-1">Line Length Check</span>
               <span id="cap-char-out" className="text-lg font-extrabold text-amber-400">50 chars (8 words)</span>
@@ -232,9 +232,9 @@ export default function FormatVerticalVideoSafeZonesPage() {
         </section>
 
         {/* Amazon Associates Gear Recommendations */}
-        <section className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-indigo-500/40 mb-10 shadow-2xl space-y-4">
+        <section className="p-6 sm:p-8 rounded-md bg-slate-900 border border-amber-500/40 mb-10 shadow-sm space-y-4">
           <div className="flex items-center justify-between mb-1">
-            <span className="text-xs font-bold text-indigo-400 bg-indigo-950 border border-indigo-800 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
               Vertical Filming Hardware Rigs
             </span>
             <span className="text-xs text-slate-400">Amazon Partner Recommendations</span>
@@ -247,31 +247,31 @@ export default function FormatVerticalVideoSafeZonesPage() {
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-xs">
-            <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col justify-between">
+            <div className="p-4 rounded-md bg-slate-950 border border-slate-800 flex flex-col justify-between">
               <div>
-                <span className="text-indigo-400 font-bold block mb-1">1. 360-Degree Rotating Phone Tripods</span>
+                <span className="text-amber-400 font-bold block mb-1">1. 360-Degree Rotating Phone Tripods</span>
                 <p className="text-slate-400 mb-3">60-inch+ extendable tripod stands with locking ballheads that flip instantly between horizontal and vertical 9:16 modes.</p>
               </div>
               <a
                 href={`https://www.amazon.com/s?k=rotating+vertical+phone+tripod+stand&tag=${AMAZON_TAG}`}
                 target="_blank"
                 rel="noopener noreferrer sponsored"
-                className="inline-block text-center py-2 px-4 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold transition"
+                className="inline-block text-center py-2 px-4 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-bold transition"
               >
                 Check Vertical Tripods on Amazon →
               </a>
             </div>
 
-            <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col justify-between">
+            <div className="p-4 rounded-md bg-slate-950 border border-slate-800 flex flex-col justify-between">
               <div>
-                <span className="text-indigo-400 font-bold block mb-1">2. MagSafe &amp; Smartphone Tracking Gimbals</span>
+                <span className="text-amber-400 font-bold block mb-1">2. MagSafe &amp; Smartphone Tracking Gimbals</span>
                 <p className="text-slate-400 mb-3">3-axis handheld gimbals with AI face-tracking that keep your head locked inside the 9:16 safe zone while walking.</p>
               </div>
               <a
                 href={`https://www.amazon.com/s?k=magsafe+phone+gimbal+stabilizer+tracking&tag=${AMAZON_TAG}`}
                 target="_blank"
                 rel="noopener noreferrer sponsored"
-                className="inline-block text-center py-2 px-4 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold transition"
+                className="inline-block text-center py-2 px-4 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-bold transition"
               >
                 Check Phone Gimbals on Amazon →
               </a>
@@ -289,7 +289,7 @@ export default function FormatVerticalVideoSafeZonesPage() {
           <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
             Each vertical platform stacks its interface widgets in slightly different screen regions:
           </p>
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -324,9 +324,9 @@ export default function FormatVerticalVideoSafeZonesPage() {
         </section>
 
         {/* Disclosed Software Monetization Block */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-purple-950 via-slate-900 to-slate-900 border border-purple-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-purple-400 bg-purple-950 border border-purple-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Automated AI Reframing
             </span>
             <span className="text-xs text-slate-400">Sponsored</span>
@@ -345,7 +345,7 @@ export default function FormatVerticalVideoSafeZonesPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Try OpusClip Auto-Reframe Free →
             </a>
@@ -353,7 +353,7 @@ export default function FormatVerticalVideoSafeZonesPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 border border-indigo-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Explore ToolSuite Pro Stack ⚡
             </a>

@@ -8,10 +8,10 @@ export default function WhopClippingArticlePage() {
       {/* Navigation Header */}
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
-          <a href="/" className="text-xl font-extrabold text-indigo-400">
+          <a href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </a>
-          <a href="/" className="text-xs bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-3 py-1.5 rounded-lg transition">
+          <a href="/" className="text-xs bg-amber-600 hover:bg-amber-500 text-white font-bold px-3 py-1.5 rounded-lg transition">
             Main Downloader
           </a>
         </div>
@@ -19,7 +19,7 @@ export default function WhopClippingArticlePage() {
 
       {/* Main Article Body */}
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
-        <div className="inline-block bg-purple-500/10 border border-purple-500/30 text-purple-400 text-xs px-3 py-1 rounded-full font-bold mb-4">
+        <div className="inline-block bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs px-3 py-1 rounded-sm font-bold mb-4">
           🎬 Creator Economy & Whop Side Hustles
         </div>
 
@@ -29,12 +29,12 @@ export default function WhopClippingArticlePage() {
         <p className="text-slate-400 text-sm mb-8">Published in Side Income & Creator Tools • 5 min read</p>
 
         {/* TOP OPUSCLIP AFFILIATE BANNER */}
-        <div className="my-8 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-purple-950 via-slate-900 to-indigo-950 border border-purple-500/40 shadow-2xl relative overflow-hidden">
+        <div className="my-8 p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950  to-amber-950 border border-amber-500/40 shadow-sm relative overflow-hidden">
           <div className="flex items-center justify-between mb-3">
-            <span className="bg-purple-600 text-white text-[10px] font-black px-2.5 py-0.5 rounded uppercase tracking-wider">
+            <span className="bg-amber-600 text-white text-[10px] font-black px-2.5 py-0.5 rounded uppercase tracking-wider">
               Top Clipper Tool
             </span>
-            <span className="text-xs text-purple-300 font-medium">Free AI Trial</span>
+            <span className="text-xs text-amber-300 font-medium">Free AI Trial</span>
           </div>
 
           <h3 className="text-lg sm:text-xl font-bold text-white mb-2">
@@ -47,7 +47,7 @@ export default function WhopClippingArticlePage() {
             href={OPUSCLIP_LINK}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-purple-600 hover:bg-purple-500 text-white text-xs sm:text-sm font-bold px-6 py-3.5 rounded-xl transition shadow-lg"
+            className="inline-block bg-amber-600 hover:bg-amber-500 text-white text-xs sm:text-sm font-bold px-6 py-3.5 rounded-md transition shadow-sm"
           >
             Start Clipping Videos Free with OpusClip →
           </a>
@@ -81,17 +81,17 @@ export default function WhopClippingArticlePage() {
             Smart clippers use **OpusClip** to automate almost the entire pipeline:
           </p>
 
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 my-6 space-y-4">
+          <div className="bg-slate-900 border border-slate-800 rounded-md p-5 my-6 space-y-4">
             <div>
-              <h4 className="font-bold text-purple-400 text-sm">1. Paste Any YouTube Link</h4>
+              <h4 className="font-bold text-amber-400 text-sm">1. Paste Any YouTube Link</h4>
               <p className="text-xs text-slate-400 mt-1">Drop the creator's long podcast or video URL directly into OpusClip—no huge file downloads required.</p>
             </div>
             <div>
-              <h4 className="font-bold text-purple-400 text-sm">2. AI Hooks & Virality Scoring</h4>
+              <h4 className="font-bold text-amber-400 text-sm">2. AI Hooks & Virality Scoring</h4>
               <p className="text-xs text-slate-400 mt-1">OpusClip’s AI analyzes the video and extracts the top 10 most viral snippets, complete with a Virality Score prediction.</p>
             </div>
             <div>
-              <h4 className="font-bold text-purple-400 text-sm">3. Auto Dynamic Captions & Re-Framing</h4>
+              <h4 className="font-bold text-amber-400 text-sm">3. Auto Dynamic Captions & Re-Framing</h4>
               <p className="text-xs text-slate-400 mt-1">It automatically centers the speaker on mobile (9:16 vertical) and generates highlighted, animated Alex Hormozi-style captions.</p>
             </div>
           </div>
@@ -108,7 +108,7 @@ export default function WhopClippingArticlePage() {
         </article>
 
         {/* BOTTOM CALLOUT CARD */}
-        <div className="mt-12 p-8 rounded-2xl bg-purple-950/60 border border-purple-500/50 text-center">
+        <div className="mt-12 p-8 rounded-md bg-amber-950/60 border border-amber-500/50 text-center">
           <h3 className="text-xl font-extrabold text-white mb-2">Ready to Start Your Whop Clipping Business?</h3>
           <p className="text-xs sm:text-sm text-slate-300 max-w-md mx-auto mb-6">
             Generate 10 viral clips from long videos automatically with OpusClip's AI engine.
@@ -117,7 +117,7 @@ export default function WhopClippingArticlePage() {
             href={OPUSCLIP_LINK}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-purple-600 hover:bg-purple-500 text-white font-bold text-sm px-6 py-3.5 rounded-xl transition shadow-lg"
+            className="inline-block bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm px-6 py-3.5 rounded-md transition shadow-sm"
           >
             Try OpusClip Free Now →
           </a>

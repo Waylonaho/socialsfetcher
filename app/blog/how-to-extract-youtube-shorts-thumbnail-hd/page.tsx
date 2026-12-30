@@ -21,13 +21,13 @@ export default function ExtractShortsThumbnailHDPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/youtube/shorts/saver" className="hover:text-indigo-400 transition">Shorts Saver</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">All Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/youtube/shorts/saver" className="hover:text-amber-400 transition">Shorts Saver</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">All Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -36,7 +36,7 @@ export default function ExtractShortsThumbnailHDPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-sky-950 border border-sky-700/60 text-sky-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-sky-950 border border-sky-700/60 text-sky-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Image Asset Extraction
           </span>
           <span className="text-slate-500">• 5 min read • 2026 Guide</span>
@@ -50,7 +50,7 @@ export default function ExtractShortsThumbnailHDPage() {
           Unlike standard horizontal YouTube videos, YouTube Shorts do not offer a simple right-click &quot;Save image as&quot; option for thumbnails on desktop, and taking a mobile screenshot leaves you with UI icons, like buttons, and lower resolution. Here is how to retrieve the clean, high-resolution original poster image.
         </p>
 
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
             <strong className="text-sky-400 font-semibold">The Direct URL Trick:</strong> Every YouTube Short has an 11-character video ID inside its URL (for example: <code className="text-slate-200 bg-slate-800 px-1 py-0.5 rounded">youtube.com/shorts/[VIDEO_ID]</code>). Google automatically stores the highest-resolution cover frame at <code className="text-slate-200 bg-slate-800 px-1 py-0.5 rounded">https://img.youtube.com/vi/[VIDEO_ID]/maxresdefault.jpg</code>.
           </p>
@@ -80,7 +80,7 @@ export default function ExtractShortsThumbnailHDPage() {
           <h2 className="text-xl sm:text-2xl font-bold text-white">
             Resolution Quality Tiers Compared
           </h2>
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -110,9 +110,9 @@ export default function ExtractShortsThumbnailHDPage() {
           </div>
         </section>
 
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-sky-400 bg-sky-950 border border-sky-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-sky-400 bg-sky-950 border border-sky-800 px-2.5 py-0.5 rounded-sm uppercase">
               Design & Production
             </span>
             <span className="text-xs text-slate-400">Pro Creator Stack</span>
@@ -128,7 +128,7 @@ export default function ExtractShortsThumbnailHDPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Get ToolSuite VIP Pass →
             </a>
@@ -136,7 +136,7 @@ export default function ExtractShortsThumbnailHDPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-purple-300 border border-purple-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Auto-Generate Hooks with OpusClip ⚡
             </a>

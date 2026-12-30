@@ -14,12 +14,12 @@ export default function PrivacyPolicyPage() {
     <div className="min-h-screen flex flex-col justify-between bg-slate-950 text-slate-100 font-sans">
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">Guides</Link>
+            <Link href="/" className="hover:text-amber-400 transition">Home</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">Guides</Link>
           </nav>
         </div>
       </header>
@@ -49,7 +49,7 @@ export default function PrivacyPolicyPage() {
           <p>
             SocialsFetcher is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com.
           </p>
-          <p className="p-4 rounded-xl bg-slate-900 border border-slate-800 font-semibold text-emerald-400">
+          <p className="p-4 rounded-md bg-slate-900 border border-slate-800 font-semibold text-emerald-400">
             &quot;As an Amazon Associate I earn from qualifying purchases.&quot;
           </p>
           <p>

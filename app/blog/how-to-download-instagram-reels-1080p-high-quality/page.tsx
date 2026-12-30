@@ -21,13 +21,13 @@ export default function DownloadReels1080pHighQualityPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/instagram/reels/downloader" className="hover:text-indigo-400 transition">Reels Saver</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">All Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/instagram/reels/downloader" className="hover:text-amber-400 transition">Reels Saver</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">All Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -36,7 +36,7 @@ export default function DownloadReels1080pHighQualityPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-pink-950 border border-pink-700/60 text-pink-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-pink-950 border border-pink-700/60 text-pink-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Quality Optimization
           </span>
           <span className="text-slate-500">• 5 min read • 2026 Production Standard</span>
@@ -50,9 +50,9 @@ export default function DownloadReels1080pHighQualityPage() {
           When you download a Reel directly using Instagram&apos;s native share menu, the app often re-compresses the video down to 720p or lower, strips certain audio stems, and introduces noticeable pixelation. Here is how to extract the original 1080x1920 MP4 file at its full ingested bitrate.
         </p>
 
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            <strong className="text-pink-400 font-semibold">Bitrate Preservation:</strong> Instagram compresses native camera-roll exports to conserve user bandwidth. To preserve original visual sharpness, use our verified <Link href="/instagram/reels/downloader" className="text-indigo-400 underline font-bold">Instagram Reels Downloader</Link> to grab the direct CDN master stream rather than the in-app compressed render.
+            <strong className="text-pink-400 font-semibold">Bitrate Preservation:</strong> Instagram compresses native camera-roll exports to conserve user bandwidth. To preserve original visual sharpness, use our verified <Link href="/instagram/reels/downloader" className="text-amber-400 underline font-bold">Instagram Reels Downloader</Link> to grab the direct CDN master stream rather than the in-app compressed render.
           </p>
         </div>
 
@@ -77,7 +77,7 @@ export default function DownloadReels1080pHighQualityPage() {
           <h2 className="text-xl sm:text-2xl font-bold text-white">
             In-App Save vs. Direct CDN Stream
           </h2>
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -107,9 +107,9 @@ export default function DownloadReels1080pHighQualityPage() {
           </div>
         </section>
 
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-pink-950 via-slate-900 to-slate-900 border border-pink-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r    border border-pink-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-pink-400 bg-pink-950 border border-pink-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-pink-400 bg-pink-950 border border-pink-800 px-2.5 py-0.5 rounded-sm uppercase">
               Editing Stack
             </span>
             <span className="text-xs text-slate-400">Creator Production</span>
@@ -125,7 +125,7 @@ export default function DownloadReels1080pHighQualityPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-pink-600 hover:bg-pink-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-pink-600 hover:bg-pink-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Get ToolSuite Pro Pass →
             </a>
@@ -133,7 +133,7 @@ export default function DownloadReels1080pHighQualityPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-purple-300 border border-purple-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Auto-Caption with OpusClip ⚡
             </a>

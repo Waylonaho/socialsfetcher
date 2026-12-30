@@ -7,7 +7,7 @@ export default function WritingJobsArticlePage() {
     <div className="min-h-screen bg-slate-950 text-slate-100 font-sans flex flex-col justify-between">
       
       {/* 1. Sticky Notification Top Bar */}
-      <div className="bg-gradient-to-r from-emerald-950 via-slate-900 to-slate-900 border-b border-emerald-500/30 py-2.5 px-4 text-center text-xs text-slate-200">
+      <div className="bg-slate-900    border-b border-emerald-500/30 py-2.5 px-4 text-center text-xs text-slate-200">
         <div className="max-w-6xl mx-auto flex items-center justify-center gap-2 flex-wrap">
           <span className="bg-emerald-500 text-slate-950 font-black px-2 py-0.5 rounded text-[10px] uppercase">
             Now Hiring
@@ -27,7 +27,7 @@ export default function WritingJobsArticlePage() {
       {/* Navigation Header */}
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
-          <a href="/" className="text-xl font-extrabold text-indigo-400">
+          <a href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </a>
           <nav className="flex items-center space-x-4">
@@ -51,7 +51,7 @@ export default function WritingJobsArticlePage() {
         
         {/* Category Tag & Metadata */}
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Remote Career & Gig Economy
           </span>
           <span className="text-slate-500">• 5 min read • Updated for 2026</span>
@@ -66,7 +66,7 @@ export default function WritingJobsArticlePage() {
         </p>
 
         {/* TOP CONVERTING AFFILIATE CALLOUT CARD */}
-        <div className="my-8 p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-emerald-950 via-slate-900 to-slate-900 border border-emerald-500/40 shadow-2xl">
+        <div className="my-8 p-6 sm:p-8 rounded-md bg-slate-900    border border-emerald-500/40 shadow-sm">
           <div className="flex items-center justify-between mb-3">
             <span className="bg-emerald-600 text-white text-[10px] font-black px-2.5 py-0.5 rounded uppercase tracking-wider">
               Immediate Placement
@@ -84,7 +84,7 @@ export default function WritingJobsArticlePage() {
               href={WRITING_JOBS_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto text-center bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold px-6 py-3.5 rounded-xl transition shadow-lg"
+              className="w-full sm:w-auto text-center bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold px-6 py-3.5 rounded-md transition shadow-sm"
             >
               Take the 60-Second Qualification Quiz →
             </a>
@@ -111,17 +111,17 @@ export default function WritingJobsArticlePage() {
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 my-6">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <div className="text-xl mb-2">📲</div>
               <h3 className="font-bold text-white text-sm mb-1">Content Uploading</h3>
               <p className="text-xs text-slate-400">Taking finished Reels, TikToks, and Shorts and scheduling them with provided tags.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <div className="text-xl mb-2">💬</div>
               <h3 className="font-bold text-white text-sm mb-1">Community Support</h3>
               <p className="text-xs text-slate-400">Replying to post comments and answering basic customer DMs using pre-written response templates.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <div className="text-xl mb-2">✍️</div>
               <h3 className="font-bold text-white text-sm mb-1">Caption Writing</h3>
               <p className="text-xs text-slate-400">Drafting 2 to 3 sentence post summaries or generating hooks with AI copywriting helpers.</p>
@@ -131,7 +131,7 @@ export default function WritingJobsArticlePage() {
           <h2 className="text-xl sm:text-2xl font-bold text-white mt-10 mb-4">
             Estimated Hourly Pay Rates by Task
           </h2>
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -167,7 +167,7 @@ export default function WritingJobsArticlePage() {
             Because these roles emphasize reliable communication and consistency over corporate credentials, the basic equipment and skill thresholds are straightforward:
           </p>
 
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 my-6 space-y-4">
+          <div className="bg-slate-900 border border-slate-800 rounded-md p-5 my-6 space-y-4">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-300">
               <div className="bg-slate-950 p-3.5 rounded-lg border border-slate-800 flex items-center gap-2">
                 <span className="text-emerald-400 font-bold">✓</span> Reliable smartphone, tablet, or laptop
@@ -193,8 +193,8 @@ export default function WritingJobsArticlePage() {
         </article>
 
         {/* BOTTOM HIGH-CONVERTING CTA CARD */}
-        <div className="mt-12 p-8 rounded-2xl bg-gradient-to-b from-slate-900 to-emerald-950/70 border border-emerald-500/50 text-center shadow-2xl">
-          <div className="inline-block bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-3">
+        <div className="mt-12 p-8 rounded-md bg-slate-900   border border-emerald-500/50 text-center shadow-sm">
+          <div className="inline-block bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[11px] font-bold px-3 py-1 rounded-sm uppercase tracking-wider mb-3">
             Open Registrations
           </div>
           <h3 className="text-2xl sm:text-3xl font-extrabold text-white mb-3">
@@ -207,7 +207,7 @@ export default function WritingJobsArticlePage() {
             href={WRITING_JOBS_LINK}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm sm:text-base px-8 py-4 rounded-xl transition shadow-lg transform hover:-translate-y-0.5"
+            className="inline-block bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm sm:text-base px-8 py-4 rounded-md transition shadow-sm transform hover:-translate-y-0.5"
           >
             Start the 60-Second Quiz Now →
           </a>

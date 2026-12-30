@@ -30,7 +30,7 @@ export default function FixTikTokAudioSyncLagPage() {
           name: 'SocialsFetcher',
           url: 'https://www.socialsfetcher.com',
         },
-        description: 'Comprehensive diagnostic guide explaining Variable Frame Rate (VFR) audio drift in video editing software with an interactive audio sync diagnostic calculator.',
+        description: 'Detailed diagnostic guide explaining Variable Frame Rate (VFR) audio drift in video editing software with an interactive audio sync diagnostic calculator.',
       },
       {
         '@type': 'BreadcrumbList',
@@ -79,7 +79,7 @@ export default function FixTikTokAudioSyncLagPage() {
             fixOut.className = 'text-base font-extrabold text-amber-400';
           } else {
             fixOut.textContent = 'Convert to Constant Frame Rate (CFR) via Handbrake Before Editing';
-            fixOut.className = 'text-base font-extrabold text-indigo-400';
+            fixOut.className = 'text-base font-extrabold text-amber-400';
           }
         }
       }
@@ -103,13 +103,13 @@ export default function FixTikTokAudioSyncLagPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/" className="hover:text-indigo-400 transition">Video Downloader</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">All Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/" className="hover:text-amber-400 transition">Video Downloader</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">All Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -118,15 +118,15 @@ export default function FixTikTokAudioSyncLagPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex items-center gap-2 flex-wrap">
-          <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
+          <Link href="/" className="hover:text-amber-400 transition">Home</Link>
           <span>/</span>
-          <Link href="/blog" className="hover:text-indigo-400 transition">Blog &amp; Guides</Link>
+          <Link href="/blog" className="hover:text-amber-400 transition">Blog &amp; Guides</Link>
           <span>/</span>
           <span className="text-slate-200">Fix TikTok Audio Sync Lag After Download</span>
         </nav>
 
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-indigo-950 border border-indigo-700/60 text-indigo-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Audio Engineering Diagnostic • Updated Nov 2026
           </span>
           <span className="text-slate-500">• Interactive Drift Estimator</span>
@@ -141,7 +141,7 @@ export default function FixTikTokAudioSyncLagPage() {
         </p>
 
         {/* Interactive Audio/Video Sync Drift Diagnostic (#22) */}
-        <section className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-indigo-500/40 mb-10 shadow-2xl">
+        <section className="p-6 sm:p-8 rounded-md bg-slate-900 border border-amber-500/40 mb-10 shadow-sm">
           <h2 className="text-lg sm:text-xl font-bold text-white mb-2">
             Interactive Audio/Video Sync Drift Diagnostic
           </h2>
@@ -160,7 +160,7 @@ export default function FixTikTokAudioSyncLagPage() {
                 defaultValue={60}
                 min={5}
                 max={600}
-                className="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none"
               />
             </div>
 
@@ -171,7 +171,7 @@ export default function FixTikTokAudioSyncLagPage() {
               <select
                 id="sync-source"
                 defaultValue="VFR-ScreenRec"
-                className="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none"
               >
                 <option value="VFR-ScreenRec">Mobile Screen Recording (Severe VFR)</option>
                 <option value="VFR-CameraRoll">Native Mobile Camera (Standard VFR)</option>
@@ -187,7 +187,7 @@ export default function FixTikTokAudioSyncLagPage() {
               <select
                 id="sync-editor"
                 defaultValue="Premiere"
-                className="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none"
               >
                 <option value="Premiere">Adobe Premiere Pro / After Effects</option>
                 <option value="CapCut">CapCut (Desktop / Mobile)</option>
@@ -197,14 +197,14 @@ export default function FixTikTokAudioSyncLagPage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 p-4 rounded-xl bg-slate-950 border border-slate-800">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 p-4 rounded-md bg-slate-950 border border-slate-800">
             <div>
               <span className="text-[10px] text-slate-400 uppercase font-semibold block mb-1">Estimated Audio Drift</span>
               <span id="sync-ms-out" className="text-xl font-extrabold text-amber-400">~450 ms</span>
             </div>
             <div>
               <span className="text-[10px] text-slate-400 uppercase font-semibold block mb-1">Frame Displacement</span>
-              <span id="sync-frame-out" className="text-xl font-extrabold text-indigo-400">~13.5 frames (@ 30fps)</span>
+              <span id="sync-frame-out" className="text-xl font-extrabold text-amber-400">~13.5 frames (@ 30fps)</span>
             </div>
             <div>
               <span className="text-[10px] text-slate-400 uppercase font-semibold block mb-1">Recommended Solution</span>
@@ -221,7 +221,7 @@ export default function FixTikTokAudioSyncLagPage() {
             Smartphones use Variable Frame Rate (VFR) encoding to conserve battery life and processing power—dropping from 30 FPS down to 23.4 FPS or 28.1 FPS depending on light levels and device temperature. Professional editing software expects Constant Frame Rate (CFR) media, creating a growing gap between video frames and audio timestamps:
           </p>
 
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -256,25 +256,25 @@ export default function FixTikTokAudioSyncLagPage() {
             3 Permanent Solutions to Fix Audio Sync Drift
           </h2>
           <div className="space-y-3 text-xs sm:text-sm text-slate-300">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
-              <strong className="text-indigo-400 block mb-1">1. Download Through a Server-Muxed Stream</strong>
-              <p className="text-slate-400">Avoid mobile screen recording. Copy your video link and fetch a clean MP4 through our <Link href="/tiktok/download/no-watermark" className="text-indigo-400 underline font-semibold">TikTok Downloader</Link> to receive a standardized CFR video container.</p>
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
+              <strong className="text-amber-400 block mb-1">1. Download Through a Server-Muxed Stream</strong>
+              <p className="text-slate-400">Avoid mobile screen recording. Copy your video link and fetch a clean MP4 through our <Link href="/tiktok/download/no-watermark" className="text-amber-400 underline font-semibold">TikTok Downloader</Link> to receive a standardized CFR video container.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <strong className="text-emerald-400 block mb-1">2. Convert VFR to CFR Using Handbrake (Desktop Fix)</strong>
               <p className="text-slate-400">Import your video into Handbrake, click the <em>Video</em> tab, set Framerate to <strong>30 FPS</strong>, check <strong>Constant Framerate (CFR)</strong>, and re-export. Drop the CFR file into Premiere Pro for zero drift.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
-              <strong className="text-purple-400 block mb-1">3. CapCut Speed Curve Adjustment (Mobile Fix)</strong>
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
+              <strong className="text-amber-400 block mb-1">3. CapCut Speed Curve Adjustment (Mobile Fix)</strong>
               <p className="text-slate-400">In CapCut, tap <em>Separate Audio</em>, select the audio track, tap <em>Speed</em>, and adjust slightly (typically <strong>0.99x or 1.01x</strong>) until mouth movements match the audio waveform spikes.</p>
             </div>
           </div>
         </section>
 
         {/* Disclosed Monetization Block */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-indigo-400 bg-indigo-950 border border-indigo-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Automated Cloud Sync
             </span>
             <span className="text-xs text-slate-400">Sponsored</span>
@@ -293,7 +293,7 @@ export default function FixTikTokAudioSyncLagPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Try OpusClip Free →
             </a>
@@ -301,7 +301,7 @@ export default function FixTikTokAudioSyncLagPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 border border-indigo-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Explore ToolSuite VIP Access ⚡
             </a>
@@ -311,11 +311,11 @@ export default function FixTikTokAudioSyncLagPage() {
         <section className="pt-8 border-t border-slate-800">
           <h2 className="text-lg font-bold text-white mb-4">Related Audio &amp; Formatting Guides</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-            <Link href="/blog/why-cross-posted-video-looks-blurry-fix" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+            <Link href="/blog/why-cross-posted-video-looks-blurry-fix" className="p-4 rounded-md bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
               <h3 className="font-bold text-white mb-1">Why Cross-Posted Video Looks Blurry</h3>
               <p className="text-slate-400">Target bitrates and color space fixes for 1080p vertical uploads.</p>
             </Link>
-            <Link href="/blog/how-to-extract-audio-from-tiktok-video-mp3" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+            <Link href="/blog/how-to-extract-audio-from-tiktok-video-mp3" className="p-4 rounded-md bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
               <h3 className="font-bold text-white mb-1">Extract Clean Audio from TikTok Clips</h3>
               <p className="text-slate-400">Save high-bitrate voiceover tracks as MP3 or WAV files.</p>
             </Link>

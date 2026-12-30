@@ -1,10 +1,8 @@
 import type { Metadata } from 'next';
-
 export const metadata: Metadata = {
-  title: 'TikTok Shop Beginner Software Stack Under $30/Month',
-  description: 'Launching on TikTok Shop? The budget tool stack for finding products, checking competitors and tracking sales — without guessing.',
+  title: 'TikTok Shop Beginner Tool Stack',
+  description: 'A starter workflow for product research, competitor checks, content planning, and sales tracking on TikTok Shop.',
 };
-
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

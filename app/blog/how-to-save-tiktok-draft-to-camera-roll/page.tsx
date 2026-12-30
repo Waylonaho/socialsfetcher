@@ -21,13 +21,13 @@ export default function SaveTikTokDraftPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/" className="hover:text-indigo-400 transition">Downloader</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/" className="hover:text-amber-400 transition">Downloader</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -36,7 +36,7 @@ export default function SaveTikTokDraftPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             TikTok Storage & Backups
           </span>
           <span className="text-slate-500">• 5 min read • 2026 Walkthrough</span>
@@ -50,7 +50,7 @@ export default function SaveTikTokDraftPage() {
           TikTok drafts are stored locally inside the application cache. If you delete the app or switch to a new phone, all unfinished drafts vanish. Here is how to safely export your drafts directly to your iPhone Photos or Android Gallery.
         </p>
 
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
             <strong className="text-emerald-400 font-semibold">The Direct Method:</strong> TikTok does not provide a direct &quot;Download Draft&quot; button inside the draft editor. The official workaround is to open your draft, set <strong className="text-white">&quot;Who can watch this video&quot;</strong> to <strong className="text-white">&quot;Only you&quot;</strong>, make sure <strong className="text-white">&quot;Save to device&quot;</strong> is enabled, and post it privately. You get the full master video in your camera roll with zero public views.
           </p>
@@ -83,7 +83,7 @@ export default function SaveTikTokDraftPage() {
           <h2 className="text-xl sm:text-2xl font-bold text-white">
             Draft vs. Camera Roll: Quality & Audio Differences
           </h2>
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -108,9 +108,9 @@ export default function SaveTikTokDraftPage() {
           </div>
         </section>
 
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-purple-950 via-slate-900 to-slate-900 border border-purple-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-purple-400 bg-purple-950 border border-purple-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Creator Workflow
             </span>
             <span className="text-xs text-slate-400">Batch Video Syndication</span>
@@ -126,7 +126,7 @@ export default function SaveTikTokDraftPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Repurpose with OpusClip →
             </a>
@@ -134,7 +134,7 @@ export default function SaveTikTokDraftPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 border border-indigo-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Get ToolSuite Pro Stack ⚡
             </a>

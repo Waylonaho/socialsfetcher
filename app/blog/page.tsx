@@ -39,21 +39,21 @@ export default function BlogHubPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-40">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-5 text-xs sm:text-sm text-slate-400 font-medium">
-            <Link href="/" className="hover:text-indigo-400 transition">All Tools</Link>
-            <Link href="/tools/creator-teleprompter" className="hover:text-indigo-400 transition">Teleprompter</Link>
-            <Link href="/tools/hook-scorer" className="hover:text-indigo-400 transition">Hook Scorer</Link>
-            <Link href="/tools/safe-zone-canvas" className="hover:text-indigo-400 transition">Safe-Zone</Link>
+            <Link href="/" className="hover:text-amber-400 transition">All Tools</Link>
+            <Link href="/tools/creator-teleprompter" className="hover:text-amber-400 transition">Teleprompter</Link>
+            <Link href="/tools/hook-scorer" className="hover:text-amber-400 transition">Hook Scorer</Link>
+            <Link href="/tools/safe-zone-canvas" className="hover:text-amber-400 transition">Safe-Zone</Link>
           </nav>
         </div>
       </header>
 
       <main className="flex-grow max-w-5xl mx-auto px-4 py-12 text-left w-full">
         <div className="mb-8">
-          <span className="text-xs font-bold uppercase tracking-wider text-indigo-400 bg-indigo-950 border border-indigo-800 px-3 py-1 rounded-full">
+          <span className="text-xs font-bold uppercase tracking-wider text-amber-400 bg-amber-950 border border-amber-800 px-3 py-1 rounded-sm">
             {posts.length} Creator Guides Indexed
           </span>
           <h1 className="text-3xl sm:text-5xl font-extrabold text-white mt-4 mb-3 tracking-tight">
@@ -69,12 +69,12 @@ export default function BlogHubPage() {
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
-              className="p-5 rounded-2xl bg-slate-900 border border-slate-800 hover:border-indigo-500/60 transition flex flex-col justify-between group"
+              className="p-5 rounded-md bg-slate-900 border border-slate-800 hover:border-amber-500/60 transition flex flex-col justify-between group"
             >
-              <h2 className="text-sm font-bold text-white group-hover:text-indigo-300 transition leading-snug mb-3">
+              <h2 className="text-sm font-bold text-white group-hover:text-amber-300 transition leading-snug mb-3">
                 {post.title}
               </h2>
-              <span className="text-xs font-semibold text-indigo-400">Read Guide →</span>
+              <span className="text-xs font-semibold text-amber-400">Read Guide →</span>
             </Link>
           ))}
         </div>

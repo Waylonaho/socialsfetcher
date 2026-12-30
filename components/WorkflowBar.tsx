@@ -8,8 +8,8 @@ export default function WorkflowBar({ activeStep }: { activeStep?: 1 | 2 | 3 }) 
   ];
 
   return (
-    <section className="my-8 p-5 rounded-2xl bg-slate-900/90 border border-slate-800 text-left">
-      <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-400 block mb-3">
+    <section className="my-8 p-5 rounded-md bg-slate-900/90 border border-slate-800 text-left">
+      <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 block mb-3">
         Creator Pre-Flight Workflow
       </span>
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
@@ -17,9 +17,9 @@ export default function WorkflowBar({ activeStep }: { activeStep?: 1 | 2 | 3 }) 
           <Link
             key={s.step}
             href={s.href}
-            className={`p-3.5 rounded-xl border transition ${
+            className={`p-3.5 rounded-md border transition ${
               activeStep === s.step
-                ? 'bg-indigo-950/60 border-indigo-500 text-white'
+                ? 'bg-amber-950/60 border-amber-500 text-white'
                 : 'bg-slate-950 border-slate-800 hover:border-slate-700 text-slate-300'
             }`}
           >

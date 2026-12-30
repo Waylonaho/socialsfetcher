@@ -128,13 +128,13 @@ export default function StudioGearConfiguratorPage() {
 
       <main className="flex-grow max-w-4xl mx-auto px-4 py-10 text-left w-full">
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex items-center gap-2">
-          <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
+          <Link href="/" className="hover:text-amber-400 transition">Home</Link>
           <span>/</span>
           <span className="text-slate-200">Studio Gear Configurator</span>
         </nav>
 
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Practical Creator Gear Picker
           </span>
           <span className="text-slate-400">• No bloated shopping lists</span>
@@ -149,7 +149,7 @@ export default function StudioGearConfiguratorPage() {
         </p>
 
         {/* Configurator Controls */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-slate-800 mb-10 shadow-xl space-y-6">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900 border border-slate-800 mb-10 shadow-sm space-y-6">
           <div>
             <label className="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
               1. What Are You Filming Most?
@@ -158,9 +158,9 @@ export default function StudioGearConfiguratorPage() {
               <button
                 type="button"
                 onClick={() => setFormat('tiktok')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                className={`p-3 rounded-md border text-xs font-bold transition text-left ${
                   format === 'tiktok'
-                    ? 'bg-indigo-600 border-indigo-400 text-white'
+                    ? 'bg-amber-600 border-amber-400 text-white'
                     : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
                 }`}
               >
@@ -169,9 +169,9 @@ export default function StudioGearConfiguratorPage() {
               <button
                 type="button"
                 onClick={() => setFormat('youtube')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                className={`p-3 rounded-md border text-xs font-bold transition text-left ${
                   format === 'youtube'
-                    ? 'bg-indigo-600 border-indigo-400 text-white'
+                    ? 'bg-amber-600 border-amber-400 text-white'
                     : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
                 }`}
               >
@@ -180,9 +180,9 @@ export default function StudioGearConfiguratorPage() {
               <button
                 type="button"
                 onClick={() => setFormat('faceless')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                className={`p-3 rounded-md border text-xs font-bold transition text-left ${
                   format === 'faceless'
-                    ? 'bg-indigo-600 border-indigo-400 text-white'
+                    ? 'bg-amber-600 border-amber-400 text-white'
                     : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
                 }`}
               >
@@ -199,7 +199,7 @@ export default function StudioGearConfiguratorPage() {
               <button
                 type="button"
                 onClick={() => setEnvironment('bedroom')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                className={`p-3 rounded-md border text-xs font-bold transition text-left ${
                   environment === 'bedroom'
                     ? 'bg-emerald-600 border-emerald-400 text-white'
                     : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
@@ -210,7 +210,7 @@ export default function StudioGearConfiguratorPage() {
               <button
                 type="button"
                 onClick={() => setEnvironment('office')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                className={`p-3 rounded-md border text-xs font-bold transition text-left ${
                   environment === 'office'
                     ? 'bg-emerald-600 border-emerald-400 text-white'
                     : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
@@ -221,7 +221,7 @@ export default function StudioGearConfiguratorPage() {
               <button
                 type="button"
                 onClick={() => setEnvironment('mobile')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                className={`p-3 rounded-md border text-xs font-bold transition text-left ${
                   environment === 'mobile'
                     ? 'bg-emerald-600 border-emerald-400 text-white'
                     : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
@@ -240,7 +240,7 @@ export default function StudioGearConfiguratorPage() {
               <button
                 type="button"
                 onClick={() => setBudget('budget')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                className={`p-3 rounded-md border text-xs font-bold transition text-left ${
                   budget === 'budget'
                     ? 'bg-amber-600 border-amber-400 text-white'
                     : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
@@ -251,7 +251,7 @@ export default function StudioGearConfiguratorPage() {
               <button
                 type="button"
                 onClick={() => setBudget('mid')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                className={`p-3 rounded-md border text-xs font-bold transition text-left ${
                   budget === 'mid'
                     ? 'bg-amber-600 border-amber-400 text-white'
                     : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
@@ -262,7 +262,7 @@ export default function StudioGearConfiguratorPage() {
               <button
                 type="button"
                 onClick={() => setBudget('pro')}
-                className={`p-3 rounded-xl border text-xs font-bold transition text-left ${
+                className={`p-3 rounded-md border text-xs font-bold transition text-left ${
                   budget === 'pro'
                     ? 'bg-amber-600 border-amber-400 text-white'
                     : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
@@ -282,9 +282,9 @@ export default function StudioGearConfiguratorPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {gearList.map((item, idx) => (
-              <div key={idx} className="p-5 rounded-2xl bg-slate-900 border border-slate-800 flex flex-col justify-between">
+              <div key={idx} className="p-5 rounded-md bg-slate-900 border border-slate-800 flex flex-col justify-between">
                 <div>
-                  <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-indigo-950 text-indigo-400 border border-indigo-800 inline-block mb-2">
+                  <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-amber-950 text-amber-400 border border-amber-800 inline-block mb-2">
                     {item.category}
                   </span>
                   <h3 className="text-base font-bold text-white mb-1">{item.name}</h3>
@@ -295,7 +295,7 @@ export default function StudioGearConfiguratorPage() {
                   href={`https://www.amazon.com/s?k=${item.amazonQuery}&tag=${AMAZON_TAG}`}
                   target="_blank"
                   rel="noopener noreferrer sponsored"
-                  className="w-full text-center py-2.5 px-4 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs transition shadow-md"
+                  className="w-full text-center py-2.5 px-4 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs transition shadow-sm"
                 >
                   Check Price on Amazon →
                 </a>

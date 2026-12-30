@@ -45,10 +45,10 @@ export default function ViralHooksEbookPage() {
       {/* Navigation Header */}
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
-          <a href="/" className="text-xl font-extrabold text-indigo-400">
+          <a href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </a>
-          <a href="/" className="text-xs bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-3 py-1.5 rounded-lg transition">
+          <a href="/" className="text-xs bg-amber-600 hover:bg-amber-500 text-white font-bold px-3 py-1.5 rounded-lg transition">
             Main Downloader
           </a>
         </div>
@@ -56,7 +56,7 @@ export default function ViralHooksEbookPage() {
 
       {/* Main Content */}
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
-        <div className="inline-block bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs px-3 py-1 rounded-full font-bold mb-4">
+        <div className="inline-block bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs px-3 py-1 rounded-sm font-bold mb-4">
           🔥 Free Creator Resource
         </div>
 
@@ -66,7 +66,7 @@ export default function ViralHooksEbookPage() {
         <p className="text-slate-400 text-sm mb-8">Published in Social Media Growth • Free Download • 4 min read</p>
 
         {/* HERO EBOOK FORM & LOCKER BOX */}
-        <div className="my-8 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-amber-950/80 via-slate-900 to-indigo-950 border border-amber-500/40 shadow-2xl relative overflow-hidden">
+        <div className="my-8 p-6 sm:p-8 rounded-md bg-slate-900r   to-amber-950 border border-amber-500/40 shadow-sm relative overflow-hidden">
           <div className="flex items-center justify-between mb-3">
             <span className="bg-amber-500 text-slate-950 text-[10px] font-black px-2.5 py-0.5 rounded uppercase tracking-wider">
               Free eBook Download
@@ -76,7 +76,7 @@ export default function ViralHooksEbookPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center my-4">
             {/* Visual Book Cover Graphic */}
-            <div className="bg-gradient-to-tr from-amber-600 to-indigo-600 p-6 rounded-xl border border-amber-400/30 shadow-2xl text-center transform -rotate-1 hover:rotate-0 transition">
+            <div className="bg-slate-900r  to-amber-600 p-6 rounded-md border border-amber-400/30 shadow-sm text-center transform -rotate-1 hover:rotate-0 transition">
               <div className="text-3xl mb-2">⚡</div>
               <h4 className="font-extrabold text-white text-base sm:text-lg leading-tight">50 VIRAL HOOK IDEAS</h4>
               <p className="text-[10px] text-amber-200 mt-2 uppercase tracking-widest font-bold">Swipe File Edition</p>
@@ -114,9 +114,9 @@ export default function ViralHooksEbookPage() {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs py-3.5 rounded-lg transition shadow-xl disabled:opacity-50"
+                  className="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs py-3.5 rounded-lg transition shadow-sm disabled:opacity-50"
                 >
-                  {isSubmitting ? 'Saving & Redirecting...' : '🔓 Unlock & Download eBook PDF'}
+                  {isSubmitting ? 'Saving & Redirecting...' : '🔓 Get & Download eBook PDF'}
                 </button>
               </form>
             </div>
@@ -135,20 +135,20 @@ export default function ViralHooksEbookPage() {
           <h2 className="text-xl sm:text-2xl font-bold text-white mt-8 mb-4">Sneak Peek: 3 Hook Formulas Inside the eBook</h2>
           
           <div className="space-y-4 my-6">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
-              <span className="text-xs font-bold text-indigo-400 uppercase tracking-wider">1. The "Negative Result" Hook</span>
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
+              <span className="text-xs font-bold text-amber-400 uppercase tracking-wider">1. The "Negative Result" Hook</span>
               <p className="text-sm font-semibold text-white mt-1">"Stop doing [Common Habit] if you want to get [Desired Outcome]..."</p>
               <p className="text-xs text-slate-400 mt-1">Why it works: Triggers fear of missing out and challenges established routines.</p>
             </div>
 
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
-              <span className="text-xs font-bold text-indigo-400 uppercase tracking-wider">2. The "Hidden Secret" Hook</span>
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
+              <span className="text-xs font-bold text-amber-400 uppercase tracking-wider">2. The "Hidden Secret" Hook</span>
               <p className="text-sm font-semibold text-white mt-1">"The secret feature on [Platform/Tool] that nobody is talking about..."</p>
               <p className="text-xs text-slate-400 mt-1">Why it works: Creates an immediate information gap that forces the user to watch.</p>
             </div>
 
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
-              <span className="text-xs font-bold text-indigo-400 uppercase tracking-wider">3. The "Contrarian Statement" Hook</span>
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
+              <span className="text-xs font-bold text-amber-400 uppercase tracking-wider">3. The "Contrarian Statement" Hook</span>
               <p className="text-sm font-semibold text-white mt-1">"Why everyone is completely wrong about [Topic]..."</p>
               <p className="text-xs text-slate-400 mt-1">Why it works: Sparks curiosity and invites healthy debate in the comment section.</p>
             </div>

@@ -13,7 +13,7 @@ export default function CheapestWayToGetPipiadsPage() {
     <div className="min-h-screen flex flex-col justify-between bg-slate-950 text-slate-100 font-sans">
       
       {/* 1. Sticky Top Announcement Bar */}
-      <div className="bg-gradient-to-r from-indigo-900 via-purple-900 to-slate-900 border-b border-indigo-500/30 py-2.5 px-4 text-center text-xs text-slate-200">
+      <div className="bg-slate-900 from-amber-900 via-amber-900  border-b border-amber-500/30 py-2.5 px-4 text-center text-xs text-slate-200">
         <div className="max-w-6xl mx-auto flex items-center justify-center gap-2 flex-wrap">
           <span className="bg-amber-500 text-slate-950 font-black px-2 py-0.5 rounded text-[10px] uppercase">Hiring</span>
           <span>Earn $25–$50/Hr reviewing social media apps & organizing video clips from home.</span>
@@ -31,21 +31,21 @@ export default function CheapestWayToGetPipiadsPage() {
       {/* Navigation Header */}
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <a href="/" className="text-xl font-extrabold text-indigo-400">
+          <a href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </a>
           <nav className="hidden md:flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <a href="/" className="hover:text-indigo-400 transition">Video Downloader</a>
-            <a href="/tiktok/download/no-watermark" className="hover:text-indigo-400 transition">TikTok</a>
-            <a href="/instagram/reels/downloader" className="hover:text-indigo-400 transition">Instagram</a>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer" className="text-purple-400 font-bold hover:text-purple-300 transition flex items-center gap-1">
+            <a href="/" className="hover:text-amber-400 transition">Video Downloader</a>
+            <a href="/tiktok/download/no-watermark" className="hover:text-amber-400 transition">TikTok</a>
+            <a href="/instagram/reels/downloader" className="hover:text-amber-400 transition">Instagram</a>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer" className="text-amber-400 font-bold hover:text-amber-300 transition flex items-center gap-1">
               ✨ OpusClip AI
             </a>
             <a 
               href={TOOLSUITE_VIP_LINK} 
               target="_blank" 
               rel="noopener noreferrer" 
-              className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-3 py-1.5 rounded-lg text-xs transition"
+              className="bg-amber-600 hover:bg-amber-500 text-white font-bold px-3 py-1.5 rounded-lg text-xs transition"
             >
               Get ToolSuite ⚡
             </a>
@@ -58,7 +58,7 @@ export default function CheapestWayToGetPipiadsPage() {
         
         {/* Breadcrumb / Tag */}
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             E-Commerce Growth Hack
           </span>
           <span className="text-slate-500">• 5 min read</span>
@@ -74,9 +74,9 @@ export default function CheapestWayToGetPipiadsPage() {
         </p>
 
         {/* Quick Solution Summary Box */}
-        <div className="p-5 rounded-xl bg-slate-900 border border-slate-800 mb-8">
+        <div className="p-5 rounded-md bg-slate-900 border border-slate-800 mb-8">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            <strong className="text-emerald-400 font-semibold">Bottom Line:</strong> Direct PiPiADS VIP and Pro plans cost between $155 and $263 per month. Instead of purchasing standalone licenses or risking sketchy shared passwords, the cheapest and most reliable method is using <a href={TOOLSUITE_VIP_LINK} target="_blank" rel="noopener noreferrer" className="text-indigo-400 underline font-bold">ToolSuite on Whop</a>, which gives you automated 1-click browser access to PiPiADS, Kalodata, Canva Pro, and ChatGPT Plus for under $30/month.
+            <strong className="text-emerald-400 font-semibold">Bottom Line:</strong> Direct PiPiADS VIP and Pro plans cost between $155 and $263 per month. Instead of purchasing standalone licenses or risking sketchy shared passwords, the cheapest and most reliable method is using <a href={TOOLSUITE_VIP_LINK} target="_blank" rel="noopener noreferrer" className="text-amber-400 underline font-bold">ToolSuite on Whop</a>, which gives you automated 1-click browser access to PiPiADS, Kalodata, Canva Pro, and ChatGPT Plus for under $30/month.
           </p>
         </div>
 
@@ -93,7 +93,7 @@ export default function CheapestWayToGetPipiadsPage() {
           </p>
 
           {/* Pricing Comparison Table */}
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -151,9 +151,9 @@ export default function CheapestWayToGetPipiadsPage() {
         </section>
 
         {/* Section 3: High Converting CTA Card */}
-        <div className="p-6 rounded-2xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 my-8 shadow-xl">
+        <div className="p-6 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-indigo-400 bg-indigo-950 border border-indigo-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Instant Access
             </span>
             <span className="text-xs text-slate-400">Over 50+ Premium Tools</span>
@@ -162,14 +162,14 @@ export default function CheapestWayToGetPipiadsPage() {
             Get Instant PiPiADS Access for a Fraction of the Cost
           </h3>
           <p className="text-xs sm:text-sm text-slate-300 mb-5 leading-relaxed">
-            Stop paying full retail prices. Unlock PiPiADS, Kalodata, ChatGPT Plus, Canva Pro, and more under one unified membership dashboard on Whop.
+            Stop paying full retail prices. Get PiPiADS, Kalodata, ChatGPT Plus, Canva Pro, and more under one unified membership dashboard on Whop.
           </p>
           <div className="flex flex-col sm:flex-row gap-3">
             <a
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 text-center py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3 px-4 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition"
             >
               Get Monthly VIP Pass →
             </a>
@@ -177,7 +177,7 @@ export default function CheapestWayToGetPipiadsPage() {
               href={TOOLSUITE_365_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 text-center py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3 px-4 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Get 365-Day Access (Maximum Savings) ⚡
             </a>
@@ -194,19 +194,19 @@ export default function CheapestWayToGetPipiadsPage() {
           </p>
           
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-4">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h4 className="font-bold text-white text-sm mb-1">📊 Kalodata Access</h4>
               <p className="text-xs text-slate-400">Track TikTok Shop GMV, top-selling creator livestreams, and viral creator commissions.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h4 className="font-bold text-white text-sm mb-1">🤖 ChatGPT Plus</h4>
               <p className="text-xs text-slate-400">Generate high-converting TikTok UGC scripts, hooks, and product descriptions with GPT-4.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h4 className="font-bold text-white text-sm mb-1">🎨 Canva Pro</h4>
               <p className="text-xs text-slate-400">Create branded thumbnails, clean ad overlays, and remove backgrounds with one click.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h4 className="font-bold text-white text-sm mb-1">⚡ 40+ Media & SEO Tools</h4>
               <p className="text-xs text-slate-400">Video enhancers, audio strippers, keyword research tools, and creative libraries.</p>
             </div>
@@ -220,7 +220,7 @@ export default function CheapestWayToGetPipiadsPage() {
           </h2>
           <ol className="space-y-3 text-sm text-slate-300 list-decimal pl-5 leading-relaxed">
             <li>
-              <strong>Choose Your Plan:</strong> Head to <a href={TOOLSUITE_VIP_LINK} target="_blank" rel="noopener noreferrer" className="text-indigo-400 underline font-bold">ToolSuite on Whop</a> and select either the flexible monthly VIP pass or the discounted 365-day pass.
+              <strong>Choose Your Plan:</strong> Head to <a href={TOOLSUITE_VIP_LINK} target="_blank" rel="noopener noreferrer" className="text-amber-400 underline font-bold">ToolSuite on Whop</a> and select either the flexible monthly VIP pass or the discounted 365-day pass.
             </li>
             <li>
               <strong>Download the Portal Browser:</strong> Access the portable browser link provided immediately in your Whop dashboard.
@@ -232,7 +232,7 @@ export default function CheapestWayToGetPipiadsPage() {
         </section>
 
         {/* Final CTA Box */}
-        <div className="p-6 rounded-2xl bg-slate-900 border border-slate-800 text-center">
+        <div className="p-6 rounded-md bg-slate-900 border border-slate-800 text-center">
           <h3 className="text-lg font-bold text-white mb-2">Ready to Start Finding Winning Products?</h3>
           <p className="text-xs text-slate-400 max-w-md mx-auto mb-4">
             Join over 700+ marketers and dropshippers saving thousands in SaaS subscriptions.
@@ -242,7 +242,7 @@ export default function CheapestWayToGetPipiadsPage() {
               href={TOOLSUITE_VIP_LINK} 
               target="_blank" 
               rel="noopener noreferrer" 
-              className="px-6 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 font-bold text-xs sm:text-sm text-white transition"
+              className="px-6 py-2.5 rounded-md bg-amber-600 hover:bg-amber-500 font-bold text-xs sm:text-sm text-white transition"
             >
               Get Monthly VIP Access
             </a>
@@ -250,7 +250,7 @@ export default function CheapestWayToGetPipiadsPage() {
               href={TOOLSUITE_365_LINK} 
               target="_blank" 
               rel="noopener noreferrer" 
-              className="px-6 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 font-bold text-xs sm:text-sm text-slate-950 transition"
+              className="px-6 py-2.5 rounded-md bg-amber-500 hover:bg-amber-400 font-bold text-xs sm:text-sm text-slate-950 transition"
             >
               Get 365-Day Access (Best Deal)
             </a>

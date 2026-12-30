@@ -155,13 +155,13 @@ export default async function DynamicToolPage({ params }: PageProps) {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-center w-full">
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex justify-center items-center gap-2">
-          <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
+          <Link href="/" className="hover:text-amber-400 transition">Home</Link>
           <span>/</span>
           <span className="capitalize text-slate-200">{info.displayName} {action} ({cleanMod})</span>
         </nav>
 
         <h1 className="text-3xl sm:text-5xl font-extrabold mb-4 leading-tight text-white capitalize tracking-tight">
-          {info.displayName} {action} Saver <span className="text-indigo-400">({cleanMod})</span>
+          {info.displayName} {action} Saver <span className="text-amber-400">({cleanMod})</span>
         </h1>
         <p className="text-slate-400 text-base sm:text-lg mb-8 max-w-xl mx-auto leading-relaxed">
           Paste a public {info.displayName} link below to grab a clean MP4 copy of your video for offline editing, backup, or vertical re-framing.
@@ -171,9 +171,9 @@ export default async function DynamicToolPage({ params }: PageProps) {
         <ToolClient platform={platform} action={action} modifier={modifier} />
 
         {/* Platform-Specific Editor Note */}
-        <div className="mt-8 p-4 rounded-2xl bg-slate-900/80 border border-slate-800 text-left text-xs space-y-1.5">
+        <div className="mt-8 p-4 rounded-md bg-slate-900/80 border border-slate-800 text-left text-xs space-y-1.5">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="font-bold text-indigo-400 uppercase tracking-wider text-[10px]">
+            <span className="font-bold text-amber-400 uppercase tracking-wider text-[10px]">
               {info.displayName} Format &amp; Safe-Zone Note
             </span>
             <span className="text-slate-400 font-mono text-[11px]">{info.specsNote}</span>
@@ -185,16 +185,16 @@ export default async function DynamicToolPage({ params }: PageProps) {
         <section className="mt-12 text-left space-y-5 pt-8 border-t border-slate-800">
           <h2 className="text-xl font-bold text-white">How to Save a {info.displayName} Clip in 3 Steps</h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs text-slate-300">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
-              <strong className="text-indigo-400 block mb-1">1. Copy the Link</strong>
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
+              <strong className="text-amber-400 block mb-1">1. Copy the Link</strong>
               <p className="text-slate-400">Open {info.displayName}, tap Share on the public post you want to save, and choose &ldquo;Copy Link&rdquo;.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
-              <strong className="text-indigo-400 block mb-1">2. Paste &amp; Fetch</strong>
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
+              <strong className="text-amber-400 block mb-1">2. Paste &amp; Fetch</strong>
               <p className="text-slate-400">Drop the URL into the box above to pull the direct MP4 video stream in your browser.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
-              <strong className="text-indigo-400 block mb-1">3. Check Safe Zones</strong>
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
+              <strong className="text-amber-400 block mb-1">3. Check Safe Zones</strong>
               <p className="text-slate-400">Before re-uploading anywhere else, check your captions in our 9:16 Safe-Zone tool.</p>
             </div>
           </div>
@@ -204,11 +204,11 @@ export default async function DynamicToolPage({ params }: PageProps) {
         <section className="mt-10 text-left border-t border-slate-800 pt-8 space-y-4">
           <h2 className="text-lg font-bold text-white">Next Steps Before You Post</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-            <Link href="/tools/safe-zone-canvas" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+            <Link href="/tools/safe-zone-canvas" className="p-4 rounded-md bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
               <strong className="text-white block mb-1">9:16 Safe-Zone Preview Tool</strong>
               <span className="text-slate-400">Make sure your captions stay clear of TikTok, Reels, and Shorts buttons.</span>
             </Link>
-            <Link href="/specs" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+            <Link href="/specs" className="p-4 rounded-md bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
               <strong className="text-white block mb-1">2026 Video Specs &amp; Bitrate Cheat Sheet</strong>
               <span className="text-slate-400">Use the exact export settings that prevent blurry uploads.</span>
             </Link>

@@ -119,13 +119,13 @@ export default function CopyrightChecklistPage() {
 
       <main className="flex-grow max-w-5xl mx-auto px-4 py-10 text-left w-full">
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex items-center gap-2">
-          <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
+          <Link href="/" className="hover:text-amber-400 transition">Home</Link>
           <span>/</span>
           <span className="text-slate-200">Copyright &amp; Mute Risk Checker</span>
         </nav>
 
         <div className="flex items-center gap-2 mb-3 text-xs font-semibold">
-          <span className="bg-indigo-950 border border-indigo-700/60 text-indigo-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Pre-Upload Audio &amp; Originality Check
           </span>
           <span className="text-slate-400">• TikTok Creator Rewards, Shorts &amp; Reels</span>
@@ -140,7 +140,7 @@ export default function CopyrightChecklistPage() {
 
         {/* Interactive Audit Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-10">
-          <div className="lg:col-span-7 bg-slate-900 p-6 rounded-2xl border border-slate-800 shadow-xl space-y-6">
+          <div className="lg:col-span-7 bg-slate-900 p-6 rounded-md border border-slate-800 shadow-sm space-y-6">
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
                 1. Where did your background music or audio come from?
@@ -148,7 +148,7 @@ export default function CopyrightChecklistPage() {
               <select
                 value={audioSource}
                 onChange={(e) => setAudioSource(e.target.value as AudioSource)}
-                className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500"
+                className="w-full px-4 py-3 rounded-md bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-amber-500"
               >
                 <option value="tiktok_library">In-App TikTok / Reels Trending Sound</option>
                 <option value="commercial_song">Commercial Song / MP3 Saved from Another Video</option>
@@ -164,7 +164,7 @@ export default function CopyrightChecklistPage() {
               <select
                 value={visualSource}
                 onChange={(e) => setVisualSource(e.target.value as VisualSource)}
-                className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500"
+                className="w-full px-4 py-3 rounded-md bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-amber-500"
               >
                 <option value="original_camera">Original Camera / Phone Recording</option>
                 <option value="transformative_commentary">Reaction / Commentary / Podcast Clip with Voiceover</option>
@@ -179,7 +179,7 @@ export default function CopyrightChecklistPage() {
               <select
                 value={accountType}
                 onChange={(e) => setAccountType(e.target.value as AccountType)}
-                className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500"
+                className="w-full px-4 py-3 rounded-md bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-amber-500"
               >
                 <option value="monetized_creator">Creator Payouts (YouTube Shorts / TikTok Rewards)</option>
                 <option value="brand_sponsored">Sponsored Brand Deal / Business Account</option>
@@ -187,12 +187,12 @@ export default function CopyrightChecklistPage() {
               </select>
             </div>
 
-            <label className="flex items-center gap-3 p-3.5 rounded-xl bg-slate-950 border border-slate-800 cursor-pointer">
+            <label className="flex items-center gap-3 p-3.5 rounded-md bg-slate-950 border border-slate-800 cursor-pointer">
               <input
                 type="checkbox"
                 checked={crossPosting}
                 onChange={(e) => setCrossPosting(e.target.checked)}
-                className="w-4 h-4 accent-indigo-500"
+                className="w-4 h-4 accent-amber-500"
               />
               <span className="text-xs text-slate-200 font-medium">
                 I plan to post this same video file across multiple apps (TikTok + Reels + Shorts)
@@ -200,8 +200,8 @@ export default function CopyrightChecklistPage() {
             </label>
           </div>
 
-          <div className="lg:col-span-5 bg-slate-900 p-6 rounded-2xl border border-indigo-500/40 shadow-xl space-y-5">
-            <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 text-center">
+          <div className="lg:col-span-5 bg-slate-900 p-6 rounded-md border border-amber-500/40 shadow-sm space-y-5">
+            <div className="p-4 rounded-md bg-slate-950 border border-slate-800 text-center">
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">
                 Pre-Upload Check Result
               </span>
@@ -225,7 +225,7 @@ export default function CopyrightChecklistPage() {
               {audit.flags.map((flag, idx) => (
                 <div
                   key={idx}
-                  className={`p-3.5 rounded-xl border text-xs space-y-1 ${
+                  className={`p-3.5 rounded-md border text-xs space-y-1 ${
                     flag.level === 'high'
                       ? 'bg-red-950/30 border-red-800/60 text-red-200'
                       : flag.level === 'warn'
@@ -242,8 +242,8 @@ export default function CopyrightChecklistPage() {
               ))}
             </div>
 
-            <div className="p-4 rounded-xl bg-indigo-950/50 border border-indigo-500/40 space-y-2">
-              <span className="text-[10px] font-bold text-indigo-400 uppercase tracking-wider block">
+            <div className="p-4 rounded-md bg-amber-950/50 border border-amber-500/40 space-y-2">
+              <span className="text-[10px] font-bold text-amber-400 uppercase tracking-wider block">
                 Worry-Free Music &amp; Sound Effects
               </span>
               <h3 className="text-xs font-bold text-white">
@@ -256,7 +256,7 @@ export default function CopyrightChecklistPage() {
                 href={EPIDEMIC_LINK}
                 target="_blank"
                 rel="noopener noreferrer sponsored"
-                className="block text-center py-2.5 px-3 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs transition shadow-md mt-2"
+                className="block text-center py-2.5 px-3 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs transition shadow-sm mt-2"
               >
                 Start Free 30-Day Epidemic Sound Trial →
               </a>
@@ -265,9 +265,9 @@ export default function CopyrightChecklistPage() {
         </div>
 
         {/* Transformative Editing Bridge (OpusClip) */}
-        <section className="p-6 rounded-2xl bg-slate-900 border border-purple-500/40 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-8">
+        <section className="p-6 rounded-md bg-slate-900 border border-amber-500/40 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-8">
           <div className="space-y-1 max-w-2xl">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-purple-400">
+            <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400">
               Originality &amp; Clip Editing
             </span>
             <h2 className="text-base font-bold text-white">
@@ -281,16 +281,16 @@ export default function CopyrightChecklistPage() {
             href={OPUSCLIP_LINK}
             target="_blank"
             rel="noopener noreferrer sponsored"
-            className="px-5 py-3 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs transition shrink-0 shadow-md"
+            className="px-5 py-3 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs transition shrink-0 shadow-sm"
           >
             Repurpose Clips in OpusClip →
           </a>
         </section>
 
         {/* Amazon Associates Original Voiceover & Audio Hardware */}
-        <section className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-xl space-y-4">
+        <section className="p-6 sm:p-8 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm space-y-4">
           <div className="flex items-center justify-between">
-            <span className="text-[10px] font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+            <span className="text-[10px] font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
               Crisp Voiceover Gear
             </span>
             <span className="text-xs text-slate-400">Amazon Studio Picks</span>
@@ -303,31 +303,31 @@ export default function CopyrightChecklistPage() {
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-xs">
-            <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col justify-between">
+            <div className="p-4 rounded-md bg-slate-950 border border-slate-800 flex flex-col justify-between">
               <div>
-                <span className="text-indigo-400 font-bold block mb-1">1. USB Podcast &amp; Voiceover Mic Kits</span>
+                <span className="text-amber-400 font-bold block mb-1">1. USB Podcast &amp; Voiceover Mic Kits</span>
                 <p className="text-slate-400 mb-3">Plug-and-play mics with boom arms for warm, clear commentary tracks without room echo.</p>
               </div>
               <a
                 href={`https://www.amazon.com/s?k=usb+podcast+microphone+boom+arm+kit&tag=${AMAZON_TAG}`}
                 target="_blank"
                 rel="noopener noreferrer sponsored"
-                className="block text-center py-2.5 px-4 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold transition"
+                className="block text-center py-2.5 px-4 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-bold transition"
               >
                 Check Voiceover Mics on Amazon →
               </a>
             </div>
 
-            <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col justify-between">
+            <div className="p-4 rounded-md bg-slate-950 border border-slate-800 flex flex-col justify-between">
               <div>
-                <span className="text-indigo-400 font-bold block mb-1">2. Closed-Back Studio Headphones</span>
+                <span className="text-amber-400 font-bold block mb-1">2. Closed-Back Studio Headphones</span>
                 <p className="text-slate-400 mb-3">Hear your exact voice-to-music levels so background music never drowns out what you&apos;re saying.</p>
               </div>
               <a
                 href={`https://www.amazon.com/s?k=closed+back+studio+monitoring+headphones&tag=${AMAZON_TAG}`}
                 target="_blank"
                 rel="noopener noreferrer sponsored"
-                className="block text-center py-2.5 px-4 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold transition"
+                className="block text-center py-2.5 px-4 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-bold transition"
               >
                 Check Studio Headphones on Amazon →
               </a>

@@ -20,13 +20,13 @@ export default function SaveXVideoWithPermissionPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/twitter/video/mp4" className="hover:text-indigo-400 transition">X Downloader</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">All Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/twitter/video/mp4" className="hover:text-amber-400 transition">X Downloader</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">All Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -35,7 +35,7 @@ export default function SaveXVideoWithPermissionPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-blue-950 border border-blue-700/60 text-blue-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Media Rights & Workflow
           </span>
           <span className="text-slate-500">• 6 min read • Updated for 2026</span>
@@ -49,9 +49,9 @@ export default function SaveXVideoWithPermissionPage() {
           Whether you are a freelance video editor compiling a client showcase, a journalist archiving public statements, or a brand team repurposing user-generated content, saving a video from X (formerly Twitter) requires balancing legal permission with clean file extraction.
         </p>
 
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            <strong className="text-blue-400 font-semibold">Permission Preflight:</strong> Attributing a video in your post description does not constitute commercial permission. Always obtain clear written consent (email, signed release, or explicit DM verification) stating <em>where</em> you can post, <em>how long</em> the asset can remain live, and whether derivative editing is authorized before saving the file.
+            <strong className="text-amber-400 font-semibold">Permission Preflight:</strong> Attributing a video in your post description does not constitute commercial permission. Always obtain clear written consent (email, signed release, or explicit DM verification) stating <em>where</em> you can post, <em>how long</em> the asset can remain live, and whether derivative editing is authorized before saving the file.
           </p>
         </div>
 
@@ -59,7 +59,7 @@ export default function SaveXVideoWithPermissionPage() {
           <h2 className="text-xl sm:text-2xl font-bold text-white">
             The 4-Point Permission-Scope Checklist
           </h2>
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3 text-xs sm:text-sm text-slate-300">
+          <div className="bg-slate-900 border border-slate-800 rounded-md p-5 space-y-3 text-xs sm:text-sm text-slate-300">
             <div className="flex items-start gap-2">
               <span className="text-emerald-400 font-bold">1. Ownership Verification:</span>
               <span>Confirm that the poster is the actual copyright holder of the footage, not an aggregator re-uploading someone else&apos;s clip.</span>
@@ -84,19 +84,19 @@ export default function SaveXVideoWithPermissionPage() {
             Legitimate Ways to Save the Video File
           </h2>
           <div className="space-y-4 my-4">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-base mb-1">Method 1: X Native Download (X Premium Accounts)</h3>
               <p className="text-xs sm:text-sm text-slate-400">
                 X offers a native download button on certain videos for verified subscribers when the original poster has enabled video downloads under their post settings. Tap the three dots (`...`) in the upper-right corner of the video player and choose <strong>Download video</strong>.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-base mb-1">Method 2: Use an Authorized Web Downloader</h3>
               <p className="text-xs sm:text-sm text-slate-400">
-                If the native control is not exposed or you need direct MP4 access for post-production editing, copy the public post status link and use our free <Link href="/twitter/video/mp4" className="text-indigo-400 underline font-bold">X Video Downloader</Link> utility to extract the highest available MP4 bitrate stream.
+                If the native control is not exposed or you need direct MP4 access for post-production editing, copy the public post status link and use our free <Link href="/twitter/video/mp4" className="text-amber-400 underline font-bold">X Video Downloader</Link> utility to extract the highest available MP4 bitrate stream.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-base mb-1">Method 3: Native Embeds as the Safest Fallback</h3>
               <p className="text-xs sm:text-sm text-slate-400">
                 If the creator allows sharing but denies file reuse, use X&apos;s official HTML embed code or quote post functionality. This keeps the engagement metrics tied to the original creator without triggering copyright infringement issues.
@@ -105,9 +105,9 @@ export default function SaveXVideoWithPermissionPage() {
           </div>
         </section>
 
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-purple-400 bg-purple-950 border border-purple-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Creator Workflow
             </span>
             <span className="text-xs text-slate-400">Smart AI Formatting</span>
@@ -122,7 +122,7 @@ export default function SaveXVideoWithPermissionPage() {
             href={OPUSCLIP_LINK}
             target="_blank"
             rel="noopener noreferrer sponsored"
-            className="inline-block py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+            className="inline-block py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
           >
             Try OpusClip Free →
           </a>

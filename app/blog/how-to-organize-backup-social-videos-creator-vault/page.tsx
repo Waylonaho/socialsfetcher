@@ -55,13 +55,13 @@ export default function OrganizeBackupSocialVideosPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/" className="hover:text-indigo-400 transition">Video Downloader</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">All Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/" className="hover:text-amber-400 transition">Video Downloader</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">All Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -70,15 +70,15 @@ export default function OrganizeBackupSocialVideosPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex items-center gap-2 flex-wrap">
-          <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
+          <Link href="/" className="hover:text-amber-400 transition">Home</Link>
           <span>/</span>
-          <Link href="/blog" className="hover:text-indigo-400 transition">Blog &amp; Guides</Link>
+          <Link href="/blog" className="hover:text-amber-400 transition">Blog &amp; Guides</Link>
           <span>/</span>
           <span className="text-slate-200">Organize &amp; Back Up Social Videos</span>
         </nav>
 
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Creator Media Vault System
           </span>
           <span className="text-slate-500">• Includes Recommended Hardware Drives</span>
@@ -93,7 +93,7 @@ export default function OrganizeBackupSocialVideosPage() {
         </p>
 
         {/* Essential Distinction Callout */}
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
             <strong className="text-emerald-400 font-semibold">The Golden Rule of Creator Archiving:</strong> Always separate <strong>Clean Masters</strong> (1080x1920 MP4 with voiceover and burned-in captions, but <em>zero</em> platform watermarks or licensed pop music) from <strong>Platform Exports</strong>. A clean master can be re-uploaded anywhere years later; a watermarked download with copyrighted Top-40 audio cannot.
           </p>
@@ -106,7 +106,7 @@ export default function OrganizeBackupSocialVideosPage() {
           <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
             Create this exact directory tree on an external SSD and mirror it in Google Drive, iCloud, or Dropbox:
           </p>
-          <pre className="p-4 rounded-xl bg-slate-900 border border-slate-800 text-emerald-400 text-xs overflow-x-auto leading-relaxed">
+          <pre className="p-4 rounded-md bg-slate-900 border border-slate-800 text-emerald-400 text-xs overflow-x-auto leading-relaxed">
 {`📁 Creator_Media_Vault/
  ├── 📁 2026/
  │    ├── 📁 2026-11_November/
@@ -123,9 +123,9 @@ export default function OrganizeBackupSocialVideosPage() {
         </section>
 
         {/* Amazon Associates Recommended Hardware Block */}
-        <section className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-emerald-500/40 mb-10 shadow-2xl space-y-4">
+        <section className="p-6 sm:p-8 rounded-md bg-slate-900 border border-emerald-500/40 mb-10 shadow-sm space-y-4">
           <div className="flex items-center justify-between mb-1">
-            <span className="text-xs font-bold text-emerald-400 bg-emerald-950 border border-emerald-800 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+            <span className="text-xs font-bold text-emerald-400 bg-emerald-950 border border-emerald-800 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
               3-2-1 Hardware Storage Strategy
             </span>
             <span className="text-xs text-slate-400">Amazon Partner Recommendations</span>
@@ -138,7 +138,7 @@ export default function OrganizeBackupSocialVideosPage() {
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-xs">
-            <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col justify-between">
+            <div className="p-4 rounded-md bg-slate-950 border border-slate-800 flex flex-col justify-between">
               <div>
                 <span className="text-emerald-400 font-bold block mb-1">1. Portable Rugged SSD (Active Edit Drive)</span>
                 <p className="text-slate-400 mb-3">1TB to 2TB NVMe USB-C SSDs with 1050 MB/s read speeds allow seamless 4K timeline editing directly off the external drive on Mac, Windows, or iPad.</p>
@@ -153,7 +153,7 @@ export default function OrganizeBackupSocialVideosPage() {
               </a>
             </div>
 
-            <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col justify-between">
+            <div className="p-4 rounded-md bg-slate-950 border border-slate-800 flex flex-col justify-between">
               <div>
                 <span className="text-emerald-400 font-bold block mb-1">2. Desktop Hard Drive (Cold Vault Master)</span>
                 <p className="text-slate-400 mb-3">8TB to 16TB external desktop drives provide massive cost-per-gigabyte storage to archive entire years of raw camera rolls and completed projects.</p>
@@ -178,9 +178,9 @@ export default function OrganizeBackupSocialVideosPage() {
             2. Standardized File-Naming Convention
           </h2>
           <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
-            Never use spaces or vague words like &quot;final&quot;. Use our <Link href="/blog/creator-video-file-name-generator-handoff-checklist" className="text-indigo-400 underline font-semibold">Creator Video File-Name Generator</Link> or follow an ISO date format (`YYYY-MM-DD`):
+            Never use spaces or vague words like &quot;final&quot;. Use our <Link href="/blog/creator-video-file-name-generator-handoff-checklist" className="text-amber-400 underline font-semibold">Creator Video File-Name Generator</Link> or follow an ISO date format (`YYYY-MM-DD`):
           </p>
-          <div className="p-4 rounded-xl bg-slate-900 border border-slate-800 font-mono text-xs text-indigo-300">
+          <div className="p-4 rounded-md bg-slate-900 border border-slate-800 font-mono text-xs text-amber-300">
             YYYY-MM-DD_Topic-Slug_Stage_Aspect-Ratio_Audio-State.mp4
           </div>
         </section>
@@ -191,24 +191,24 @@ export default function OrganizeBackupSocialVideosPage() {
           </h2>
           <ul className="space-y-3 text-sm text-slate-300 list-disc pl-5 leading-relaxed">
             <li>
-              <strong>Export Unsaved TikTok Drafts:</strong> Before clearing app cache, save pending drafts using our <Link href="/blog/how-to-save-tiktok-draft-to-camera-roll" className="text-indigo-400 underline">TikTok draft backup guide</Link>.
+              <strong>Export Unsaved TikTok Drafts:</strong> Before clearing app cache, save pending drafts using our <Link href="/blog/how-to-save-tiktok-draft-to-camera-roll" className="text-amber-400 underline">TikTok draft backup guide</Link>.
             </li>
             <li>
-              <strong>Estimate Monthly Storage:</strong> Calculate your storage burn with our <Link href="/blog/social-video-bitrate-file-size-calculator" className="text-indigo-400 underline font-semibold">Social Video Bitrate &amp; File Size Calculator</Link>.
+              <strong>Estimate Monthly Storage:</strong> Calculate your storage burn with our <Link href="/blog/social-video-bitrate-file-size-calculator" className="text-amber-400 underline font-semibold">Social Video Bitrate &amp; File Size Calculator</Link>.
             </li>
             <li>
-              <strong>Run a Quarterly Google Takeout:</strong> Download your bulk Shorts zip archive via <Link href="/blog/how-to-backup-youtube-shorts-google-takeout" className="text-indigo-400 underline">Google Takeout</Link>.
+              <strong>Run a Quarterly Google Takeout:</strong> Download your bulk Shorts zip archive via <Link href="/blog/how-to-backup-youtube-shorts-google-takeout" className="text-amber-400 underline">Google Takeout</Link>.
             </li>
             <li>
-              <strong>Recover Missing Single Clips:</strong> If you posted a video in-app and forgot to save the local file, use our <Link href="/tiktok/download/no-watermark" className="text-indigo-400 underline">TikTok Downloader</Link> or <Link href="/instagram/reels/downloader" className="text-indigo-400 underline">Reels Saver</Link> to pull down the MP4 stream.
+              <strong>Recover Missing Single Clips:</strong> If you posted a video in-app and forgot to save the local file, use our <Link href="/tiktok/download/no-watermark" className="text-amber-400 underline">TikTok Downloader</Link> or <Link href="/instagram/reels/downloader" className="text-amber-400 underline">Reels Saver</Link> to pull down the MP4 stream.
             </li>
           </ul>
         </section>
 
         {/* Disclosed Software Monetization Block */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-purple-400 bg-purple-950 border border-purple-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Automated Cloud Clipping
             </span>
             <span className="text-xs text-slate-400">Sponsored</span>
@@ -227,7 +227,7 @@ export default function OrganizeBackupSocialVideosPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Try OpusClip Free →
             </a>
@@ -235,7 +235,7 @@ export default function OrganizeBackupSocialVideosPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 border border-indigo-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Explore ToolSuite Pro Stack ⚡
             </a>

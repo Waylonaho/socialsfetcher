@@ -84,13 +84,13 @@ ${handle}`;
 
       <main className="flex-grow max-w-5xl mx-auto px-4 py-10 text-left w-full">
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex items-center gap-2">
-          <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
+          <Link href="/" className="hover:text-amber-400 transition">Home</Link>
           <span>/</span>
           <span className="text-slate-200">Creator Rate Card &amp; Media Kit Builder</span>
         </nav>
 
         <div className="flex flex-wrap items-center gap-2 mb-3 text-xs font-semibold">
-          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Brand Deal Pricing &amp; Pitch Tool
           </span>
           <span className="text-slate-400">• Based on 2026 median-view CPM benchmarks</span>
@@ -106,7 +106,7 @@ ${handle}`;
         {/* Main Workspace */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-10">
           {/* Inputs (Left 6 Cols) */}
-          <div className="lg:col-span-6 bg-slate-900 p-6 rounded-2xl border border-slate-800 shadow-xl space-y-5">
+          <div className="lg:col-span-6 bg-slate-900 p-6 rounded-md border border-slate-800 shadow-sm space-y-5">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label className="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
@@ -117,7 +117,7 @@ ${handle}`;
                   value={handle}
                   onChange={(e) => setHandle(e.target.value)}
                   placeholder="@yourhandle"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500"
+                  className="w-full px-3.5 py-2.5 rounded-md bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-amber-500"
                 />
               </div>
 
@@ -128,7 +128,7 @@ ${handle}`;
                 <select
                   value={platform}
                   onChange={(e) => setPlatform(e.target.value as 'TikTok' | 'Instagram Reels' | 'YouTube Shorts')}
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500"
+                  className="w-full px-3.5 py-2.5 rounded-md bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-amber-500"
                 >
                   <option value="TikTok">TikTok</option>
                   <option value="Instagram Reels">Instagram Reels</option>
@@ -144,7 +144,7 @@ ${handle}`;
               <select
                 value={nicheKey}
                 onChange={(e) => setNicheKey(e.target.value)}
-                className="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500"
+                className="w-full px-3.5 py-2.5 rounded-md bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-amber-500"
               >
                 {Object.entries(NICHE_MULTIPLIERS).map(([key, item]) => (
                   <option key={key} value={key}>
@@ -159,7 +159,7 @@ ${handle}`;
                 <label className="text-xs font-bold uppercase tracking-wider text-slate-300">
                   Median Views (Last 15 Videos)
                 </label>
-                <span className="text-xs font-mono font-bold text-indigo-400">
+                <span className="text-xs font-mono font-bold text-amber-400">
                   {medianViews.toLocaleString()} views
                 </span>
               </div>
@@ -170,7 +170,7 @@ ${handle}`;
                 step="2500"
                 value={medianViews}
                 onChange={(e) => setMedianViews(Number(e.target.value))}
-                className="w-full accent-indigo-500 cursor-pointer"
+                className="w-full accent-amber-500 cursor-pointer"
               />
               <div className="flex justify-between text-[10px] text-slate-500 mt-1">
                 <span>2.5K</span>
@@ -192,7 +192,7 @@ ${handle}`;
                   max="30"
                   value={engagementRate}
                   onChange={(e) => setEngagementRate(Number(e.target.value) || 1)}
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500"
+                  className="w-full px-3.5 py-2.5 rounded-md bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-amber-500"
                 />
               </div>
 
@@ -205,14 +205,14 @@ ${handle}`;
                   value={audienceGeo}
                   onChange={(e) => setAudienceGeo(e.target.value)}
                   placeholder="e.g., 70% US / UK / CA"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500"
+                  className="w-full px-3.5 py-2.5 rounded-md bg-slate-950 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-amber-500"
                 />
               </div>
             </div>
           </div>
 
           {/* Calculated Rate Card Output (Right 6 Cols) */}
-          <div className="lg:col-span-6 bg-slate-900 p-6 rounded-2xl border border-emerald-500/40 shadow-xl space-y-5">
+          <div className="lg:col-span-6 bg-slate-900 p-6 rounded-md border border-emerald-500/40 shadow-sm space-y-5">
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold uppercase tracking-wider text-emerald-400">
                 Typical 2026 Rate Card Ranges
@@ -223,23 +223,23 @@ ${handle}`;
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-              <div className="p-4 rounded-xl bg-slate-950 border border-slate-800">
+              <div className="p-4 rounded-md bg-slate-950 border border-slate-800">
                 <span className="text-[11px] text-slate-400 block mb-1">1 Dedicated Video</span>
                 <strong className="text-lg font-extrabold text-white font-mono">
                   ${singleLow.toLocaleString()}–${singleHigh.toLocaleString()}
                 </strong>
               </div>
 
-              <div className="p-4 rounded-xl bg-slate-950 border border-emerald-700/50">
+              <div className="p-4 rounded-md bg-slate-950 border border-emerald-700/50">
                 <span className="text-[11px] text-emerald-300 block mb-1">3-Video Bundle</span>
                 <strong className="text-lg font-extrabold text-emerald-400 font-mono">
                   ${bundleLow.toLocaleString()}–${bundleHigh.toLocaleString()}
                 </strong>
               </div>
 
-              <div className="p-4 rounded-xl bg-slate-950 border border-slate-800">
+              <div className="p-4 rounded-md bg-slate-950 border border-slate-800">
                 <span className="text-[11px] text-slate-400 block mb-1">30-Day Spark Ads</span>
-                <strong className="text-lg font-extrabold text-indigo-300 font-mono">
+                <strong className="text-lg font-extrabold text-amber-300 font-mono">
                   +${usageFeeLow.toLocaleString()}–${usageFeeHigh.toLocaleString()}
                 </strong>
               </div>
@@ -253,14 +253,14 @@ ${handle}`;
               <button
                 type="button"
                 onClick={() => handleCopy(rateCardSummary, 'card')}
-                className="flex-grow py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs transition"
+                className="flex-grow py-3 px-4 rounded-md bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs transition"
               >
                 {copiedType === 'card' ? '✓ Rate Card Copied!' : '📋 Copy Rate Card Summary'}
               </button>
               <a
                 href="/downloads/socialsfetcher-creator-media-kit-2026.pdf"
                 download
-                className="py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 font-bold text-xs transition text-center"
+                className="py-3 px-4 rounded-md bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 font-bold text-xs transition text-center"
               >
                 ⬇️ Download Fillable PDF Kit
               </a>
@@ -269,7 +269,7 @@ ${handle}`;
         </div>
 
         {/* Ready-to-Send Brand Pitch Template */}
-        <section className="bg-slate-900 p-6 rounded-2xl border border-slate-800 mb-10 space-y-4">
+        <section className="bg-slate-900 p-6 rounded-md border border-slate-800 mb-10 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
               <h2 className="text-base font-bold text-white">Ready-to-Send Brand Outreach Pitch</h2>
@@ -280,22 +280,22 @@ ${handle}`;
             <button
               type="button"
               onClick={() => handleCopy(pitchEmail, 'pitch')}
-              className="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs transition"
+              className="px-4 py-2.5 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs transition"
             >
               {copiedType === 'pitch' ? '✓ Pitch Email Copied!' : '📋 Copy Pitch Email'}
             </button>
           </div>
 
-          <pre className="p-4 rounded-xl bg-slate-950 border border-slate-800 text-xs text-slate-200 whitespace-pre-wrap font-sans leading-relaxed">
+          <pre className="p-4 rounded-md bg-slate-950 border border-slate-800 text-xs text-slate-200 whitespace-pre-wrap font-sans leading-relaxed">
             {pitchEmail}
           </pre>
         </section>
 
         {/* Partner Software Strip */}
         <section className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-          <div className="p-6 rounded-2xl bg-slate-900 border border-purple-500/40 flex flex-col justify-between space-y-4">
+          <div className="p-6 rounded-md bg-slate-900 border border-amber-500/40 flex flex-col justify-between space-y-4">
             <div>
-              <span className="text-[10px] font-bold text-purple-400 uppercase tracking-wider">
+              <span className="text-[10px] font-bold text-amber-400 uppercase tracking-wider">
                 Deliver Polished Sponsor Clips Faster
               </span>
               <h3 className="text-base font-bold text-white mt-1 mb-1">
@@ -309,15 +309,15 @@ ${handle}`;
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="block text-center py-3 px-4 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs transition"
+              className="block text-center py-3 px-4 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs transition"
             >
               Try OpusClip Free →
             </a>
           </div>
 
-          <div className="p-6 rounded-2xl bg-slate-900 border border-indigo-500/40 flex flex-col justify-between space-y-4">
+          <div className="p-6 rounded-md bg-slate-900 border border-amber-500/40 flex flex-col justify-between space-y-4">
             <div>
-              <span className="text-[10px] font-bold text-indigo-400 uppercase tracking-wider">
+              <span className="text-[10px] font-bold text-amber-400 uppercase tracking-wider">
                 Commercial Music Clearance
               </span>
               <h3 className="text-base font-bold text-white mt-1 mb-1">
@@ -331,7 +331,7 @@ ${handle}`;
               href={EPIDEMIC_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="block text-center py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs transition"
+              className="block text-center py-3 px-4 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs transition"
             >
               Start Free 30-Day Epidemic Sound Trial →
             </a>

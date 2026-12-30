@@ -101,13 +101,13 @@ export default function FileNameGeneratorHandoffPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/" className="hover:text-indigo-400 transition">Video Downloader</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">All Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/" className="hover:text-amber-400 transition">Video Downloader</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">All Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -116,15 +116,15 @@ export default function FileNameGeneratorHandoffPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex items-center gap-2 flex-wrap">
-          <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
+          <Link href="/" className="hover:text-amber-400 transition">Home</Link>
           <span>/</span>
-          <Link href="/blog" className="hover:text-indigo-400 transition">Blog &amp; Guides</Link>
+          <Link href="/blog" className="hover:text-amber-400 transition">Blog &amp; Guides</Link>
           <span>/</span>
           <span className="text-slate-200">Creator Video File-Name Generator</span>
         </nav>
 
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Free Creator Utility • Operations
           </span>
           <span className="text-slate-500">• Interactive Tool • Updated October 2026</span>
@@ -139,7 +139,7 @@ export default function FileNameGeneratorHandoffPage() {
         </p>
 
         {/* Interactive File-Name Builder */}
-        <section className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-emerald-500/40 mb-10 shadow-2xl">
+        <section className="p-6 sm:p-8 rounded-md bg-slate-900 border border-emerald-500/40 mb-10 shadow-sm">
           <h2 className="text-lg sm:text-xl font-bold text-white mb-4">
             Interactive ISO Video File-Name Builder
           </h2>
@@ -252,7 +252,7 @@ export default function FileNameGeneratorHandoffPage() {
             </div>
           </div>
 
-          <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="p-4 rounded-md bg-slate-950 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div className="overflow-x-auto">
               <span className="text-[10px] text-slate-400 uppercase font-semibold block mb-1">Generated Standardized Filename:</span>
               <code id="fn-output" className="text-xs sm:text-sm font-mono font-bold text-emerald-400 break-all">
@@ -276,7 +276,7 @@ export default function FileNameGeneratorHandoffPage() {
           <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
             When a single talking-head recording is adapted for multiple platforms or ad variations, never overwrite the master file. Keep all five derivatives in your project export folder with explicit tags:
           </p>
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -314,19 +314,19 @@ export default function FileNameGeneratorHandoffPage() {
             Before sending a shared folder link to a brand client or social media manager, verify these five items to prevent muted uploads or licensing disputes:
           </p>
           <div className="space-y-3 text-xs sm:text-sm text-slate-300">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <strong className="text-white block mb-1">☐ 1. Both Captioned and Textless Masters Included</strong>
               <p className="text-slate-400">Always supply one version with burned-in kinetic subtitles and one clean version without text overlays in case the client&apos;s ad team needs to adjust safe zones.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <strong className="text-white block mb-1">☐ 2. Audio License Scope Documented (Organic vs. Paid Ads)</strong>
-              <p className="text-slate-400">State clearly whether background music comes from a commercial-cleared library or if the client must attach licensed audio inside the platform app (see our <Link href="/blog/why-saved-instagram-reel-has-no-music-fix" className="text-indigo-400 underline">Instagram music licensing guide</Link>).</p>
+              <p className="text-slate-400">State clearly whether background music comes from a commercial-cleared library or if the client must attach licensed audio inside the platform app (see our <Link href="/blog/why-saved-instagram-reel-has-no-music-fix" className="text-amber-400 underline">Instagram music licensing guide</Link>).</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <strong className="text-white block mb-1">☐ 3. Export Specs Verified (1080x1920, Rec.709, H.264)</strong>
               <p className="text-slate-400">Confirm color space is converted from iPhone HDR to standard Rec.709 SDR so the client&apos;s upload doesn&apos;t look washed out or over-exposed.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <strong className="text-white block mb-1">☐ 4. Written Usage Scope &amp; Duration Recorded</strong>
               <p className="text-slate-400">Note the permitted platforms, organic vs. paid whitelisting rights, and license expiration date (note: this checklist is for operational organization, not legal advice; consult qualified counsel for commercial contracts).</p>
             </div>
@@ -334,9 +334,9 @@ export default function FileNameGeneratorHandoffPage() {
         </section>
 
         {/* Disclosed Monetization Block */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-purple-400 bg-purple-950 border border-purple-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Agency Clipping Workflow
             </span>
             <span className="text-xs text-slate-400">Sponsored</span>
@@ -355,7 +355,7 @@ export default function FileNameGeneratorHandoffPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Try OpusClip Free →
             </a>
@@ -363,7 +363,7 @@ export default function FileNameGeneratorHandoffPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 border border-indigo-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Explore ToolSuite Pro Stack ⚡
             </a>
@@ -373,11 +373,11 @@ export default function FileNameGeneratorHandoffPage() {
         <section className="pt-8 border-t border-slate-800">
           <h2 className="text-lg font-bold text-white mb-4">Related Creator Vault &amp; Operations Guides</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-            <Link href="/blog/how-to-organize-backup-social-videos-creator-vault" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+            <Link href="/blog/how-to-organize-backup-social-videos-creator-vault" className="p-4 rounded-md bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
               <h3 className="font-bold text-white mb-1">Creator Media Vault Folder Structure</h3>
               <p className="text-slate-400">Copyable directory tree and monthly backup routine for short-form creators.</p>
             </Link>
-            <Link href="/blog/social-video-bitrate-file-size-calculator" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+            <Link href="/blog/social-video-bitrate-file-size-calculator" className="p-4 rounded-md bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
               <h3 className="font-bold text-white mb-1">Social Video Bitrate &amp; File-Size Calculator</h3>
               <p className="text-slate-400">Estimate MP4 export sizes and weekly storage needs across 1080p and 4K clips.</p>
             </Link>

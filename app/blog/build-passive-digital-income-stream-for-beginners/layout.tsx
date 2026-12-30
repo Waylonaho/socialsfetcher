@@ -1,10 +1,8 @@
 import type { Metadata } from 'next';
-
 export const metadata: Metadata = {
-  title: 'Build a Passive Digital Income Stream: Beginner Plan',
-  description: 'A plain, step-by-step plan to a first digital product and daily sales — no tech background needed. What to sell, where, and in what order.',
+  title: 'Digital Product Income: Beginner Plan',
+  description: 'A beginner plan for choosing a digital product, setting up delivery, and building traffic from search and short-form content.',
 };
-
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

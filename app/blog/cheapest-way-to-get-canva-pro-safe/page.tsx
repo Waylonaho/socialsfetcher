@@ -8,7 +8,7 @@ export default function CheapestWayToGetCanvaProPage() {
 
   return (
     <div className="min-h-screen flex flex-col justify-between bg-slate-950 text-slate-100 font-sans">
-      <div className="bg-gradient-to-r from-indigo-900 via-purple-900 to-slate-900 border-b border-indigo-500/30 py-2.5 px-4 text-center text-xs text-slate-200">
+      <div className="bg-slate-900 from-amber-900 via-amber-900  border-b border-amber-500/30 py-2.5 px-4 text-center text-xs text-slate-200">
         <div className="max-w-6xl mx-auto flex items-center justify-center gap-2 flex-wrap">
           <span className="bg-amber-500 text-slate-950 font-black px-2 py-0.5 rounded text-[10px] uppercase">Hiring</span>
           <span>Earn $25–$50/Hr reviewing social media apps & organizing video clips from home.</span>
@@ -25,21 +25,21 @@ export default function CheapestWayToGetCanvaProPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <a href="/" className="text-xl font-extrabold text-indigo-400">
+          <a href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </a>
           <nav className="hidden md:flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <a href="/" className="hover:text-indigo-400 transition">Video Downloader</a>
-            <a href="/tiktok/download/no-watermark" className="hover:text-indigo-400 transition">TikTok</a>
-            <a href="/instagram/reels/downloader" className="hover:text-indigo-400 transition">Instagram</a>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer" className="text-purple-400 font-bold hover:text-purple-300 transition flex items-center gap-1">
+            <a href="/" className="hover:text-amber-400 transition">Video Downloader</a>
+            <a href="/tiktok/download/no-watermark" className="hover:text-amber-400 transition">TikTok</a>
+            <a href="/instagram/reels/downloader" className="hover:text-amber-400 transition">Instagram</a>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer" className="text-amber-400 font-bold hover:text-amber-300 transition flex items-center gap-1">
               ✨ OpusClip AI
             </a>
             <a 
               href={TOOLSUITE_VIP_LINK} 
               target="_blank" 
               rel="noopener noreferrer" 
-              className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-3 py-1.5 rounded-lg text-xs transition"
+              className="bg-amber-600 hover:bg-amber-500 text-white font-bold px-3 py-1.5 rounded-lg text-xs transition"
             >
               Get ToolSuite ⚡
             </a>
@@ -49,7 +49,7 @@ export default function CheapestWayToGetCanvaProPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-sky-950 border border-sky-700/60 text-sky-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-sky-950 border border-sky-700/60 text-sky-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Creator Design & AI Stack
           </span>
           <span className="text-slate-500">• 5 min read</span>
@@ -60,12 +60,12 @@ export default function CheapestWayToGetCanvaProPage() {
         </h1>
 
         <p className="text-slate-400 text-base sm:text-lg mb-8 leading-relaxed">
-          Need Canva Pro for background removal, premium stock video, and brand kits? Avoid risky free team invites and learn the legitimate method to unlock Canva Pro, ChatGPT Plus, and 50+ tools under one dashboard.
+          Need Canva Pro for background removal, premium stock video, and brand kits? Avoid risky free team invites and learn the legitimate method to get Canva Pro, ChatGPT Plus, and 50+ tools under one dashboard.
         </p>
 
-        <div className="p-5 rounded-xl bg-slate-900 border border-slate-800 mb-8">
+        <div className="p-5 rounded-md bg-slate-900 border border-slate-800 mb-8">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            <strong className="text-sky-400 font-semibold">Direct Answer:</strong> Free "Canva Pro Team Invite" links found on forums or YouTube get deactivated within days and compromise your project security. The most cost-effective and stable alternative is <a href={TOOLSUITE_VIP_LINK} target="_blank" rel="noopener noreferrer" className="text-indigo-400 underline font-bold">ToolSuite on Whop</a>, which provides secure 1-click access to <strong className="text-white">Canva Pro + ChatGPT Plus + PiPiADS + Kalodata</strong> for under $30/month.
+            <strong className="text-sky-400 font-semibold">Direct Answer:</strong> Free "Canva Pro Team Invite" links found on forums or YouTube get deactivated within days and compromise your project security. The most cost-effective and stable alternative is <a href={TOOLSUITE_VIP_LINK} target="_blank" rel="noopener noreferrer" className="text-amber-400 underline font-bold">ToolSuite on Whop</a>, which provides secure 1-click access to <strong className="text-white">Canva Pro + ChatGPT Plus + PiPiADS + Kalodata</strong> for under $30/month.
           </p>
         </div>
 
@@ -87,7 +87,7 @@ export default function CheapestWayToGetCanvaProPage() {
           <h2 className="text-xl sm:text-2xl font-bold text-white mb-4">
             Direct Canva Pro vs. Shady Team Links vs. ToolSuite
           </h2>
-          <div className="overflow-x-auto rounded-xl border border-slate-800">
+          <div className="overflow-x-auto rounded-md border border-slate-800">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -121,15 +121,15 @@ export default function CheapestWayToGetCanvaProPage() {
           </div>
         </section>
 
-        <div className="p-6 rounded-2xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 my-8 shadow-xl">
+        <div className="p-6 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-sky-400 bg-sky-950 border border-sky-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-sky-400 bg-sky-950 border border-sky-800 px-2.5 py-0.5 rounded-sm uppercase">
               Creator All-In-One Toolkit
             </span>
             <span className="text-xs text-slate-400">Verified Access on Whop</span>
           </div>
           <h3 className="text-lg font-bold text-white mb-2">
-            Unlock Canva Pro & 50+ Digital Tools in 1 Place
+            Get Canva Pro & 50+ Digital Tools in 1 Place
           </h3>
           <p className="text-xs sm:text-sm text-slate-300 mb-5 leading-relaxed">
             Eliminate individual subscriptions. Access Canva Pro, ChatGPT Plus, PiPiADS, Kalodata, and video editing suites through one clean dashboard.
@@ -139,7 +139,7 @@ export default function CheapestWayToGetCanvaProPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 text-center py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3 px-4 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition"
             >
               Get Monthly VIP Pass →
             </a>
@@ -147,7 +147,7 @@ export default function CheapestWayToGetCanvaProPage() {
               href={TOOLSUITE_365_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 text-center py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3 px-4 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Get 365-Day Pass (Save Big) ⚡
             </a>
@@ -159,26 +159,26 @@ export default function CheapestWayToGetCanvaProPage() {
             Everything You Can Create With ToolSuite Pro Access
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-4">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h4 className="font-bold text-white text-sm mb-1">🖼️ 1-Click Background Removal</h4>
               <p className="text-xs text-slate-400">Instantly isolate products and people for high-CTR YouTube thumbnails and TikTok video covers.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h4 className="font-bold text-white text-sm mb-1">🎬 Premium Stock Footage & Audio</h4>
               <p className="text-xs text-slate-400">Export high-resolution stock video and audio elements without copyright watermarks.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h4 className="font-bold text-white text-sm mb-1">🤖 AI Magic Studio & Resizer</h4>
               <p className="text-xs text-slate-400">Resize 16:9 thumbnails into 9:16 vertical formats across TikTok, Shorts, and Reels instantly.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h4 className="font-bold text-white text-sm mb-1">📦 Complete E-Com Stack</h4>
               <p className="text-xs text-slate-400">Combine Canva design with PiPiADS ad intelligence and Kalodata analytics inside the same session.</p>
             </div>
           </div>
         </section>
 
-        <div className="p-6 rounded-2xl bg-slate-900 border border-slate-800 text-center">
+        <div className="p-6 rounded-md bg-slate-900 border border-slate-800 text-center">
           <h3 className="text-lg font-bold text-white mb-2">Upgrade Your Creator Workflow Today</h3>
           <p className="text-xs text-slate-400 max-w-md mx-auto mb-4">
             Join hundreds of designers, video editors, and media managers using ToolSuite on Whop.
@@ -188,7 +188,7 @@ export default function CheapestWayToGetCanvaProPage() {
               href={TOOLSUITE_VIP_LINK} 
               target="_blank" 
               rel="noopener noreferrer" 
-              className="px-6 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 font-bold text-xs sm:text-sm text-white transition"
+              className="px-6 py-2.5 rounded-md bg-amber-600 hover:bg-amber-500 font-bold text-xs sm:text-sm text-white transition"
             >
               Join ToolSuite VIP
             </a>
@@ -196,7 +196,7 @@ export default function CheapestWayToGetCanvaProPage() {
               href={TOOLSUITE_365_LINK} 
               target="_blank" 
               rel="noopener noreferrer" 
-              className="px-6 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 font-bold text-xs sm:text-sm text-slate-950 transition"
+              className="px-6 py-2.5 rounded-md bg-amber-500 hover:bg-amber-400 font-bold text-xs sm:text-sm text-slate-950 transition"
             >
               Get 365-Day All-Access
             </a>

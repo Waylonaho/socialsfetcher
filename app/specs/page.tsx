@@ -46,13 +46,13 @@ export default function VideoSpecsReferencePage() {
 
       <main className="flex-grow max-w-5xl mx-auto px-4 py-10 text-left w-full">
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex items-center gap-2">
-          <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
+          <Link href="/" className="hover:text-amber-400 transition">Home</Link>
           <span>/</span>
           <span className="text-slate-200">2026 Video Specs &amp; Safe-Zone Cheat Sheet</span>
         </nav>
 
         <div className="flex flex-wrap items-center gap-2 mb-3 text-xs font-semibold">
-          <span className="bg-indigo-950 border border-indigo-700/60 text-indigo-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             2026 Creator Cheat Sheet
           </span>
           <span className="text-slate-400">• Tested across iOS, Android &amp; Desktop uploads</span>
@@ -66,9 +66,9 @@ export default function VideoSpecsReferencePage() {
         </p>
 
         {/* Free Downloadable Creator Pack */}
-        <section className="mb-10 p-6 rounded-2xl bg-gradient-to-br from-indigo-950/80 via-slate-900 to-slate-900 border border-indigo-500/40 shadow-xl space-y-4">
+        <section className="mb-10 p-6 rounded-md bg-slate-900r from-amber-950/80   border border-amber-500/40 shadow-sm space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-300 bg-indigo-950 border border-indigo-700/60 px-2.5 py-0.5 rounded-full">
+            <span className="text-[10px] font-bold uppercase tracking-wider text-amber-300 bg-amber-950 border border-amber-700/60 px-2.5 py-0.5 rounded-sm">
               Free Editing &amp; Growth Pack (No Email Required)
             </span>
             <span className="text-xs text-slate-400">Works in CapCut, Premiere &amp; DaVinci Resolve</span>
@@ -83,21 +83,21 @@ export default function VideoSpecsReferencePage() {
             <a
               href="/downloads/socialsfetcher-safe-zones-2026.zip"
               download
-              className="py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-center transition shadow-md"
+              className="py-3 px-4 rounded-md bg-amber-600 hover:bg-amber-500 text-white text-center transition shadow-sm"
             >
               ⬇️ Safe-Zone PNG Pack (.ZIP)
             </a>
             <a
               href="/downloads/socialsfetcher-viral-hook-playbook-2026.pdf"
               download
-              className="py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 text-center transition"
+              className="py-3 px-4 rounded-md bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 text-center transition"
             >
               ⬇️ 50-Hook Retention Playbook (PDF)
             </a>
             <a
               href="/downloads/socialsfetcher-creator-media-kit-2026.pdf"
               download
-              className="py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 text-center transition"
+              className="py-3 px-4 rounded-md bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 text-center transition"
             >
               ⬇️ Sponsorship Media Kit (PDF)
             </a>
@@ -113,7 +113,7 @@ export default function VideoSpecsReferencePage() {
             <a
               href="/downloads/socialsfetcher-safe-zones-2026.zip"
               download
-              className="text-xs font-bold text-indigo-400 hover:text-indigo-300 underline"
+              className="text-xs font-bold text-amber-400 hover:text-amber-300 underline"
             >
               Download All 4 Transparent PNGs (.ZIP) →
             </a>
@@ -146,9 +146,9 @@ export default function VideoSpecsReferencePage() {
             ].map((card) => (
               <div
                 key={card.title}
-                className="p-3 rounded-2xl bg-slate-900 border border-slate-800 flex flex-col items-center text-center space-y-2"
+                className="p-3 rounded-md bg-slate-900 border border-slate-800 flex flex-col items-center text-center space-y-2"
               >
-                <div className="w-full aspect-[9/16] rounded-xl bg-slate-950 border border-slate-800 overflow-hidden flex items-center justify-center">
+                <div className="w-full aspect-[9/16] rounded-md bg-slate-950 border border-slate-800 overflow-hidden flex items-center justify-center">
                   <img
                     src={card.img}
                     alt={`${card.title} 1080x1920 overlay guide`}
@@ -172,7 +172,7 @@ export default function VideoSpecsReferencePage() {
           <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
             If you export at a massive 50 Mbps bitrate, social apps aggressively compress your file on upload and smear fine details. Stick inside these typical sweet spots so the platform preserves your sharpness:
           </p>
-          <div className="overflow-x-auto rounded-2xl border border-slate-800 shadow-xl">
+          <div className="overflow-x-auto rounded-md border border-slate-800 shadow-sm">
             <table className="w-full text-left text-xs">
               <thead className="bg-slate-900 text-slate-300 uppercase">
                 <tr>
@@ -225,7 +225,7 @@ export default function VideoSpecsReferencePage() {
             </h2>
             <Link
               href="/tools/safe-zone-canvas"
-              className="text-xs font-bold text-indigo-400 hover:text-indigo-300"
+              className="text-xs font-bold text-amber-400 hover:text-amber-300"
             >
               Preview Your Screenshot Live →
             </Link>
@@ -234,7 +234,7 @@ export default function VideoSpecsReferencePage() {
             If you post the same clip to all three apps, keep your text and faces inside the <strong>Universal Center Safe Box (870 × 1290 px)</strong>—leaving 210 px at the top, 420 px at the bottom, 60 px on the left, and 150 px on the right:
           </p>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <div className="overflow-x-auto rounded-md border border-slate-800">
             <table className="w-full text-left text-xs">
               <thead className="bg-slate-900 text-slate-300 uppercase">
                 <tr>
@@ -268,7 +268,7 @@ export default function VideoSpecsReferencePage() {
                   <td className="p-4 font-mono text-emerald-400">870 × 1420 px</td>
                 </tr>
                 <tr className="bg-slate-900/50">
-                  <td className="p-4 font-bold text-indigo-300">Universal Master (All 3)</td>
+                  <td className="p-4 font-bold text-amber-300">Universal Master (All 3)</td>
                   <td className="p-4 font-mono text-amber-400">210 px</td>
                   <td className="p-4 font-mono text-red-400">420 px</td>
                   <td className="p-4 font-mono text-amber-400">150 px</td>
@@ -292,9 +292,9 @@ export default function VideoSpecsReferencePage() {
 
         {/* Dual Software Conversion Grid */}
         <section className="grid grid-cols-1 md:grid-cols-2 gap-6 my-8">
-          <div className="p-6 rounded-2xl bg-slate-900 border border-purple-500/40 flex flex-col justify-between space-y-4">
+          <div className="p-6 rounded-md bg-slate-900 border border-amber-500/40 flex flex-col justify-between space-y-4">
             <div>
-              <span className="text-[10px] font-bold text-purple-400 uppercase tracking-wider">
+              <span className="text-[10px] font-bold text-amber-400 uppercase tracking-wider">
                 Skip Manual Cropping
               </span>
               <h3 className="text-base font-bold text-white mt-1 mb-1">
@@ -308,15 +308,15 @@ export default function VideoSpecsReferencePage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="block text-center py-3 px-4 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs transition"
+              className="block text-center py-3 px-4 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs transition"
             >
               Try OpusClip Auto-Framing Free →
             </a>
           </div>
 
-          <div className="p-6 rounded-2xl bg-slate-900 border border-indigo-500/40 flex flex-col justify-between space-y-4">
+          <div className="p-6 rounded-md bg-slate-900 border border-amber-500/40 flex flex-col justify-between space-y-4">
             <div>
-              <span className="text-[10px] font-bold text-indigo-400 uppercase tracking-wider">
+              <span className="text-[10px] font-bold text-amber-400 uppercase tracking-wider">
                 Copyright-Safe Music &amp; SFX
               </span>
               <h3 className="text-base font-bold text-white mt-1 mb-1">
@@ -330,7 +330,7 @@ export default function VideoSpecsReferencePage() {
               href={EPIDEMIC_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="block text-center py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs transition"
+              className="block text-center py-3 px-4 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs transition"
             >
               Start Free 30-Day Epidemic Sound Trial →
             </a>

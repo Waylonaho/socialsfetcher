@@ -8,10 +8,10 @@ export default function DigitalIncomeArticlePage() {
       {/* Navigation Header */}
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
-          <a href="/" className="text-xl font-extrabold text-indigo-400">
+          <a href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </a>
-          <a href="/" className="text-xs bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-3 py-1.5 rounded-lg transition">
+          <a href="/" className="text-xs bg-amber-600 hover:bg-amber-500 text-white font-bold px-3 py-1.5 rounded-lg transition">
             Main Downloader
           </a>
         </div>
@@ -19,7 +19,7 @@ export default function DigitalIncomeArticlePage() {
 
       {/* Main Article Body */}
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
-        <div className="inline-block bg-blue-500/10 border border-blue-500/30 text-blue-400 text-xs px-3 py-1 rounded-full font-bold mb-4">
+        <div className="inline-block bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs px-3 py-1 rounded-sm font-bold mb-4">
           💡 Digital Entrepreneurship
         </div>
 
@@ -29,16 +29,16 @@ export default function DigitalIncomeArticlePage() {
         <p className="text-slate-400 text-sm mb-8">Published in Online Business Guides • 5 min read</p>
 
         {/* CUSTOM CSS GRAPHIC BANNER */}
-        <div className="my-8 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-950 via-slate-900 to-indigo-950 border border-blue-500/40 shadow-2xl relative overflow-hidden">
+        <div className="my-8 p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950  to-amber-950 border border-amber-500/40 shadow-sm relative overflow-hidden">
           <div className="flex items-center justify-between mb-3">
-            <span className="bg-blue-600 text-white text-[10px] font-black px-2.5 py-0.5 rounded uppercase tracking-wider">
+            <span className="bg-amber-600 text-white text-[10px] font-black px-2.5 py-0.5 rounded uppercase tracking-wider">
               System Spotlight
             </span>
-            <span className="text-xs text-blue-300 font-medium">Automated Blueprint</span>
+            <span className="text-xs text-amber-300 font-medium">Automated Blueprint</span>
           </div>
 
           {/* Styled CSS Banner Visual Element */}
-          <div className="my-4 p-4 rounded-xl bg-slate-950/80 border border-blue-500/20 backdrop-blur">
+          <div className="my-4 p-4 rounded-md bg-slate-950/80 border border-amber-500/20 backdrop-blur">
             <div className="flex items-center justify-between text-xs text-slate-400 mb-2">
               <span>Daily Automated Traffic & Sales</span>
               <span className="text-emerald-400 font-bold">● System Active</span>
@@ -58,7 +58,7 @@ export default function DigitalIncomeArticlePage() {
             href={DIGITAL_INCOME_LINK}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold px-6 py-3.5 rounded-xl transition shadow-lg"
+            className="inline-block bg-amber-600 hover:bg-amber-500 text-white text-xs font-bold px-6 py-3.5 rounded-md transition shadow-sm"
           >
             Access the Free Digital Income Workshop →
           </a>
@@ -92,8 +92,8 @@ export default function DigitalIncomeArticlePage() {
             Turnkey digital platforms like <strong>Go Digital Income</strong> solve this problem by providing ready-to-deploy frameworks, pre-built landing pages, and guided step-by-step instructions designed specifically for non-technical users.
           </p>
 
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 my-6 space-y-4">
-            <h3 className="font-bold text-blue-400 text-base">Why Digital Product Assets Outperform Physical Businesses:</h3>
+          <div className="bg-slate-900 border border-slate-800 rounded-md p-5 my-6 space-y-4">
+            <h3 className="font-bold text-amber-400 text-base">Why Digital Product Assets Outperform Physical Businesses:</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-300">
               <div className="bg-slate-950 p-3 rounded-lg border border-slate-800">
                 ⚡ 95%+ Profit Margins (No Shipping Costs)
@@ -117,7 +117,7 @@ export default function DigitalIncomeArticlePage() {
         </article>
 
         {/* BOTTOM CALLOUT CARD */}
-        <div className="mt-12 p-8 rounded-2xl bg-blue-950/60 border border-blue-500/50 text-center">
+        <div className="mt-12 p-8 rounded-md bg-amber-950/60 border border-amber-500/50 text-center">
           <h3 className="text-xl font-extrabold text-white mb-2">Ready to Launch Your Digital Income System?</h3>
           <p className="text-xs sm:text-sm text-slate-300 max-w-md mx-auto mb-6">
             Watch the step-by-step video workshop to see how you can set up your automated digital asset system starting today.
@@ -126,7 +126,7 @@ export default function DigitalIncomeArticlePage() {
             href={DIGITAL_INCOME_LINK}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm px-6 py-3.5 rounded-xl transition shadow-lg"
+            className="inline-block bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm px-6 py-3.5 rounded-md transition shadow-sm"
           >
             Watch the Free Workshop Now →
           </a>

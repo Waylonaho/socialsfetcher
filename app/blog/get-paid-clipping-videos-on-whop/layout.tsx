@@ -1,10 +1,8 @@
 import type { Metadata } from 'next';
-
 export const metadata: Metadata = {
-  title: 'Get Paid Clipping Videos on Whop: How It Works',
-  description: 'Where clipping gigs are posted, what brands pay per clip, and how to automate most of the cutting and captioning with AI tools.',
+  title: 'How Video Clipping Gigs Work',
+  description: 'Learn where clipping opportunities appear, how short-form deliverables are structured, and which editing steps can be assisted by AI.',
 };
-
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

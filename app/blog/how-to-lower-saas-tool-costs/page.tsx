@@ -85,7 +85,7 @@ export default function LowerSaaSToolCostsPage() {
             overlapOut.className = 'text-base font-extrabold text-emerald-400';
           } else {
             overlapOut.textContent = 'Moderate Stack (' + activeCount + ' Paid Subscriptions)';
-            overlapOut.className = 'text-base font-extrabold text-indigo-400';
+            overlapOut.className = 'text-base font-extrabold text-amber-400';
           }
         }
       }
@@ -109,13 +109,13 @@ export default function LowerSaaSToolCostsPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/" className="hover:text-indigo-400 transition">Video Downloader</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">All Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/" className="hover:text-amber-400 transition">Video Downloader</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">All Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -124,15 +124,15 @@ export default function LowerSaaSToolCostsPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex items-center gap-2 flex-wrap">
-          <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
+          <Link href="/" className="hover:text-amber-400 transition">Home</Link>
           <span>/</span>
-          <Link href="/blog" className="hover:text-indigo-400 transition">Blog &amp; Guides</Link>
+          <Link href="/blog" className="hover:text-amber-400 transition">Blog &amp; Guides</Link>
           <span>/</span>
           <span className="text-slate-200">Creator SaaS Cost Calculator &amp; Audit</span>
         </nav>
 
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Creator Operations • Updated Oct 2026
           </span>
           <span className="text-slate-500">• Interactive Budget Calculator</span>
@@ -147,7 +147,7 @@ export default function LowerSaaSToolCostsPage() {
         </p>
 
         {/* Interactive SaaS Cost Calculator (#30) */}
-        <section className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-emerald-500/40 mb-10 shadow-2xl">
+        <section className="p-6 sm:p-8 rounded-md bg-slate-900 border border-emerald-500/40 mb-10 shadow-sm">
           <h2 className="text-lg sm:text-xl font-bold text-white mb-2">
             Interactive Creator Software Stack Calculator
           </h2>
@@ -261,7 +261,7 @@ export default function LowerSaaSToolCostsPage() {
             </select>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 p-4 rounded-xl bg-slate-950 border border-slate-800">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 p-4 rounded-md bg-slate-950 border border-slate-800">
             <div>
               <span className="text-[10px] text-slate-400 uppercase font-semibold block mb-1">Monthly Stack Burn</span>
               <span id="saas-m-out" className="text-2xl font-extrabold text-white">$111 / mo</span>
@@ -287,7 +287,7 @@ export default function LowerSaaSToolCostsPage() {
           <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
             Before renewing any monthly tool, check if a software subscription you already pay for includes that capability natively:
           </p>
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -300,7 +300,7 @@ export default function LowerSaaSToolCostsPage() {
                 <tr>
                   <td className="py-3 px-4 font-semibold text-white">Animated Subtitles</td>
                   <td className="py-3 px-4 text-amber-400">Paying for a standalone caption app + CapCut Pro + OpusClip</td>
-                  <td className="py-3 px-4">Pick <strong>one</strong> primary caption engine (see our <Link href="/blog/capcut-vs-descript-short-form-video" className="text-indigo-400 underline">CapCut vs Descript comparison</Link>)</td>
+                  <td className="py-3 px-4">Pick <strong>one</strong> primary caption engine (see our <Link href="/blog/capcut-vs-descript-short-form-video" className="text-amber-400 underline">CapCut vs Descript comparison</Link>)</td>
                 </tr>
                 <tr>
                   <td className="py-3 px-4 font-semibold text-white">Direct Auto-Publishing</td>
@@ -322,29 +322,29 @@ export default function LowerSaaSToolCostsPage() {
             4 Legitimate Ways to Cut Recurring Software Expenses
           </h2>
           <div className="space-y-3 text-xs sm:text-sm text-slate-300 leading-relaxed">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white mb-1">1. Rotate Seasonal Subscriptions Instead of Annual Lock-In</h3>
               <p className="text-slate-400">Never buy an annual plan for a tool you haven&apos;t used weekly for at least 60 days. Batch-record and clip a month of content during a single 30-day billing cycle, then pause when not in production.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white mb-1">2. Trigger the Cancellation Retention Offer</h3>
               <p className="text-slate-400">Many major creative SaaS platforms automatically offer a 30% to 50% discount for 2 to 3 months or a 60-day billing pause when you initiate the cancellation flow in your account dashboard.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white mb-1">3. Use Pay-As-You-Go API Credits for Occasional Tasks</h3>
-              <p className="text-slate-400">If you only use AI models for weekly script outlines or hook brainstorming, developer API playgrounds charge pennies per request compared to flat $20/month consumer subscriptions (see our <Link href="/blog/how-to-get-chatgpt-plus-cheaper" className="text-indigo-400 underline">ChatGPT cost reduction guide</Link>).</p>
+              <p className="text-slate-400">If you only use AI models for weekly script outlines or hook brainstorming, developer API playgrounds charge pennies per request compared to flat $20/month consumer subscriptions (see our <Link href="/blog/how-to-get-chatgpt-plus-cheaper" className="text-amber-400 underline">ChatGPT cost reduction guide</Link>).</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white mb-1">4. Keep Local Clean Masters to Avoid Cloud Storage Bloat</h3>
-              <p className="text-slate-400">Offload completed project archives onto an external SSD using our <Link href="/blog/how-to-organize-backup-social-videos-creator-vault" className="text-indigo-400 underline">Creator Media Vault folder system</Link> so you aren&apos;t forced onto expensive 2TB+ cloud editor tiers.</p>
+              <p className="text-slate-400">Offload completed project archives onto an external SSD using our <Link href="/blog/how-to-organize-backup-social-videos-creator-vault" className="text-amber-400 underline">Creator Media Vault folder system</Link> so you aren&apos;t forced onto expensive 2TB+ cloud editor tiers.</p>
             </div>
           </div>
         </section>
 
         {/* Disclosed Monetization Block */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-indigo-400 bg-indigo-950 border border-indigo-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Consolidate Your Stack
             </span>
             <span className="text-xs text-slate-400">Sponsored</span>
@@ -363,7 +363,7 @@ export default function LowerSaaSToolCostsPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Try OpusClip Free →
             </a>
@@ -371,7 +371,7 @@ export default function LowerSaaSToolCostsPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 border border-indigo-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Explore ToolSuite VIP Pass ⚡
             </a>
@@ -381,11 +381,11 @@ export default function LowerSaaSToolCostsPage() {
         <section className="pt-8 border-t border-slate-800">
           <h2 className="text-lg font-bold text-white mb-4">Related Software Comparisons &amp; Stack Guides</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-            <Link href="/blog/best-social-media-scheduling-tools-solo-creators" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+            <Link href="/blog/best-social-media-scheduling-tools-solo-creators" className="p-4 rounded-md bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
               <h3 className="font-bold text-white mb-1">Best Social Scheduling Tools for Solo Creators</h3>
               <p className="text-slate-400">Compare free tiers, direct Reels/TikTok publishing, and queue limits.</p>
             </Link>
-            <Link href="/blog/faceless-channel-tools-stack-budget" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+            <Link href="/blog/faceless-channel-tools-stack-budget" className="p-4 rounded-md bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
               <h3 className="font-bold text-white mb-1">Faceless Channel Tools Stack on a Budget</h3>
               <p className="text-slate-400">How to build a lean, low-overhead production pipeline for short video.</p>
             </Link>

@@ -27,7 +27,7 @@ export default function SavedReelNoMusicFixPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-pink-950 border border-pink-700/60 text-pink-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-pink-950 border border-pink-700/60 text-pink-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Instagram Audio Diagnostics
           </span>
           <span className="text-slate-500">• 5 min read • 2026 Walkthrough</span>
@@ -41,7 +41,7 @@ export default function SavedReelNoMusicFixPage() {
           You tap &quot;Save to camera roll&quot; on your newly published Instagram Reel, open your device gallery, and play the video—only to realize the background music is completely gone. In many cases, an in-app notice pops up stating: <em>&quot;Video saved without audio due to copyright restrictions.&quot;</em> Here is why this happens and how to prevent it.
         </p>
 
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
             <strong className="text-pink-400 font-semibold">The Core Cause:</strong> Instagram&apos;s music licensing agreements with record labels allow songs to be streamed exclusively <em>inside</em> the app ecosystem. When you attempt to export the video container to local storage, Meta&apos;s copyright filter automatically mutes the licensed commercial track to avoid enabling offline music piracy.
           </p>
@@ -51,7 +51,7 @@ export default function SavedReelNoMusicFixPage() {
           <h2 className="text-xl sm:text-2xl font-bold text-white">
             Original Audio vs. Licensed Commercial Library
           </h2>
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -89,19 +89,19 @@ export default function SavedReelNoMusicFixPage() {
             3 Workflows to Keep Full Audio Intact
           </h2>
           <div className="space-y-4 text-sm text-slate-300 leading-relaxed">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white mb-1">1. Pre-Mix Audio in Your Video Editor (Best Practice)</h3>
               <p className="text-xs text-slate-400">
                 Never attach commercial songs via Instagram&apos;s audio picker if you intend to cross-post to TikTok or YouTube Shorts. Edit your audio track directly in CapCut, Premiere, or DaVinci Resolve using royalty-free music or original sounds before uploading. Instagram treats the entire video as &quot;Original Audio&quot; and will never mute it on download.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white mb-1">2. Extract Public Reels with Full Stereo Audio</h3>
               <p className="text-xs text-slate-400">
-                If you published a Reel and lost your local master project, you can extract the public streaming feed using our verified <Link href="/instagram/reels/downloader" className="text-indigo-400 underline font-bold">Instagram Reels Downloader</Link> to save the complete MP4 file with the synchronized stereo audio stream.
+                If you published a Reel and lost your local master project, you can extract the public streaming feed using our verified <Link href="/instagram/reels/downloader" className="text-amber-400 underline font-bold">Instagram Reels Downloader</Link> to save the complete MP4 file with the synchronized stereo audio stream.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white mb-1">3. Native Platform Stacking</h3>
               <p className="text-xs text-slate-400">
                 If you must use a trending pop song for algorithmic boost on each platform, export your video with voice only, upload to Instagram and set the song to 5% volume, and repeat the same in-app selection inside TikTok.
@@ -113,9 +113,9 @@ export default function SavedReelNoMusicFixPage() {
         {/* Topic-Matched Amazon Hardware Recommendations */}
         <ContextualGearCard preset="original_audio_capture" />
 
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-purple-950 via-slate-900 to-slate-900 border border-purple-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-purple-400 bg-purple-950 border border-purple-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Creator Audio Stack
             </span>
             <span className="text-xs text-slate-400">AI Sound Optimization</span>
@@ -131,7 +131,7 @@ export default function SavedReelNoMusicFixPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Master Audio with OpusClip →
             </a>
@@ -139,7 +139,7 @@ export default function SavedReelNoMusicFixPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 border border-indigo-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Get ToolSuite Pro Pass ⚡
             </a>

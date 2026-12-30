@@ -21,13 +21,13 @@ export default function ExtractTikTokAudioMP3Page() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/tiktok/download/no-watermark" className="hover:text-indigo-400 transition">TikTok Saver</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/tiktok/download/no-watermark" className="hover:text-amber-400 transition">TikTok Saver</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -36,7 +36,7 @@ export default function ExtractTikTokAudioMP3Page() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Audio Ripping & Post-Production
           </span>
           <span className="text-slate-500">• 5 min read • 2026 Tutorial</span>
@@ -50,9 +50,9 @@ export default function ExtractTikTokAudioMP3Page() {
           Need to grab an insightful spoken quote, interview snippet, or trending soundbite from a TikTok clip to sample in your podcast or video edit? Third-party converter apps often inject intrusive adware or crush audio quality down to 64 kbps. Here is the clean method to extract full-fidelity audio.
         </p>
 
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            <strong className="text-emerald-400 font-semibold">The Clean Workflow:</strong> Avoid untrusted third-party apps. First, retrieve the uncompressed MP4 video stream using our free <Link href="/tiktok/download/no-watermark" className="text-indigo-400 underline font-bold">TikTok Video Downloader</Link>. Then detach the audio track locally using CapCut, Audacity, or DaVinci Resolve to export an authentic 320 kbps MP3 or 24-bit WAV file.
+            <strong className="text-emerald-400 font-semibold">The Clean Workflow:</strong> Avoid untrusted third-party apps. First, retrieve the uncompressed MP4 video stream using our free <Link href="/tiktok/download/no-watermark" className="text-amber-400 underline font-bold">TikTok Video Downloader</Link>. Then detach the audio track locally using CapCut, Audacity, or DaVinci Resolve to export an authentic 320 kbps MP3 or 24-bit WAV file.
           </p>
         </div>
 
@@ -77,7 +77,7 @@ export default function ExtractTikTokAudioMP3Page() {
           <h2 className="text-xl sm:text-2xl font-bold text-white">
             Recommended Audio Export Settings
           </h2>
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -107,9 +107,9 @@ export default function ExtractTikTokAudioMP3Page() {
           </div>
         </section>
 
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-emerald-950 via-slate-900 to-slate-900 border border-emerald-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r    border border-emerald-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-emerald-400 bg-emerald-950 border border-emerald-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-emerald-400 bg-emerald-950 border border-emerald-800 px-2.5 py-0.5 rounded-sm uppercase">
               Creator Audio Stack
             </span>
             <span className="text-xs text-slate-400">AI Voice Tools</span>
@@ -125,7 +125,7 @@ export default function ExtractTikTokAudioMP3Page() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Get ToolSuite VIP Access →
             </a>
@@ -133,7 +133,7 @@ export default function ExtractTikTokAudioMP3Page() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-purple-300 border border-purple-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Auto-Caption with OpusClip ⚡
             </a>

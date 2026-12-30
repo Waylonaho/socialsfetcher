@@ -85,13 +85,13 @@ export default function SafeZoneCanvasPage() {
 
       <main className="flex-grow max-w-5xl mx-auto px-4 py-10 text-left w-full">
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex items-center gap-2">
-          <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
+          <Link href="/" className="hover:text-amber-400 transition">Home</Link>
           <span>/</span>
           <span className="text-slate-200">9:16 Safe-Zone Preview Tool</span>
         </nav>
 
         <div className="flex items-center gap-2 mb-3 text-xs font-semibold">
-          <span className="bg-indigo-950 border border-indigo-700/60 text-indigo-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Step 3 • Pre-Publish Check
           </span>
           <span className="text-slate-400">• TikTok, Reels &amp; Shorts</span>
@@ -108,7 +108,7 @@ export default function SafeZoneCanvasPage() {
         {/* Tool Workspace Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
           {/* Controls Panel (Left Side - 5 Columns) */}
-          <div className="lg:col-span-5 space-y-6 bg-slate-900 p-6 rounded-2xl border border-slate-800 shadow-xl">
+          <div className="lg:col-span-5 space-y-6 bg-slate-900 p-6 rounded-md border border-slate-800 shadow-sm">
             {/* Step 1: Select Platform */}
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-3">
@@ -118,9 +118,9 @@ export default function SafeZoneCanvasPage() {
                 <button
                   type="button"
                   onClick={() => setActivePlatform('tiktok')}
-                  className={`py-3 px-2 rounded-xl text-xs font-bold transition text-center border ${
+                  className={`py-3 px-2 rounded-md text-xs font-bold transition text-center border ${
                     activePlatform === 'tiktok'
-                      ? 'bg-indigo-600 border-indigo-400 text-white'
+                      ? 'bg-amber-600 border-amber-400 text-white'
                       : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
                   }`}
                 >
@@ -129,9 +129,9 @@ export default function SafeZoneCanvasPage() {
                 <button
                   type="button"
                   onClick={() => setActivePlatform('reels')}
-                  className={`py-3 px-2 rounded-xl text-xs font-bold transition text-center border ${
+                  className={`py-3 px-2 rounded-md text-xs font-bold transition text-center border ${
                     activePlatform === 'reels'
-                      ? 'bg-purple-600 border-purple-400 text-white'
+                      ? 'bg-amber-600 border-amber-400 text-white'
                       : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
                   }`}
                 >
@@ -140,7 +140,7 @@ export default function SafeZoneCanvasPage() {
                 <button
                   type="button"
                   onClick={() => setActivePlatform('shorts')}
-                  className={`py-3 px-2 rounded-xl text-xs font-bold transition text-center border ${
+                  className={`py-3 px-2 rounded-md text-xs font-bold transition text-center border ${
                     activePlatform === 'shorts'
                       ? 'bg-red-600 border-red-400 text-white'
                       : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
@@ -161,8 +161,8 @@ export default function SafeZoneCanvasPage() {
                 onDragLeave={() => setDragOver(false)}
                 onDrop={handleDrop}
                 onClick={() => fileInputRef.current?.click()}
-                className={`p-5 border-2 border-dashed rounded-xl text-center cursor-pointer transition ${
-                  dragOver ? 'border-indigo-500 bg-indigo-950/40' : 'border-slate-700 bg-slate-950 hover:border-slate-600'
+                className={`p-5 border-2 border-dashed rounded-md text-center cursor-pointer transition ${
+                  dragOver ? 'border-amber-500 bg-amber-950/40' : 'border-slate-700 bg-slate-950 hover:border-slate-600'
                 }`}
               >
                 <input
@@ -183,7 +183,7 @@ export default function SafeZoneCanvasPage() {
                 <button
                   type="button"
                   onClick={() => setImageSrc('/images/safe-zones/universal-master-safe-zone-1080x1920.png')}
-                  className="flex-grow py-2 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 font-bold text-xs transition"
+                  className="flex-grow py-2 px-3 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 font-bold text-xs transition"
                 >
                   ⚡ Load Sample 1080 × 1920 Guide
                 </button>
@@ -191,7 +191,7 @@ export default function SafeZoneCanvasPage() {
                   <button
                     type="button"
                     onClick={() => setImageSrc(null)}
-                    className="py-2 px-3 rounded-xl bg-slate-950 border border-slate-800 hover:border-slate-700 text-slate-400 text-xs transition"
+                    className="py-2 px-3 rounded-md bg-slate-950 border border-slate-800 hover:border-slate-700 text-slate-400 text-xs transition"
                   >
                     Clear
                   </button>
@@ -205,7 +205,7 @@ export default function SafeZoneCanvasPage() {
                 <label className="text-xs font-bold uppercase tracking-wider text-slate-300">
                   3. Button Overlay Visibility
                 </label>
-                <span className="text-xs font-mono text-indigo-400">{opacity}%</span>
+                <span className="text-xs font-mono text-amber-400">{opacity}%</span>
               </div>
               <input
                 type="range"
@@ -213,12 +213,12 @@ export default function SafeZoneCanvasPage() {
                 max="100"
                 value={opacity}
                 onChange={(e) => setOpacity(Number(e.target.value))}
-                className="w-full accent-indigo-500 cursor-pointer"
+                className="w-full accent-amber-500 cursor-pointer"
               />
             </div>
 
             {/* Platform Blocked Zones */}
-            <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-2 text-xs">
+            <div className="p-4 rounded-md bg-slate-950 border border-slate-800 space-y-2 text-xs">
               <div className="flex items-center justify-between mb-1">
                 <span className="text-slate-200 font-bold">{platformSpecs.name} Blocked Areas:</span>
                 <span className="text-emerald-400 font-mono text-[11px]">Safe: {platformSpecs.safeArea}</span>
@@ -238,8 +238,8 @@ export default function SafeZoneCanvasPage() {
             </div>
 
             {/* Downloadable PNG Overlay Pack for Editors */}
-            <div className="p-4 rounded-xl bg-indigo-950/50 border border-indigo-500/40 space-y-2">
-              <span className="text-[10px] font-bold text-indigo-300 uppercase tracking-wider">
+            <div className="p-4 rounded-md bg-amber-950/50 border border-amber-500/40 space-y-2">
+              <span className="text-[10px] font-bold text-amber-300 uppercase tracking-wider">
                 Use Inside Your Video Editor
               </span>
               <h4 className="text-xs font-bold text-white">Download Transparent 1080 × 1920 PNG Overlays</h4>
@@ -249,7 +249,7 @@ export default function SafeZoneCanvasPage() {
               <a
                 href="/downloads/socialsfetcher-safe-zones-2026.zip"
                 download
-                className="block text-center py-2.5 px-3 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs transition shadow-md mt-2"
+                className="block text-center py-2.5 px-3 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs transition shadow-sm mt-2"
               >
                 ⬇️ Download Safe-Zone PNG Pack (.ZIP)
               </a>
@@ -258,7 +258,7 @@ export default function SafeZoneCanvasPage() {
 
           {/* Interactive Phone Screen Canvas Preview (Right Side - 7 Columns) */}
           <div className="lg:col-span-7 flex flex-col items-center justify-center">
-            <div className="relative w-[320px] h-[568px] sm:w-[360px] sm:h-[640px] rounded-[36px] bg-slate-900 border-8 border-slate-800 shadow-2xl overflow-hidden flex flex-col justify-between">
+            <div className="relative w-[320px] h-[568px] sm:w-[360px] sm:h-[640px] rounded-[36px] bg-slate-900 border-8 border-slate-800 shadow-sm overflow-hidden flex flex-col justify-between">
               {/* Uploaded Image Canvas Background */}
               {imageSrc ? (
                 <img
@@ -284,9 +284,9 @@ export default function SafeZoneCanvasPage() {
                 style={{ opacity: opacity / 100 }}
               >
                 {/* Top Overlay Header */}
-                <div className="w-full pt-2 flex justify-between items-center text-[10px] font-bold text-white drop-shadow">
+                <div className="w-full pt-2 flex justify-between items-center text-[10px] font-bold text-white">
                   <span>LIVE</span>
-                  <div className="flex gap-3 bg-black/40 backdrop-blur px-3 py-1 rounded-full">
+                  <div className="flex gap-3 bg-black/40 backdrop-blur px-3 py-1 rounded-sm">
                     <span className={activePlatform === 'tiktok' ? 'text-white underline' : 'text-slate-400'}>Following</span>
                     <span className="text-white">For You</span>
                   </div>
@@ -301,7 +301,7 @@ export default function SafeZoneCanvasPage() {
                     left: '5.5%',
                     right: platformSpecs.rightPct,
                   }}
-                  className="absolute border-2 border-dashed border-emerald-400/90 rounded-xl flex items-center justify-center pointer-events-none transition-all"
+                  className="absolute border-2 border-dashed border-emerald-400/90 rounded-md flex items-center justify-center pointer-events-none transition-all"
                 >
                   <span className="bg-emerald-950/85 text-emerald-300 text-[10px] font-mono px-2.5 py-1 rounded border border-emerald-700/60 shadow text-center">
                     ✓ Safe Area ({platformSpecs.safeArea})
@@ -309,8 +309,8 @@ export default function SafeZoneCanvasPage() {
                 </div>
 
                 {/* Right Action Bar Icons */}
-                <div className="absolute right-3 bottom-24 flex flex-col items-center gap-4 text-white drop-shadow text-xs">
-                  <div className="w-8 h-8 rounded-full bg-slate-800/80 border border-slate-600 flex items-center justify-center font-bold">👤</div>
+                <div className="absolute right-3 bottom-24 flex flex-col items-center gap-4 text-white text-xs">
+                  <div className="w-8 h-8 rounded-sm bg-slate-800/80 border border-slate-600 flex items-center justify-center font-bold">👤</div>
                   <div className="flex flex-col items-center"><span className="text-base">❤️</span><span className="text-[9px]">142K</span></div>
                   <div className="flex flex-col items-center"><span className="text-base">💬</span><span className="text-[9px]">1.8K</span></div>
                   <div className="flex flex-col items-center"><span className="text-base">🔖</span><span className="text-[9px]">24K</span></div>
@@ -318,7 +318,7 @@ export default function SafeZoneCanvasPage() {
                 </div>
 
                 {/* Bottom Caption & Audio Bar */}
-                <div className="w-[78%] pb-3 space-y-1 text-left drop-shadow text-white">
+                <div className="w-[78%] pb-3 space-y-1 text-left text-white">
                   <span className="text-xs font-bold block">@yourhandle • 2h ago</span>
                   <p className="text-[10px] text-slate-200 line-clamp-2 leading-tight">
                     Keep your subtitles above this description box so viewers can actually read them #creators #editing
@@ -338,9 +338,9 @@ export default function SafeZoneCanvasPage() {
         </div>
 
         {/* Software & Gear Helpers */}
-        <section className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-indigo-500/40 mb-10 shadow-xl space-y-4">
+        <section className="p-6 sm:p-8 rounded-md bg-slate-900 border border-amber-500/40 mb-10 shadow-sm space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="text-xs font-bold text-indigo-400 bg-indigo-950 border border-indigo-800 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
               Faster Vertical Framing
             </span>
             <span className="text-xs text-slate-400">Software &amp; Filming Gear</span>
@@ -353,46 +353,46 @@ export default function SafeZoneCanvasPage() {
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 text-xs">
-            <div className="p-4 rounded-xl bg-slate-950 border border-purple-500/40 flex flex-col justify-between">
+            <div className="p-4 rounded-md bg-slate-950 border border-amber-500/40 flex flex-col justify-between">
               <div>
-                <span className="text-purple-400 font-bold block mb-1">1. OpusClip Auto-Captions</span>
+                <span className="text-amber-400 font-bold block mb-1">1. OpusClip Auto-Captions</span>
                 <p className="text-slate-400 mb-3">Automatically crops horizontal video to 9:16 and places animated captions inside safe margins.</p>
               </div>
               <a
                 href={OPUSCLIP_LINK}
                 target="_blank"
                 rel="noopener noreferrer sponsored"
-                className="inline-block text-center py-2 px-4 rounded-lg bg-purple-600 hover:bg-purple-500 text-white font-bold transition"
+                className="inline-block text-center py-2 px-4 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-bold transition"
               >
                 Try OpusClip Free →
               </a>
             </div>
 
-            <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col justify-between">
+            <div className="p-4 rounded-md bg-slate-950 border border-slate-800 flex flex-col justify-between">
               <div>
-                <span className="text-indigo-400 font-bold block mb-1">2. 360° Vertical Phone Tripod</span>
+                <span className="text-amber-400 font-bold block mb-1">2. 360° Vertical Phone Tripod</span>
                 <p className="text-slate-400 mb-3">Flip between horizontal and native 9:16 vertical framing without unscrewing your phone.</p>
               </div>
               <a
                 href={`https://www.amazon.com/s?k=rotating+vertical+phone+tripod+stand&tag=${AMAZON_TAG}`}
                 target="_blank"
                 rel="noopener noreferrer sponsored"
-                className="inline-block text-center py-2 px-4 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold transition"
+                className="inline-block text-center py-2 px-4 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-bold transition"
               >
                 Check Tripods on Amazon →
               </a>
             </div>
 
-            <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col justify-between">
+            <div className="p-4 rounded-md bg-slate-950 border border-slate-800 flex flex-col justify-between">
               <div>
-                <span className="text-indigo-400 font-bold block mb-1">3. MagSafe Face-Tracking Gimbal</span>
+                <span className="text-amber-400 font-bold block mb-1">3. MagSafe Face-Tracking Gimbal</span>
                 <p className="text-slate-400 mb-3">Keeps your face centered inside the green safe box automatically while you move around.</p>
               </div>
               <a
                 href={`https://www.amazon.com/s?k=magsafe+phone+gimbal+stabilizer+tracking&tag=${AMAZON_TAG}`}
                 target="_blank"
                 rel="noopener noreferrer sponsored"
-                className="inline-block text-center py-2 px-4 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold transition"
+                className="inline-block text-center py-2 px-4 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-bold transition"
               >
                 Check Gimbals on Amazon →
               </a>

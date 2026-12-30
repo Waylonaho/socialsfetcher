@@ -20,13 +20,13 @@ export default function SaveTikTokBeforePostingPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/" className="hover:text-indigo-400 transition">Downloader</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/" className="hover:text-amber-400 transition">Downloader</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -35,7 +35,7 @@ export default function SaveTikTokBeforePostingPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             TikTok Workflow Guide
           </span>
           <span className="text-slate-500">• 5 min read • Updated for 2026</span>
@@ -49,7 +49,7 @@ export default function SaveTikTokBeforePostingPage() {
           The easiest way to repurpose your vertical content across Instagram Reels and YouTube Shorts is to save a clean master file directly from TikTok’s editor before the platform stamps its bouncing watermark across the frame.
         </p>
 
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
             <strong className="text-emerald-400 font-semibold">Quick Summary:</strong> On the final post settings screen before hitting &quot;Post&quot;, tap <strong className="text-white">&quot;More options&quot;</strong> and enable the <strong className="text-white">&quot;Save to device&quot;</strong> toggle. TikTok will automatically write the 1080p MP4 file to your iPhone Photos or Android Gallery the exact second you publish.
           </p>
@@ -78,13 +78,13 @@ export default function SaveTikTokBeforePostingPage() {
             If you want the file on your phone <em>without</em> publishing it immediately to your public followers:
           </p>
           <div className="space-y-3 my-4">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">Set Post Privacy to &quot;Only You&quot;</h3>
               <p className="text-xs text-slate-400">
                 Change &quot;Who can watch this video&quot; to <strong>Only you</strong>. Publish the video privately.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">Save from Your Private Tab</h3>
               <p className="text-xs text-slate-400">
                 Go to the Lock icon on your TikTok profile, open the private video, tap the three dots (`...`), and select <strong>Save video</strong>. The video saves directly to your device storage without any public engagement impact.
@@ -93,9 +93,9 @@ export default function SaveTikTokBeforePostingPage() {
           </div>
         </section>
 
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-purple-950 via-slate-900 to-slate-900 border border-purple-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-purple-400 bg-purple-950 border border-purple-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Creator Automation
             </span>
             <span className="text-xs text-slate-400">AI Video Repurposing</span>
@@ -110,7 +110,7 @@ export default function SaveTikTokBeforePostingPage() {
             href={OPUSCLIP_LINK}
             target="_blank"
             rel="noopener noreferrer sponsored"
-            className="inline-block py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+            className="inline-block py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
           >
             Try OpusClip Free →
           </a>

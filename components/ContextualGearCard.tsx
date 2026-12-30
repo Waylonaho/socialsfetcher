@@ -164,9 +164,9 @@ export default function ContextualGearCard({ preset }: { preset: GearPreset }) {
   const data = PRESETS[preset];
 
   return (
-    <section className="my-8 p-6 sm:p-7 rounded-2xl bg-slate-900 border border-slate-800 shadow-xl text-left space-y-4">
+    <section className="my-8 p-6 sm:p-7 rounded-md bg-slate-900 border border-slate-800 shadow-sm text-left space-y-4">
       <div className="flex items-center justify-between">
-        <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-full">
+        <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm">
           {data.badge}
         </span>
         <span className="text-[11px] text-slate-400">Amazon Gear Picks</span>
@@ -179,17 +179,17 @@ export default function ContextualGearCard({ preset }: { preset: GearPreset }) {
         {data.items.map((item) => (
           <div
             key={item.title}
-            className="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col justify-between"
+            className="p-4 rounded-md bg-slate-950 border border-slate-800 flex flex-col justify-between"
           >
             <div>
-              <span className="text-indigo-400 font-bold block mb-1">{item.title}</span>
+              <span className="text-amber-400 font-bold block mb-1">{item.title}</span>
               <p className="text-slate-400 mb-3 leading-relaxed">{item.desc}</p>
             </div>
             <a
               href={`https://www.amazon.com/s?k=${item.query}&tag=${AMAZON_TAG}`}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="block text-center py-2.5 px-4 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold transition"
+              className="block text-center py-2.5 px-4 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-bold transition"
             >
               {item.cta}
             </a>

@@ -1,10 +1,8 @@
 import type { Metadata } from 'next';
-
 export const metadata: Metadata = {
-  title: 'Turn Plain Video Into an AI Doodle Explainer',
-  description: 'The 3-click workflow that converts a flat talking-head clip into a high-retention doodle explainer with captions and motion.',
+  title: 'AI Doodle Explainer Video Workflow',
+  description: 'A workflow for turning a script or clip into a hand-drawn explainer with sketch paths, pacing, captions, and an MP4 export.',
 };
-
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

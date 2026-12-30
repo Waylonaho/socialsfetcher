@@ -1,10 +1,8 @@
 import type { Metadata } from 'next';
-
 export const metadata: Metadata = {
-  title: 'Cheapest Way to Get Kalodata in 2026 (TikTok Shop)',
-  description: 'Kalodata pricing, trials and the low-cost legitimate route TikTok Shop sellers use for product and competitor analytics in 2026.',
+  title: 'Kalodata Access and Feature Guide',
+  description: 'An overview of Kalodata research workflows, including TikTok Shop product signals, creator tracking, and subscription access options.',
 };
-
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

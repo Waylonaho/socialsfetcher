@@ -1,10 +1,8 @@
 import type { Metadata } from 'next';
-
 export const metadata: Metadata = {
-  title: 'Safer Group-Buy Alternative for PiPiADS & Kalodata (2026)',
-  description: 'Legacy group buys mean broken logins and laggy remote desktops. How to get PiPiADS, Kalodata and AI tools without sharing accounts.',
+  title: 'Creator Tool Access Alternatives',
+  description: 'A comparison of shared-account group buys and browser-based access for creator and marketing tools, including practical security considerations.',
 };
-
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

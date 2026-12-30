@@ -4,9 +4,9 @@ export default function AudioSafetyCTA() {
   const EPIDEMIC_LINK = "https://share.epidemicsound.com/mvog5c";
 
   return (
-    <aside className="my-8 p-6 rounded-2xl bg-slate-900 border border-indigo-500/40 shadow-xl text-left space-y-3">
+    <aside className="my-8 p-6 rounded-md bg-slate-900 border border-amber-500/40 shadow-sm text-left space-y-3">
       <div className="flex items-center justify-between">
-        <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-400 bg-indigo-950 border border-indigo-800 px-2.5 py-0.5 rounded-full">
+        <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm">
           Copyright &amp; Monetization Protection
         </span>
         <span className="text-[11px] text-slate-400">Partner Recommendation</span>
@@ -25,7 +25,7 @@ export default function AudioSafetyCTA() {
           href={EPIDEMIC_LINK}
           target="_blank"
           rel="noopener noreferrer sponsored"
-          className="py-3 px-5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs text-center transition shadow-md"
+          className="py-3 px-5 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs text-center transition shadow-sm"
         >
           Try Epidemic Sound Free for 30 Days →
         </a>

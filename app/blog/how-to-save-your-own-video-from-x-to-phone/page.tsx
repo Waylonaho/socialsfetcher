@@ -21,13 +21,13 @@ export default function SaveOwnXVideoToPhonePage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/twitter/video/mp4" className="hover:text-indigo-400 transition">X Downloader</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">All Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/twitter/video/mp4" className="hover:text-amber-400 transition">X Downloader</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">All Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -36,7 +36,7 @@ export default function SaveOwnXVideoToPhonePage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-blue-950 border border-blue-700/60 text-blue-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             X / Twitter Backups
           </span>
           <span className="text-slate-500">• 5 min read • 2026 Walkthrough</span>
@@ -50,9 +50,9 @@ export default function SaveOwnXVideoToPhonePage() {
           If you deleted the original video file from your phone after posting or switched devices, you might need to recover your own content from X (formerly Twitter). Depending on your account status and post settings, X offers native download options, but external fallbacks are often required.
         </p>
 
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            <strong className="text-blue-400 font-semibold">Native Controls First:</strong> If you are subscribed to X Premium and kept download permissions active on the post, you can tap the three dots (<code className="text-slate-200 bg-slate-800 px-1 py-0.5 rounded">...</code>) on your post and choose <strong className="text-white">&quot;Download video&quot;</strong>. If this option is missing or you use a standard free account, an authorized web downloader bridges the gap.
+            <strong className="text-amber-400 font-semibold">Native Controls First:</strong> If you are subscribed to X Premium and kept download permissions active on the post, you can tap the three dots (<code className="text-slate-200 bg-slate-800 px-1 py-0.5 rounded">...</code>) on your post and choose <strong className="text-white">&quot;Download video&quot;</strong>. If this option is missing or you use a standard free account, an authorized web downloader bridges the gap.
           </p>
         </div>
 
@@ -81,7 +81,7 @@ export default function SaveOwnXVideoToPhonePage() {
             <li>You unchecked &quot;Allow download of this video&quot; during composer setup.</li>
           </ul>
           <p className="text-slate-300 text-sm mt-3">
-            In these cases, copy your post link and use our free <Link href="/twitter/video/mp4" className="text-indigo-400 underline font-bold">X Video Downloader</Link> utility to extract the direct MP4 master without quality loss.
+            In these cases, copy your post link and use our free <Link href="/twitter/video/mp4" className="text-amber-400 underline font-bold">X Video Downloader</Link> utility to extract the direct MP4 master without quality loss.
           </p>
         </section>
 
@@ -89,7 +89,7 @@ export default function SaveOwnXVideoToPhonePage() {
           <h2 className="text-xl sm:text-2xl font-bold text-white">
             Native Save vs. Direct MP4 Stream
           </h2>
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -114,9 +114,9 @@ export default function SaveOwnXVideoToPhonePage() {
           </div>
         </section>
 
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-purple-400 bg-purple-950 border border-purple-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Creator Pipeline
             </span>
             <span className="text-xs text-slate-400">Repurpose Video</span>
@@ -132,7 +132,7 @@ export default function SaveOwnXVideoToPhonePage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Repurpose with OpusClip →
             </a>
@@ -140,7 +140,7 @@ export default function SaveOwnXVideoToPhonePage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 border border-indigo-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Get ToolSuite Pro Pass ⚡
             </a>

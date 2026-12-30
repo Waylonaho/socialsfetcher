@@ -12,7 +12,7 @@ export default function AgencyBudgetToolsPage() {
     <div className="min-h-screen flex flex-col justify-between bg-slate-950 text-slate-100 font-sans">
       
       {/* 1. Sticky Top Announcement Bar */}
-      <div className="bg-gradient-to-r from-emerald-950 via-slate-900 to-indigo-950 border-b border-emerald-500/30 py-2.5 px-4 text-center text-xs text-slate-200">
+      <div className="bg-slate-900   to-amber-950 border-b border-emerald-500/30 py-2.5 px-4 text-center text-xs text-slate-200">
         <div className="max-w-6xl mx-auto flex items-center justify-center gap-2 flex-wrap">
           <span className="bg-emerald-500 text-slate-950 font-black px-2 py-0.5 rounded text-[10px] uppercase">
             Agency Tech Stack
@@ -32,21 +32,21 @@ export default function AgencyBudgetToolsPage() {
       {/* Navigation Header */}
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <a href="/" className="text-xl font-extrabold text-indigo-400">
+          <a href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </a>
           <nav className="hidden md:flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <a href="/" className="hover:text-indigo-400 transition">Video Downloader</a>
-            <a href="/tiktok/download/no-watermark" className="hover:text-indigo-400 transition">TikTok</a>
-            <a href="/instagram/reels/downloader" className="hover:text-indigo-400 transition">Instagram</a>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer" className="text-purple-400 font-bold hover:text-purple-300 transition flex items-center gap-1">
+            <a href="/" className="hover:text-amber-400 transition">Video Downloader</a>
+            <a href="/tiktok/download/no-watermark" className="hover:text-amber-400 transition">TikTok</a>
+            <a href="/instagram/reels/downloader" className="hover:text-amber-400 transition">Instagram</a>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer" className="text-amber-400 font-bold hover:text-amber-300 transition flex items-center gap-1">
               ✨ OpusClip AI
             </a>
             <a 
               href={TOOLSUITE_VIP_LINK} 
               target="_blank" 
               rel="noopener noreferrer" 
-              className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-3 py-1.5 rounded-lg text-xs transition"
+              className="bg-amber-600 hover:bg-amber-500 text-white font-bold px-3 py-1.5 rounded-lg text-xs transition"
             >
               Get ToolSuite ⚡
             </a>
@@ -59,7 +59,7 @@ export default function AgencyBudgetToolsPage() {
         
         {/* Breadcrumb / Tag */}
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             SMMA & Agency Blueprint
           </span>
           <span className="text-slate-500">• 6 min read • Updated for 2026</span>
@@ -75,9 +75,9 @@ export default function AgencyBudgetToolsPage() {
         </p>
 
         {/* Quick Answer Summary Box */}
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            <strong className="text-emerald-400 font-semibold">The Cost Breakdown:</strong> An agency-grade tool setup featuring PiPiADS, Kalodata, ChatGPT Plus, and Canva Pro normally runs $300–$500/month. By leveraging <a href={TOOLSUITE_VIP_LINK} target="_blank" rel="noopener noreferrer" className="text-indigo-400 underline font-bold">ToolSuite on Whop</a>, agency operators access 50+ enterprise-grade marketing and spy tools through a secure 1-click browser portal for less than $30/month.
+            <strong className="text-emerald-400 font-semibold">The Cost Breakdown:</strong> An agency-grade tool setup featuring PiPiADS, Kalodata, ChatGPT Plus, and Canva Pro normally runs $300–$500/month. By leveraging <a href={TOOLSUITE_VIP_LINK} target="_blank" rel="noopener noreferrer" className="text-amber-400 underline font-bold">ToolSuite on Whop</a>, agency operators access 50+ enterprise-grade marketing and spy tools through a secure 1-click browser portal for less than $30/month.
           </p>
         </div>
 
@@ -90,7 +90,7 @@ export default function AgencyBudgetToolsPage() {
             When you sign your first 1 to 3 clients for short-form ad management, your revenue needs to stay liquid. Committing to recurring corporate software costs eats up your initial margins:
           </p>
 
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-6">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-6">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -140,19 +140,19 @@ export default function AgencyBudgetToolsPage() {
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-4">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">🎯 Client Competitor Audits</h3>
               <p className="text-xs text-slate-400">Use PiPiADS to show prospective clients exactly what their top 3 competitors are spending and testing right now.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">📊 Market Demand Validation</h3>
               <p className="text-xs text-slate-400">Use Kalodata to demonstrate proven product demand, market size, and affiliate commission structures.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">✍️ Batch UGC Scripting</h3>
               <p className="text-xs text-slate-400">Produce 20 high-converting video scripts in one sitting with custom ChatGPT Plus ad-copy workflows.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">⚡ Rapid Creative Turnaround</h3>
               <p className="text-xs text-slate-400">Deliver polished ad variations, thumbnails, and hook cards with full Canva Pro asset access.</p>
             </div>
@@ -160,9 +160,9 @@ export default function AgencyBudgetToolsPage() {
         </section>
 
         {/* Section 3: High Converting CTA Card */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-emerald-400 bg-emerald-950 border border-emerald-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-emerald-400 bg-emerald-950 border border-emerald-800 px-2.5 py-0.5 rounded-sm uppercase">
               Agency Starter Suite
             </span>
             <span className="text-xs text-slate-400">Over 50+ Premium Tools</span>
@@ -171,14 +171,14 @@ export default function AgencyBudgetToolsPage() {
             Run Your Marketing Operations for Under $30/Month
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 mb-6 leading-relaxed">
-            Eliminate costly tool subscriptions. Unlock PiPiADS, Kalodata, ChatGPT Plus, and Canva Pro with 1-click access inside ToolSuite on Whop.
+            Eliminate costly tool subscriptions. Get PiPiADS, Kalodata, ChatGPT Plus, and Canva Pro with 1-click access inside ToolSuite on Whop.
           </p>
           <div className="flex flex-col sm:flex-row gap-3">
             <a
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 text-center py-3.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-4 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Get Monthly VIP Pass →
             </a>
@@ -186,7 +186,7 @@ export default function AgencyBudgetToolsPage() {
               href={TOOLSUITE_365_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 text-center py-3.5 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-4 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Get 365-Day Access (Best ROI) ⚡
             </a>
@@ -217,19 +217,19 @@ export default function AgencyBudgetToolsPage() {
             Agency Frequently Asked Questions
           </h2>
           <div className="space-y-3">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">Can I manage multiple client accounts with this?</h3>
               <p className="text-xs sm:text-sm text-slate-400">
                 Yes. You can perform unlimited market research, download competitor ad assets, and generate creative copy across any number of client niches.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">How are session lockouts avoided?</h3>
               <p className="text-xs sm:text-sm text-slate-400">
                 ToolSuite uses an isolated portable browser environment with dynamic cookie injection, avoiding the password friction found in typical group buys.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">Can I write off this subscription as a business expense?</h3>
               <p className="text-xs sm:text-sm text-slate-400">
                 Yes. Whop provides standard commercial invoices and receipts suitable for tracking software operating expenses.
@@ -239,7 +239,7 @@ export default function AgencyBudgetToolsPage() {
         </section>
 
         {/* Final CTA Box */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-slate-800 text-center">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900 border border-slate-800 text-center">
           <h2 className="text-xl sm:text-2xl font-bold text-white mb-2">Scale Your Marketing Stack Today</h2>
           <p className="text-xs sm:text-sm text-slate-400 max-w-md mx-auto mb-6">
             Protect your agency cash flow by keeping fixed operating software expenses low.
@@ -249,7 +249,7 @@ export default function AgencyBudgetToolsPage() {
               href={TOOLSUITE_VIP_LINK} 
               target="_blank" 
               rel="noopener noreferrer" 
-              className="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 font-bold text-xs sm:text-sm text-white transition"
+              className="px-6 py-3 rounded-md bg-amber-600 hover:bg-amber-500 font-bold text-xs sm:text-sm text-white transition"
             >
               Join ToolSuite VIP
             </a>
@@ -257,7 +257,7 @@ export default function AgencyBudgetToolsPage() {
               href={TOOLSUITE_365_LINK} 
               target="_blank" 
               rel="noopener noreferrer" 
-              className="px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 font-bold text-xs sm:text-sm text-slate-950 transition"
+              className="px-6 py-3 rounded-md bg-amber-500 hover:bg-amber-400 font-bold text-xs sm:text-sm text-slate-950 transition"
             >
               Get 365-Day All-Access Pass
             </a>

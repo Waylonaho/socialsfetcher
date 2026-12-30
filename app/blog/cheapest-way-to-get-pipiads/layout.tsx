@@ -1,10 +1,8 @@
 import type { Metadata } from 'next';
-
 export const metadata: Metadata = {
-  title: 'Cheapest Way to Get PiPiADS in 2026',
-  description: 'PiPiADS costs $150+/month direct. The legitimate low-cost options sellers use to spy on winning TikTok products without the full price.',
+  title: 'PiPiADS Access and Research Guide',
+  description: 'A practical look at PiPiADS research workflows, plan considerations, ad discovery, product research, and shared-account risks.',
 };
-
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

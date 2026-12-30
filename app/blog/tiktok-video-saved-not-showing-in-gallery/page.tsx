@@ -21,13 +21,13 @@ export default function TikTokSavedNotShowingPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/tiktok/download/no-watermark" className="hover:text-indigo-400 transition">TikTok Saver</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">All Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/tiktok/download/no-watermark" className="hover:text-amber-400 transition">TikTok Saver</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">All Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -36,7 +36,7 @@ export default function TikTokSavedNotShowingPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-emerald-950 border border-emerald-700/60 text-emerald-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             TikTok Storage Diagnostics
           </span>
           <span className="text-slate-500">• 5 min read • 2026 Guide</span>
@@ -50,7 +50,7 @@ export default function TikTokSavedNotShowingPage() {
           You hit &quot;Save video&quot; or toggled &quot;Save to device&quot; on your post, watched the progress circle reach 100%, and saw the green &quot;Saved to album&quot; banner. Yet when you open your camera roll, the file is nowhere to be found. Here is how to locate the missing MP4 and fix the storage permission glitch.
         </p>
 
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
             <strong className="text-emerald-400 font-semibold">The Fast Diagnostic:</strong> On modern Android systems, TikTok routes exports to <code className="text-slate-200 bg-slate-800 px-1.5 py-0.5 rounded">/Movies/TikTok/</code> or <code className="text-slate-200 bg-slate-800 px-1.5 py-0.5 rounded">/DCIM/Camera/</code> rather than the primary Recents view. On iOS, the Photos app often places the file chronologically by the video&apos;s creation timestamp instead of today&apos;s date, hiding it several weeks back in your grid.
           </p>
@@ -79,13 +79,13 @@ export default function TikTokSavedNotShowingPage() {
             If you are on iOS, check these two specific system settings:
           </p>
           <div className="space-y-3 my-4">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">Check the &quot;TikTok&quot; Dedicated Album</h3>
               <p className="text-xs text-slate-400">
                 Open the Photos app, tap the <strong>Albums</strong> tab, scroll down to <strong>Media Types &gt; Videos</strong>, or look for the automatically generated &quot;TikTok&quot; folder under My Albums.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">Low Storage iCloud Sync Delay</h3>
               <p className="text-xs text-slate-400">
                 If your iPhone has less than 2 GB of internal storage available, the Photos database temporarily holds newly created video files in a pending sandbox until storage frees up.
@@ -99,13 +99,13 @@ export default function TikTokSavedNotShowingPage() {
             The Safe Fallback: Extracting the Video Direct
           </h2>
           <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
-            If TikTok continuously errors out during local saves, copy the public link of your published or private video and use our clean <Link href="/tiktok/download/no-watermark" className="text-indigo-400 underline font-bold">TikTok Video Downloader</Link> to download the raw MP4 stream directly into your browser’s verified download directory.
+            If TikTok continuously errors out during local saves, copy the public link of your published or private video and use our clean <Link href="/tiktok/download/no-watermark" className="text-amber-400 underline font-bold">TikTok Video Downloader</Link> to download the raw MP4 stream directly into your browser’s verified download directory.
           </p>
         </section>
 
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-purple-400 bg-purple-950 border border-purple-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Video Workflow
             </span>
             <span className="text-xs text-slate-400">AI Automation</span>
@@ -121,7 +121,7 @@ export default function TikTokSavedNotShowingPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Try OpusClip Free →
             </a>
@@ -129,7 +129,7 @@ export default function TikTokSavedNotShowingPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 border border-indigo-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Get ToolSuite Pro Stack ⚡
             </a>

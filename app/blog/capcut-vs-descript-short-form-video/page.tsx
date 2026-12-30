@@ -72,13 +72,13 @@ export default function CapCutVsDescriptPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/" className="hover:text-indigo-400 transition">Video Downloader</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">All Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/" className="hover:text-amber-400 transition">Video Downloader</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">All Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -88,15 +88,15 @@ export default function CapCutVsDescriptPage() {
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         {/* Visible Breadcrumb */}
         <nav aria-label="Breadcrumb" className="text-xs text-slate-400 mb-6 flex items-center gap-2 flex-wrap">
-          <Link href="/" className="hover:text-indigo-400 transition">Home</Link>
+          <Link href="/" className="hover:text-amber-400 transition">Home</Link>
           <span>/</span>
-          <Link href="/blog" className="hover:text-indigo-400 transition">Blog &amp; Guides</Link>
+          <Link href="/blog" className="hover:text-amber-400 transition">Blog &amp; Guides</Link>
           <span>/</span>
           <span className="text-slate-200">CapCut vs Descript for Short-Form Video</span>
         </nav>
 
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-indigo-950 border border-indigo-700/60 text-indigo-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Software Workflow Test
           </span>
           <span className="text-slate-500">• Tested October 2026 • Windows 11 &amp; iOS 18</span>
@@ -111,17 +111,17 @@ export default function CapCutVsDescriptPage() {
         </p>
 
         {/* Verdict Summary Box */}
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-10 shadow-lg space-y-3">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-10 shadow-sm space-y-3">
           <h2 className="text-base font-bold text-white">The Quick Verdict (Based on Our 3-Clip Test)</h2>
           <ul className="text-xs sm:text-sm text-slate-300 space-y-2 list-disc pl-5 leading-relaxed">
             <li>
-              <strong className="text-indigo-400">Choose Descript if:</strong> Your raw footage is dialogue-heavy (podcasts, multi-cam interviews, or unscripted rants) where you need to cut filler words (&quot;um&quot;, &quot;uh&quot;, repeated takes) by deleting text in a document before touching a timeline.
+              <strong className="text-amber-400">Choose Descript if:</strong> Your raw footage is dialogue-heavy (podcasts, multi-cam interviews, or unscripted rants) where you need to cut filler words (&quot;um&quot;, &quot;uh&quot;, repeated takes) by deleting text in a document before touching a timeline.
             </li>
             <li>
               <strong className="text-emerald-400">Choose CapCut if:</strong> You record 60-second vertical clips on your phone or camera and want fast keyframe zooms, trending visual effects, beat-synced transitions, and mobile-to-desktop flexibility.
             </li>
             <li>
-              <strong className="text-purple-400">Choose an AI Clipper (like OpusClip) if:</strong> You have a 45-minute video and don&apos;t want to manually hunt for hooks or keyframe speaker faces in either editor.
+              <strong className="text-amber-400">Choose an AI Clipper (like OpusClip) if:</strong> You have a 45-minute video and don&apos;t want to manually hunt for hooks or keyframe speaker faces in either editor.
             </li>
           </ul>
         </div>
@@ -134,16 +134,16 @@ export default function CapCutVsDescriptPage() {
             To avoid repeating generic marketing claims, we tested both desktop applications on a Windows 11 workstation (32GB RAM) using three distinct source files:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
-              <span className="text-indigo-400 font-bold block mb-1">Clip 1: Solo Explainer</span>
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
+              <span className="text-amber-400 font-bold block mb-1">Clip 1: Solo Explainer</span>
               <p className="text-slate-300">A 3-minute 4K 30fps vertical talking-head video recorded on iPhone with 14 intentional pauses and stumbles.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
-              <span className="text-indigo-400 font-bold block mb-1">Clip 2: Two-Host Podcast</span>
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
+              <span className="text-amber-400 font-bold block mb-1">Clip 2: Two-Host Podcast</span>
               <p className="text-slate-300">A 12-minute 1080p horizontal (16:9) side-by-side conversation requiring 9:16 speaker reframing.</p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
-              <span className="text-indigo-400 font-bold block mb-1">Clip 3: Screen Tutorial</span>
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
+              <span className="text-amber-400 font-bold block mb-1">Clip 3: Screen Tutorial</span>
               <p className="text-slate-300">A 90-second software walkthrough with fast technical terminology to test caption transcription accuracy.</p>
             </div>
           </div>
@@ -153,7 +153,7 @@ export default function CapCutVsDescriptPage() {
           <h2 className="text-xl sm:text-2xl font-bold text-white">
             Head-to-Head Workflow Comparison
           </h2>
-          <div className="overflow-x-auto rounded-xl border border-slate-800 my-4">
+          <div className="overflow-x-auto rounded-md border border-slate-800 my-4">
             <table className="w-full text-xs sm:text-sm text-slate-300">
               <thead className="bg-slate-900 text-slate-400 border-b border-slate-800">
                 <tr>
@@ -206,31 +206,31 @@ export default function CapCutVsDescriptPage() {
             Neither CapCut nor Descript completely eliminates manual review:
           </p>
           <div className="space-y-3">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">1. J-Cuts and Jump-Cut Smoothing</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
                 When you use Descript&apos;s automated gap removal on Clip 1, cutting every pause below 0.3 seconds creates jarring visual jump cuts and clipped breaths. You still need to manually apply a 1.15x punch-in zoom on alternating sentences to hide the cuts.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">2. Safe Zone Alignment for TikTok &amp; Reels</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
-                Both editors default to placing captions near the bottom third of the frame—right where TikTok&apos;s username and caption description overlay sit. Always drag your caption track above the bottom 350 pixels (see our <Link href="/blog/format-vertical-video-tiktok-reels-shorts-no-black-bars" className="text-indigo-400 underline">vertical safe-zone formatting guide</Link>).
+                Both editors default to placing captions near the bottom third of the frame—right where TikTok&apos;s username and caption description overlay sit. Always drag your caption track above the bottom 350 pixels (see our <Link href="/blog/format-vertical-video-tiktok-reels-shorts-no-black-bars" className="text-amber-400 underline">vertical safe-zone formatting guide</Link>).
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-sm mb-1">3. Bitrate &amp; Compression Control</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
-                CapCut gives you explicit control to lock your export at 1080p 30fps with a 16–20 Mbps VBR bitrate so platforms don&apos;t crush your visual sharpness (read our <Link href="/blog/why-cross-posted-video-looks-blurry-fix" className="text-indigo-400 underline">blurry cross-post fix guide</Link>).
+                CapCut gives you explicit control to lock your export at 1080p 30fps with a 16–20 Mbps VBR bitrate so platforms don&apos;t crush your visual sharpness (read our <Link href="/blog/why-cross-posted-video-looks-blurry-fix" className="text-amber-400 underline">blurry cross-post fix guide</Link>).
               </p>
             </div>
           </div>
         </section>
 
         {/* Disclosed Monetization Block */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-purple-950 via-slate-900 to-slate-900 border border-purple-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-purple-400 bg-purple-950 border border-purple-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Faster Alternative for Long Footage
             </span>
             <span className="text-xs text-slate-400">Sponsored Recommendation</span>
@@ -249,7 +249,7 @@ export default function CapCutVsDescriptPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Try OpusClip Free →
             </a>
@@ -257,7 +257,7 @@ export default function CapCutVsDescriptPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 border border-indigo-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Explore ToolSuite Creator Bundle ⚡
             </a>
@@ -268,11 +268,11 @@ export default function CapCutVsDescriptPage() {
         <section className="pt-8 border-t border-slate-800">
           <h2 className="text-lg font-bold text-white mb-4">Related Creator Workflow Guides</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-            <Link href="/blog/best-subtitle-caption-generators-short-videos" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+            <Link href="/blog/best-subtitle-caption-generators-short-videos" className="p-4 rounded-md bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
               <h3 className="font-bold text-white mb-1">Best Subtitle &amp; Caption Generators</h3>
               <p className="text-slate-400">Compare dedicated kinetic caption tools for vertical video retention.</p>
             </Link>
-            <Link href="/blog/ai-podcast-video-repurposing-workflow" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+            <Link href="/blog/ai-podcast-video-repurposing-workflow" className="p-4 rounded-md bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
               <h3 className="font-bold text-white mb-1">AI Podcast Repurposing Workflow</h3>
               <p className="text-slate-400">Step-by-step pipeline for turning hour-long episodes into daily clips.</p>
             </Link>

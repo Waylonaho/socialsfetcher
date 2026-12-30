@@ -21,13 +21,13 @@ export default function WhyCantDownloadXVideoPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/twitter/video/mp4" className="hover:text-indigo-400 transition">X Downloader</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">All Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/twitter/video/mp4" className="hover:text-amber-400 transition">X Downloader</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">All Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -36,7 +36,7 @@ export default function WhyCantDownloadXVideoPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-blue-950 border border-blue-700/60 text-blue-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             X / Twitter Media Troubleshooting
           </span>
           <span className="text-slate-500">• 5 min read • 2026 Guide</span>
@@ -50,9 +50,9 @@ export default function WhyCantDownloadXVideoPage() {
           You paste a link into a video downloader or look for the native &quot;Download video&quot; button on X (Twitter), but the request fails or the option is grayed out. Before assuming the tool is broken, check the post settings and media stream parameters.
         </p>
 
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            <strong className="text-blue-400 font-semibold">The Core Reasons:</strong> X video downloads usually fail for three distinct reasons: the account is <strong className="text-white">Protected (Private)</strong>, the creator unchecked <strong className="text-white">&quot;Allow download of this video&quot;</strong> in their post settings, or the post contains a multi-stream live broadcast rather than a standard MP4 file.
+            <strong className="text-amber-400 font-semibold">The Core Reasons:</strong> X video downloads usually fail for three distinct reasons: the account is <strong className="text-white">Protected (Private)</strong>, the creator unchecked <strong className="text-white">&quot;Allow download of this video&quot;</strong> in their post settings, or the post contains a multi-stream live broadcast rather than a standard MP4 file.
           </p>
         </div>
 
@@ -61,25 +61,25 @@ export default function WhyCantDownloadXVideoPage() {
             1. The 4 Technical Reasons X Video Downloads Fail
           </h2>
           <div className="space-y-4 text-sm text-slate-300 leading-relaxed">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white mb-1">Reason 1: Protected (Private) Accounts</h3>
               <p className="text-xs text-slate-400">
                 If an account has a padlock icon next to its name, third-party web scrapers and external downloaders cannot access the media endpoints. You must view and interact with the content inside X natively.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white mb-1">Reason 2: Creator Disabled Native Downloads</h3>
               <p className="text-xs text-slate-400">
                 X Premium allows creators to toggle off video downloads on a per-post basis. When disabled, the native three-dot menu will not display a download option.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white mb-1">Reason 3: Live Broadcasts &amp; Spaces Archives</h3>
               <p className="text-xs text-slate-400">
                 Live streams use continuous HLS chunking without an immediate finished MP4 container. Downloads are unavailable until the broadcast concludes and X renders the final video file.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white mb-1">Reason 4: DMCA Takedown or Geo-Blocks</h3>
               <p className="text-xs text-slate-400">
                 If a copyright claim is active on the background music or footage, video streaming may be restricted in specific regions.
@@ -99,14 +99,14 @@ export default function WhyCantDownloadXVideoPage() {
             <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm text-slate-400">
               <li><strong>Quote Post or Repost:</strong> Share the insight while leaving metrics and view counts tied to the creator&apos;s original profile.</li>
               <li><strong>Native Web Embed:</strong> Tap the share icon, select <em>&quot;Embed post&quot;</em>, and paste the official HTML block onto your blog or website.</li>
-              <li><strong>Authorized MP4 Extraction:</strong> For public posts where you have creator permission, use our verified <Link href="/twitter/video/mp4" className="text-indigo-400 underline font-bold">X Video Downloader</Link> to extract clean MP4 streams.</li>
+              <li><strong>Authorized MP4 Extraction:</strong> For public posts where you have creator permission, use our verified <Link href="/twitter/video/mp4" className="text-amber-400 underline font-bold">X Video Downloader</Link> to extract clean MP4 streams.</li>
             </ul>
           </div>
         </section>
 
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-purple-400 bg-purple-950 border border-purple-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               Creator Workflow
             </span>
             <span className="text-xs text-slate-400">AI Video Editing</span>
@@ -122,7 +122,7 @@ export default function WhyCantDownloadXVideoPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Try OpusClip Free →
             </a>
@@ -130,7 +130,7 @@ export default function WhyCantDownloadXVideoPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-indigo-300 border border-indigo-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Get ToolSuite Pro Pass ⚡
             </a>

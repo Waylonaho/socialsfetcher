@@ -1,10 +1,8 @@
 import type { Metadata } from 'next';
-
 export const metadata: Metadata = {
-  title: 'How to Get ChatGPT Plus Cheaper in 2026',
-  description: 'OpenAI offers no coupons for the $20/month plan. The legitimate ways creators and marketers get GPT-4 access for less.',
+  title: 'ChatGPT Plus: Plan and Access Guide',
+  description: 'A guide to comparing ChatGPT access options, official pricing considerations, and ways to evaluate alternatives for creator workflows.',
 };
-
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

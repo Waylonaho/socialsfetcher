@@ -39,249 +39,162 @@ export default function HomePage() {
     }
   };
 
+  const toolCards = [
+    { href: '/tools/hook-scorer', title: 'Video Hook Scorer', copy: 'Review the opening seconds of a script or video idea.' },
+    { href: '/tools/creator-teleprompter', title: 'Creator Teleprompter', copy: 'Keep a script visible with a simple timer and speed control.' },
+    { href: '/tools/safe-zone-canvas', title: '9:16 Safe-Zone Preview', copy: 'Check that text stays clear of platform controls.' },
+    { href: '/tools/bitrate-calculator', title: 'Bitrate & File Size Calculator', copy: 'Estimate an export size from duration and bitrate.' },
+    { href: '/tools/rpm-calculator', title: 'RPM & Payout Calculator', copy: 'Run estimates for short-form video revenue scenarios.' },
+    { href: '/tools/copyright-checklist', title: 'Copyright Risk Checker', copy: 'Review common music and clip-use questions before posting.' },
+    { href: '/tools/studio-gear-configurator', title: 'Studio Gear Configurator', copy: 'Compare a practical mic, light, and tripod setup.' },
+  ];
+
+  const guideCards = [
+    { href: '/blog/tiktok-shadowban-survival-guide', title: 'Troubleshoot a TikTok Reach Drop', copy: 'A checklist for reviewing account and content signals.' },
+    { href: '/blog/build-passive-digital-income-stream-for-beginners', title: 'Plan a Digital Product Workflow', copy: 'A practical starting point for turning content into a product.' },
+    { href: '/blog/get-paid-managing-social-media-accounts-from-home', title: 'Manage Social Accounts for Clients', copy: 'Set up a repeatable short-form editing workflow.' },
+    { href: '/blog/how-to-save-an-x-video-with-permission', title: 'Save an X Video With Permission', copy: 'Download and credit a clip responsibly.' },
+    { href: '/blog/cheapest-way-to-get-kalodata', title: 'Compare TikTok Shop Analytics Options', copy: 'Questions to ask before choosing an analytics service.' },
+    { href: '/blog/how-to-get-chatgpt-plus-cheaper', title: 'Compare Creator AI Tools', copy: 'A framework for comparing subscriptions and features.' },
+  ];
+
   return (
-    <div className="min-h-screen flex flex-col justify-between bg-slate-950 text-slate-100 font-sans">
-      {/* Mandatory FTC / Partner Disclosure */}
-      <div className="bg-slate-900 border-b border-slate-800 py-1.5 px-4 text-center text-[11px] text-slate-400">
-        <span>
-          Disclosure: As an Amazon Associate I earn from qualifying purchases. We may earn commissions on software partner links on this page.
-        </span>
+    <div className="min-h-screen bg-[#111315] text-[#f4f1ea] font-sans">
+      <div className="border-b border-[#303438] bg-[#1a1d20] px-4 py-2 text-center text-[11px] text-[#b8b5ad]">
+        Disclosure: As an Amazon Associate I earn from qualifying purchases. We may earn commissions on software partner links on this page.
       </div>
 
       <SiteHeader />
 
-      <main className="flex-grow max-w-5xl mx-auto px-4 py-12 text-center w-full">
-        <div className="inline-block px-3 py-1 rounded-full bg-indigo-950 border border-indigo-700/60 text-indigo-400 text-xs font-semibold uppercase tracking-wider mb-4">
-          Free Browser Tools for Short-Form Creators
-        </div>
+      <main className="mx-auto w-full max-w-6xl px-4 py-12 sm:py-16">
+        <section className="mx-auto max-w-4xl border-b border-[#303438] pb-12 text-center sm:pb-16">
+          <p className="mb-5 text-xs font-bold uppercase tracking-[0.16em] text-[#f2a65a]">Social video utility</p>
+          <h1 className="max-w-3xl mx-auto text-4xl font-bold leading-[1.05] tracking-[-0.04em] text-[#fffdf8] sm:text-6xl">
+            Save a public social video as an MP4.
+          </h1>
+          <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-[#b8b5ad] sm:text-lg">
+            Paste a TikTok, Instagram Reel, YouTube Short, or X link. The tool tries to prepare a downloadable copy without requiring a login or app install.
+          </p>
 
-        <h1 className="text-4xl sm:text-6xl font-extrabold mb-4 leading-tight text-white tracking-tight">
-          Save Clean 1080p Video Clips <br className="hidden sm:inline" />
-          <span className="text-indigo-400">Without Watermarks</span>
-        </h1>
-
-        <p className="text-slate-400 text-base sm:text-lg mb-8 max-w-2xl mx-auto leading-relaxed">
-          Paste a public TikTok, Instagram Reel, YouTube Short, or X link below to grab a clean MP4 copy for offline editing, backup, or vertical re-framing—no login or app install needed.
-        </p>
-
-        {/* Downloader Form Box */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-slate-800 shadow-2xl mb-12 max-w-2xl mx-auto">
-          <form onSubmit={handleFetch} className="space-y-4">
-            <div className="flex flex-col sm:flex-row gap-3">
-              <input
-                type="url"
-                value={url}
-                onChange={(e) => setUrl(e.target.value)}
-                placeholder="Paste a public TikTok, Reels, Shorts, or X video link..."
-                required
-                className="flex-grow px-4 py-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 text-sm"
-              />
-              <button
-                type="submit"
-                disabled={status === 'loading'}
-                className="px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 font-bold text-white text-sm transition shadow-lg disabled:opacity-50 shrink-0"
-              >
-                {status === 'loading' ? 'Fetching...' : 'Get MP4'}
-              </button>
-            </div>
-          </form>
-
-          {/* Real Download + Affiliate Bridge */}
-          {status === 'success' && downloadUrl && (
-            <div className="mt-6 p-5 rounded-xl bg-slate-950 border border-emerald-500/40 text-left space-y-4">
-              <div className="flex items-center justify-between border-b border-slate-800 pb-3">
-                <span className="text-xs font-bold text-emerald-400 flex items-center gap-1.5">
-                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                  Your Video Is Ready
-                </span>
-                <span className="text-[11px] text-slate-500">1080p MP4 Format</span>
+          <div className="mx-auto mt-9 max-w-3xl border border-[#474b4f] bg-[#1a1d20] p-4 text-left sm:p-5">
+            <form onSubmit={handleFetch} className="space-y-3">
+              <label htmlFor="video-url" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#d8d4cb]">
+                Public video URL
+              </label>
+              <div className="flex flex-col gap-3 sm:flex-row">
+                <input
+                  id="video-url"
+                  type="url"
+                  value={url}
+                  onChange={(e) => setUrl(e.target.value)}
+                  placeholder="https://..."
+                  required
+                  className="min-w-0 flex-1 border border-[#555a5e] bg-[#111315] px-4 py-3 text-sm text-[#fffdf8] placeholder-[#777b7d] focus:border-[#f2a65a] focus:outline-none focus:ring-1 focus:ring-[#f2a65a]"
+                />
+                <button
+                  type="submit"
+                  disabled={status === 'loading'}
+                  className="border border-[#f2a65a] bg-[#f2a65a] px-6 py-3 text-sm font-bold text-[#171513] transition hover:bg-[#ffc17a] disabled:cursor-not-allowed disabled:opacity-50"
+                >
+                  {status === 'loading' ? 'Checking link…' : 'Get MP4'}
+                </button>
               </div>
+            </form>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <a
-                  href={downloadUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  download
-                  className="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs transition text-center shadow-md flex items-center justify-center gap-1"
-                >
-                  ⬇️ Download MP4 File
-                </a>
+            {status === 'success' && downloadUrl && (
+              <div className="mt-5 border-t border-[#3a3e41] pt-5">
+                <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
+                  <h2 className="text-sm font-bold text-[#9bd4b0]">Your file is ready</h2>
+                  <span className="text-xs text-[#8f928f]">MP4 download</span>
+                </div>
+                <div className="grid gap-3 sm:grid-cols-2">
+                  <a href={downloadUrl} target="_blank" rel="noopener noreferrer" download className="border border-[#9bd4b0] bg-[#9bd4b0] px-4 py-3 text-center text-xs font-bold text-[#162019] transition hover:bg-[#b5e5c5]">
+                    Download MP4
+                  </a>
+                  <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="border border-[#555a5e] bg-[#24282b] px-4 py-3 text-center text-xs font-bold text-[#f4f1ea] transition hover:border-[#f2a65a] hover:text-[#ffc17a]">
+                    Edit or reframe in OpusClip →
+                  </a>
+                </div>
+              </div>
+            )}
 
-                <a
-                  href={OPUSCLIP_LINK}
-                  target="_blank"
-                  rel="noopener noreferrer sponsored"
-                  className="py-3 px-4 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs transition text-center shadow-md flex items-center justify-center gap-1"
-                >
-                  ✨ Auto-Crop &amp; Caption in OpusClip →
+            {status === 'error' && (
+              <div className="mt-5 border-t border-[#3a3e41] pt-5">
+                <h2 className="text-sm font-bold text-[#f2c27b]">This link could not be fetched directly</h2>
+                <p className="mt-2 text-xs leading-5 text-[#b8b5ad]">Some platforms block server downloads or require a different kind of link. You can try again with another public URL, or use the partner editor below.</p>
+                <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="mt-4 block border border-[#555a5e] bg-[#24282b] px-4 py-3 text-center text-xs font-bold text-[#f4f1ea] transition hover:border-[#f2a65a] hover:text-[#ffc17a]">
+                  Open OpusClip →
                 </a>
               </div>
+            )}
+          </div>
+          <p className="mx-auto mt-4 max-w-2xl text-[11px] leading-5 text-[#85898a]">Only download and reuse videos you have permission to save. Availability depends on the source platform and link.</p>
+        </section>
+
+        <section className="border-b border-[#303438] py-10 sm:py-12">
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#f2a65a]">More tools</p>
+              <h2 className="mt-1 text-xl font-bold text-[#fffdf8]">Useful checks for short-form video</h2>
             </div>
-          )}
+            <Link href="/specs" className="text-xs font-bold text-[#f2a65a] hover:text-[#ffc17a]">Video specs &amp; safe zones →</Link>
+          </div>
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {toolCards.map((tool) => (
+              <Link key={tool.href} href={tool.href} className="border border-[#3b3f42] bg-[#1a1d20] p-4 transition hover:border-[#f2a65a]">
+                <h3 className="text-sm font-bold text-[#fffdf8]">{tool.title}</h3>
+                <p className="mt-2 text-xs leading-5 text-[#a9aaa5]">{tool.copy}</p>
+              </Link>
+            ))}
+            <a href={EPIDEMIC_LINK} target="_blank" rel="noopener noreferrer sponsored" className="border border-[#3b3f42] bg-[#1a1d20] p-4 transition hover:border-[#f2a65a]">
+              <h3 className="text-sm font-bold text-[#fffdf8]">Music and sound library ↗</h3>
+              <p className="mt-2 text-xs leading-5 text-[#a9aaa5]">Browse licensed music and sound effects through our partner link.</p>
+            </a>
+          </div>
+        </section>
 
-          {/* Fallback State */}
-          {status === 'error' && (
-            <div className="mt-6 p-5 rounded-xl bg-slate-950 border border-amber-500/40 text-left space-y-3">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded uppercase">
-                  Direct Download Blocked by Platform
-                </span>
-              </div>
-              <p className="text-xs text-slate-300 leading-relaxed">
-                This platform blocked direct server fetching for that specific link. You can still import, crop, and caption the clip using our partner AI editor:
-              </p>
-              <a
-                href={OPUSCLIP_LINK}
-                target="_blank"
-                rel="noopener noreferrer sponsored"
-                className="block text-center py-3 px-4 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs transition shadow-md"
-              >
-                Edit &amp; Reframe in OpusClip Free →
-              </a>
+        <section className="border-b border-[#303438] py-10 sm:py-12">
+          <div className="flex flex-col justify-between gap-5 border border-[#474b4f] bg-[#1a1d20] p-5 sm:flex-row sm:items-center sm:p-6">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#f2a65a]">Downloads</p>
+              <h2 className="mt-1 text-lg font-bold text-[#fffdf8]">Reference files for your editing workflow</h2>
+              <p className="mt-2 max-w-2xl text-xs leading-5 text-[#a9aaa5]">Download the safe-zone overlays, hook playbook, or creator media kit. No account is required.</p>
             </div>
-          )}
-        </div>
-
-        {/* Full Creator Pre-Flight & Post-Production Suite (All 7 Tools + 2026 Specs) */}
-        <section className="mt-12 text-left space-y-4">
-          <div className="flex items-center justify-between">
-            <h2 className="text-lg sm:text-xl font-bold text-white">Free Creator Editing &amp; Planning Tools</h2>
-            <Link href="/specs" className="text-xs font-bold text-indigo-400 hover:text-indigo-300">
-              2026 Video Specs Cheat Sheet →
-            </Link>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs">
-            <Link href="/tools/hook-scorer" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
-              <h3 className="font-bold text-white mb-1">1. Video Hook Scorer</h3>
-              <p className="text-slate-400">Test your first 3 seconds before filming and get sharper openers.</p>
-            </Link>
-            <Link href="/tools/creator-teleprompter" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
-              <h3 className="font-bold text-white mb-1">2. Creator Teleprompter</h3>
-              <p className="text-slate-400">Auto-scrolling script timer with mirror mode and WPM speed control.</p>
-            </Link>
-            <Link href="/tools/safe-zone-canvas" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
-              <h3 className="font-bold text-white mb-1">3. 9:16 Safe-Zone Preview</h3>
-              <p className="text-slate-400">Check that captions stay clear of TikTok, Reels &amp; Shorts buttons.</p>
-            </Link>
-            <Link href="/tools/bitrate-calculator" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
-              <h3 className="font-bold text-white mb-1">4. Bitrate &amp; File Size Calc</h3>
-              <p className="text-slate-400">Stop blurry uploads with the exact Mbps export targets for your clip.</p>
-            </Link>
-            <Link href="/tools/rpm-calculator" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-emerald-500/50 transition">
-              <h3 className="font-bold text-white mb-1">2026 RPM &amp; Payout Calc</h3>
-              <p className="text-slate-400">Estimate TikTok Rewards, Shorts &amp; sponsor rates across 15 niches.</p>
-            </Link>
-            <Link href="/tools/copyright-checklist" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
-              <h3 className="font-bold text-white mb-1">Copyright Risk Checker</h3>
-              <p className="text-slate-400">Check music licensing and clip rules before posting monetized videos.</p>
-            </Link>
-            <Link href="/tools/studio-gear-configurator" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
-              <h3 className="font-bold text-white mb-1">Studio Gear Configurator</h3>
-              <p className="text-slate-400">Build a clean mic, light, and tripod setup that fits your budget.</p>
-            </Link>
-            <a
-              href={EPIDEMIC_LINK}
-              target="_blank"
-              rel="noopener noreferrer sponsored"
-              className="p-4 rounded-xl bg-indigo-950/40 border border-indigo-500/40 hover:border-indigo-400 transition"
-            >
-              <h3 className="font-bold text-indigo-300 mb-1">Royalty-Free Music Library ↗</h3>
-              <p className="text-slate-400">55,000+ cleared tracks &amp; SFX (Free 30-day creator trial).</p>
-            </a>
+            <div className="flex flex-wrap gap-2 text-xs font-bold sm:justify-end">
+              <a href="/downloads/socialsfetcher-safe-zones-2026.zip" download className="border border-[#f2a65a] bg-[#f2a65a] px-3.5 py-2.5 text-[#171513] transition hover:bg-[#ffc17a]">Safe-zone PNGs</a>
+              <a href="/downloads/socialsfetcher-viral-hook-playbook-2026.pdf" download className="border border-[#555a5e] px-3.5 py-2.5 text-[#f4f1ea] transition hover:border-[#f2a65a]">Hook playbook</a>
+              <a href="/downloads/socialsfetcher-creator-media-kit-2026.pdf" download className="border border-[#555a5e] px-3.5 py-2.5 text-[#f4f1ea] transition hover:border-[#f2a65a]">Media kit PDF</a>
+            </div>
           </div>
         </section>
 
-        {/* Free 2026 Creator Download Strip */}
-        <section className="mt-8 p-5 rounded-2xl bg-gradient-to-r from-indigo-950/70 via-slate-900 to-slate-900 border border-indigo-500/40 text-left flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-          <div className="space-y-1">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-300">
-              Free 2026 Creator Downloads
-            </span>
-            <h2 className="text-base font-bold text-white">
-              Grab Our Safe-Zone PNG Overlays, 50-Hook Playbook &amp; Sponsorship Media Kit
-            </h2>
-            <p className="text-xs text-slate-400">
-              No signup wall—download the transparent CapCut/Premiere overlays or fillable brand rate card in one click.
-            </p>
+        <section className="border-b border-[#303438] py-10 sm:py-12">
+          <div className="mb-5 flex items-end justify-between gap-3">
+            <h2 className="text-xl font-bold text-[#fffdf8]">Save by platform</h2>
           </div>
-          <div className="flex flex-wrap gap-2 text-xs font-bold shrink-0">
-            <a
-              href="/downloads/socialsfetcher-safe-zones-2026.zip"
-              download
-              className="px-3.5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white transition"
-            >
-              ⬇️ Safe-Zone PNGs
-            </a>
-            <a
-              href="/downloads/socialsfetcher-viral-hook-playbook-2026.pdf"
-              download
-              className="px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition"
-            >
-              ⬇️ Hook Playbook
-            </a>
-            <a
-              href="/downloads/socialsfetcher-creator-media-kit-2026.pdf"
-              download
-              className="px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition"
-            >
-              ⬇️ Media Kit PDF
-            </a>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <Link href="/tiktok/download/no-watermark" className="border border-[#3b3f42] bg-[#1a1d20] p-4 text-sm font-bold text-[#fffdf8] transition hover:border-[#f2a65a]">TikTok Saver →</Link>
+            <Link href="/instagram/reels/downloader" className="border border-[#3b3f42] bg-[#1a1d20] p-4 text-sm font-bold text-[#fffdf8] transition hover:border-[#f2a65a]">Reels Downloader →</Link>
+            <Link href="/youtube/shorts/saver" className="border border-[#3b3f42] bg-[#1a1d20] p-4 text-sm font-bold text-[#fffdf8] transition hover:border-[#f2a65a]">Shorts Saver →</Link>
+            <Link href="/twitter/video/mp4" className="border border-[#3b3f42] bg-[#1a1d20] p-4 text-sm font-bold text-[#fffdf8] transition hover:border-[#f2a65a]">X / Twitter MP4 →</Link>
           </div>
         </section>
 
-        {/* Platform Extractors */}
-        <section className="mt-8 text-left space-y-4">
-          <h2 className="text-lg font-bold text-white">Save Clips by Platform</h2>
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
-            <Link href="/tiktok/download/no-watermark" className="p-3.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition font-bold text-white">
-              TikTok Saver →
-            </Link>
-            <Link href="/instagram/reels/downloader" className="p-3.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition font-bold text-white">
-              Reels Downloader →
-            </Link>
-            <Link href="/youtube/shorts/saver" className="p-3.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition font-bold text-white">
-              Shorts Saver →
-            </Link>
-            <Link href="/twitter/video/mp4" className="p-3.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition font-bold text-white">
-              X / Twitter MP4 →
-            </Link>
+        <section className="pt-10 sm:pt-12">
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#f2a65a]">Guides</p>
+              <h2 className="mt-1 text-xl font-bold text-[#fffdf8]">Practical creator notes</h2>
+            </div>
+            <Link href="/blog" className="text-xs font-bold text-[#f2a65a] hover:text-[#ffc17a]">Browse all guides →</Link>
           </div>
-        </section>
-
-        {/* Featured Creator Growth & Troubleshooting Playbooks */}
-        <section className="mt-10 text-left space-y-4">
-          <div className="flex items-center justify-between">
-            <h2 className="text-lg font-bold text-white">Popular Creator Guides &amp; Fixes</h2>
-            <Link href="/blog" className="text-xs font-bold text-indigo-400 hover:text-indigo-300">
-              Browse All Guides →
-            </Link>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 text-xs">
-            <Link href="/blog/tiktok-shadowban-survival-guide" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
-              <strong className="text-white block mb-1">TikTok Shadowban &amp; 200-View Jail Fix</strong>
-              <span className="text-slate-400">Figure out why views stalled and how to reset account momentum.</span>
-            </Link>
-            <Link href="/blog/build-passive-digital-income-stream-for-beginners" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
-              <strong className="text-white block mb-1">Build a Passive Digital Income Stream</strong>
-              <span className="text-slate-400">Turn short-form organic views into simple digital product sales.</span>
-            </Link>
-            <Link href="/blog/get-paid-managing-social-media-accounts-from-home" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
-              <strong className="text-white block mb-1">Get Paid Managing Social Accounts</strong>
-              <span className="text-slate-400">Land monthly retainer clients using short-form editing workflows.</span>
-            </Link>
-            <Link href="/blog/how-to-save-an-x-video-with-permission" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
-              <strong className="text-white block mb-1">How to Save an X / Twitter Video Safely</strong>
-              <span className="text-slate-400">Grab clean 1080p MP4 clips with proper creator attribution.</span>
-            </Link>
-            <Link href="/blog/cheapest-way-to-get-kalodata" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
-              <strong className="text-white block mb-1">Cheapest Way to Access Kalodata Analytics</strong>
-              <span className="text-slate-400">Research trending TikTok Shop products without full enterprise fees.</span>
-            </Link>
-            <Link href="/blog/how-to-get-chatgpt-plus-cheaper" className="p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
-              <strong className="text-white block mb-1">How to Get ChatGPT Plus &amp; AI Tools Cheaper</strong>
-              <span className="text-slate-400">Bundle 50+ creator AI apps under one monthly pass.</span>
-            </Link>
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {guideCards.map((guide) => (
+              <Link key={guide.href} href={guide.href} className="border border-[#3b3f42] bg-[#1a1d20] p-4 transition hover:border-[#f2a65a]">
+                <strong className="block text-sm text-[#fffdf8]">{guide.title}</strong>
+                <span className="mt-2 block text-xs leading-5 text-[#a9aaa5]">{guide.copy}</span>
+              </Link>
+            ))}
           </div>
         </section>
       </main>

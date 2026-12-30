@@ -27,8 +27,8 @@ export default function QuickCopyBar({
   };
 
   return (
-    <div className="my-6 p-5 rounded-2xl bg-slate-900/90 border border-slate-800 text-left space-y-3">
-      <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-400 block">
+    <div className="my-6 p-5 rounded-md bg-slate-900/90 border border-slate-800 text-left space-y-3">
+      <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 block">
         {title}
       </span>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -37,7 +37,7 @@ export default function QuickCopyBar({
             key={item.label}
             type="button"
             onClick={() => handleCopy(item.value, idx)}
-            className="p-3 rounded-xl bg-slate-950 border border-slate-800 hover:border-indigo-500/60 transition flex items-center justify-between gap-2 text-left group"
+            className="p-3 rounded-md bg-slate-950 border border-slate-800 hover:border-amber-500/60 transition flex items-center justify-between gap-2 text-left group"
           >
             <div className="truncate">
               <span className="text-[11px] text-slate-400 block">{item.label}</span>
@@ -49,7 +49,7 @@ export default function QuickCopyBar({
               className={`text-[10px] font-bold px-2.5 py-1 rounded-lg shrink-0 transition ${
                 copiedIndex === idx
                   ? 'bg-emerald-600 text-white'
-                  : 'bg-slate-800 text-slate-300 group-hover:bg-indigo-600 group-hover:text-white'
+                  : 'bg-slate-800 text-slate-300 group-hover:bg-amber-600 group-hover:text-white'
               }`}
             >
               {copiedIndex === idx ? '✓ Copied' : 'Copy'}

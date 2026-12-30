@@ -21,13 +21,13 @@ export default function RepurposeShortsPage() {
 
       <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-400">
+          <Link href="/" className="text-xl font-extrabold text-amber-400">
             Socials<span className="text-white">Fetcher</span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm text-slate-400 font-medium">
-            <Link href="/" className="hover:text-indigo-400 transition">Downloader</Link>
-            <Link href="/blog" className="hover:text-indigo-400 transition">Guides</Link>
-            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-purple-400 font-bold hover:text-purple-300 transition">
+            <Link href="/" className="hover:text-amber-400 transition">Downloader</Link>
+            <Link href="/blog" className="hover:text-amber-400 transition">Guides</Link>
+            <a href={OPUSCLIP_LINK} target="_blank" rel="noopener noreferrer sponsored" className="text-amber-400 font-bold hover:text-amber-300 transition">
               ✨ OpusClip AI
             </a>
           </nav>
@@ -36,7 +36,7 @@ export default function RepurposeShortsPage() {
 
       <main className="flex-grow max-w-3xl mx-auto px-4 py-12 text-left">
         <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-          <span className="bg-purple-950 border border-purple-700/60 text-purple-400 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-amber-950 border border-amber-700/60 text-amber-400 px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
             Multi-Platform Syndication
           </span>
           <span className="text-slate-500">• 5 min read • 2026 Strategy</span>
@@ -50,9 +50,9 @@ export default function RepurposeShortsPage() {
           Repurposing your original vertical content across YouTube Shorts, Instagram Reels, and TikTok maximizes audience reach. However, simply re-uploading an exported Short often results in automated copyright claims, muted soundtracks, or obscured captions.
         </p>
 
-        <div className="p-5 sm:p-6 rounded-2xl bg-slate-900 border border-slate-800 mb-8 shadow-lg">
+        <div className="p-5 sm:p-6 rounded-md bg-slate-900 border border-slate-800 mb-8 shadow-sm">
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            <strong className="text-purple-400 font-semibold">The Core Rule:</strong> Never burn YouTube Audio Library music tracks directly into your export file. YouTube’s internal music licenses do not extend to Meta or ByteDance. Always maintain a master file with clean voiceover only, and add licensed music natively inside TikTok and Reels using each app’s commercial sound catalog.
+            <strong className="text-amber-400 font-semibold">The Core Rule:</strong> Never burn YouTube Audio Library music tracks directly into your export file. YouTube’s internal music licenses do not extend to Meta or ByteDance. Always maintain a master file with clean voiceover only, and add licensed music natively inside TikTok and Reels using each app’s commercial sound catalog.
           </p>
         </div>
 
@@ -61,19 +61,19 @@ export default function RepurposeShortsPage() {
             The 3-Step Cross-Posting Workflow
           </h2>
           <div className="space-y-4 my-4">
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-base mb-1">Step 1: Keep a &quot;Clean Stem&quot; Master Video</h3>
               <p className="text-xs sm:text-sm text-slate-400">
                 When editing in CapCut, Premiere, or OpusClip, export your master with voice audio and sound effects only. Keep background music separate so you can match native audio tracks without triggering copyright mutes.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-base mb-1">Step 2: Respect Platform UI Safe Zones</h3>
               <p className="text-xs sm:text-sm text-slate-400">
                 YouTube Shorts overlays channel tags and sound titles across the bottom 250 pixels. Instagram Reels overlays likes, comments, and shares along the right margin. Center your animated captions within the middle 60% of the screen.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <div className="p-4 rounded-md bg-slate-900 border border-slate-800">
               <h3 className="font-bold text-white text-base mb-1">Step 3: Pair Native Audio at 1% Volume</h3>
               <p className="text-xs sm:text-sm text-slate-400">
                 Search for the corresponding trending audio track inside TikTok or Instagram, add it to your post, set its volume slider to 1–3%, and keep your original voiceover at 100%. This attaches your post to trending algorithm sound pages without drowning out spoken content.
@@ -82,9 +82,9 @@ export default function RepurposeShortsPage() {
           </div>
         </section>
 
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-purple-950 via-slate-900 to-slate-900 border border-purple-500/40 my-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-md bg-slate-900r from-amber-950   border border-amber-500/40 my-8 shadow-sm">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-purple-400 bg-purple-950 border border-purple-800 px-2.5 py-0.5 rounded-full uppercase">
+            <span className="text-xs font-bold text-amber-400 bg-amber-950 border border-amber-800 px-2.5 py-0.5 rounded-sm uppercase">
               AI Video Pipeline
             </span>
             <span className="text-xs text-slate-400">Smart Safe-Zone Resizing</span>
@@ -100,7 +100,7 @@ export default function RepurposeShortsPage() {
               href={OPUSCLIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs sm:text-sm transition shadow-lg"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm transition shadow-sm"
             >
               Repurpose with OpusClip →
             </a>
@@ -108,7 +108,7 @@ export default function RepurposeShortsPage() {
               href={TOOLSUITE_VIP_LINK}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="flex-1 text-center py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
+              className="flex-1 text-center py-3.5 px-6 rounded-md bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/30 font-bold text-xs sm:text-sm transition"
             >
               Get ToolSuite Pro Bundle ⚡
             </a>
