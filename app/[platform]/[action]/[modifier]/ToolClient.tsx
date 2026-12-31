@@ -8,7 +8,7 @@ interface ToolClientProps {
   modifier: string;
 }
 
-export default function ToolClient({ platform, action, modifier }: ToolClientProps) {
+export default function ToolClient({ platform }: ToolClientProps) {
   const OPUSCLIP_LINK = "https://opus.pro/?via=waylon";
 
   const [url, setUrl] = useState('');
@@ -39,7 +39,7 @@ export default function ToolClient({ platform, action, modifier }: ToolClientPro
       } else {
         setStatus('error');
       }
-    } catch (err) {
+    } catch {
       setStatus('error');
     }
   };

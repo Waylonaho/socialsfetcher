@@ -38,7 +38,7 @@ function getUrlsToIndex() {
         urls.add(`${HOST}/blog/${blogMatch[1]}`);
       }
     });
-  } catch (e) {
+  } catch {
     // Fallback: include top recent blog posts if git history is shallow
     getSubfolders(path.join(process.cwd(), 'app', 'blog'))
       .slice(0, 10)

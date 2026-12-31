@@ -2,7 +2,7 @@ import React from 'react';
 
 export function AffiliateDisclosure() {
   return (
-    <div className="my-6 rounded-lg border border-slate-800 bg-slate-900/80 p-4 text-xs text-slate-400">
+    <div className="my-6 rounded-md border border-slate-800 bg-slate-900/80 p-4 text-xs text-slate-400">
       <p>
         <span className="font-semibold text-slate-300">Affiliate Disclosure:</span> Some links on this page are affiliate links. If you purchase through these links, SocialsFetcher may earn a commission at no additional cost to you. We only recommend tools that deliver tangible workflow value.
       </p>

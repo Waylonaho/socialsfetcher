@@ -46,7 +46,7 @@ export default function QuickCopyBar({
               </code>
             </div>
             <span
-              className={`text-[10px] font-bold px-2.5 py-1 rounded-lg shrink-0 transition ${
+              className={`text-[10px] font-bold px-2.5 py-1 rounded-sm shrink-0 transition ${
                 copiedIndex === idx
                   ? 'bg-emerald-600 text-white'
                   : 'bg-slate-800 text-slate-300 group-hover:bg-amber-600 group-hover:text-white'

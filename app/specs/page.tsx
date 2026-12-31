@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import SiteHeader from '@/components/SiteHeader';
 import QuickCopyBar from '@/components/QuickCopyBar';
+import Image from 'next/image';
 import WorkflowBar from '@/components/WorkflowBar';
 
 export const metadata: Metadata = {
@@ -66,7 +67,7 @@ export default function VideoSpecsReferencePage() {
         </p>
 
         {/* Free Downloadable Creator Pack */}
-        <section className="mb-10 p-6 rounded-md bg-slate-900r from-amber-950/80   border border-amber-500/40 shadow-sm space-y-4">
+        <section className="mb-10 p-6 rounded-md bg-slate-900 border border-amber-500/40 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="text-[10px] font-bold uppercase tracking-wider text-amber-300 bg-amber-950 border border-amber-700/60 px-2.5 py-0.5 rounded-sm">
               Free Editing &amp; Growth Pack (No Email Required)
@@ -74,7 +75,7 @@ export default function VideoSpecsReferencePage() {
             <span className="text-xs text-slate-400">Works in CapCut, Premiere &amp; DaVinci Resolve</span>
           </div>
           <h2 className="text-xl font-bold text-white">
-            Download Our 2026 Safe-Zone PNG Overlays, Viral Hook Playbook &amp; Media Kit
+            2026 downloads: safe-zone PNG overlays, hook playbook, and media kit
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
             Drop the transparent 1080 × 1920 PNG guides directly onto a track above your edit so you don&apos;t place captions behind the like buttons or caption bar.
@@ -83,7 +84,7 @@ export default function VideoSpecsReferencePage() {
             <a
               href="/downloads/socialsfetcher-safe-zones-2026.zip"
               download
-              className="py-3 px-4 rounded-md bg-amber-600 hover:bg-amber-500 text-white text-center transition shadow-sm"
+              className="py-3 px-4 rounded-md bg-amber-600 hover:bg-amber-500 text-white text-center transition"
             >
               ⬇️ Safe-Zone PNG Pack (.ZIP)
             </a>
@@ -149,9 +150,11 @@ export default function VideoSpecsReferencePage() {
                 className="p-3 rounded-md bg-slate-900 border border-slate-800 flex flex-col items-center text-center space-y-2"
               >
                 <div className="w-full aspect-[9/16] rounded-md bg-slate-950 border border-slate-800 overflow-hidden flex items-center justify-center">
-                  <img
+                  <Image
                     src={card.img}
                     alt={`${card.title} 1080x1920 overlay guide`}
+                    width={1080}
+                    height={1920}
                     className="w-full h-full object-contain"
                   />
                 </div>
@@ -172,7 +175,7 @@ export default function VideoSpecsReferencePage() {
           <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
             If you export at a massive 50 Mbps bitrate, social apps aggressively compress your file on upload and smear fine details. Stick inside these typical sweet spots so the platform preserves your sharpness:
           </p>
-          <div className="overflow-x-auto rounded-md border border-slate-800 shadow-sm">
+          <div className="overflow-x-auto rounded-md border border-slate-800">
             <table className="w-full text-left text-xs">
               <thead className="bg-slate-900 text-slate-300 uppercase">
                 <tr>

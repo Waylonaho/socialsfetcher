@@ -106,7 +106,7 @@ ${handle}`;
         {/* Main Workspace */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-10">
           {/* Inputs (Left 6 Cols) */}
-          <div className="lg:col-span-6 bg-slate-900 p-6 rounded-md border border-slate-800 shadow-sm space-y-5">
+          <div className="lg:col-span-6 bg-slate-900 p-6 rounded-md border border-slate-800 space-y-5">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label className="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
@@ -212,7 +212,7 @@ ${handle}`;
           </div>
 
           {/* Calculated Rate Card Output (Right 6 Cols) */}
-          <div className="lg:col-span-6 bg-slate-900 p-6 rounded-md border border-emerald-500/40 shadow-sm space-y-5">
+          <div className="lg:col-span-6 bg-slate-900 p-6 rounded-md border border-emerald-500/40 space-y-5">
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold uppercase tracking-wider text-emerald-400">
                 Typical 2026 Rate Card Ranges
