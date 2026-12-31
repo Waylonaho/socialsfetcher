@@ -2,6 +2,7 @@
 
 import { useState, useRef, ChangeEvent } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import SiteHeader from '@/components/SiteHeader';
 import WorkflowBar from '@/components/WorkflowBar';
 
@@ -261,14 +262,14 @@ export default function SafeZoneCanvasPage() {
             <div className="relative w-[320px] h-[568px] sm:w-[360px] sm:h-[640px] rounded-[36px] bg-slate-900 border-8 border-slate-800 shadow-sm overflow-hidden flex flex-col justify-between">
               {/* Uploaded Image Canvas Background */}
               {imageSrc ? (
-                <>
-                {/* eslint-disable-next-line @next/next/no-img-element -- user-uploaded blob preview, next/image cannot optimize it */}
-                <img
+                <Image
                   src={imageSrc}
                   alt="Uploaded video frame preview"
+                  fill
+                  unoptimized
+                  sizes="(min-width: 640px) 360px, 320px"
                   className="absolute inset-0 w-full h-full object-cover z-0"
                 />
-                </>
               ) : (
                 <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-6 bg-slate-950 z-0">
                   <span className="text-4xl mb-3 opacity-50">📱</span>
