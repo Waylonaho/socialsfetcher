@@ -155,6 +155,7 @@ export default function VideoSpecsReferencePage() {
                     alt={`${card.title} 1080x1920 overlay guide`}
                     width={1080}
                     height={1920}
+                    unoptimized
                     className="w-full h-full object-contain"
                   />
                 </div>
